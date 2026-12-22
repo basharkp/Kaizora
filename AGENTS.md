@@ -62,3 +62,21 @@
 - Distinguish tests actually performed from tests still pending.
 - Do not mark a stage fully complete until the user confirms the required tests.
 - Update PLAN.md with changes, test results, known issues and the next task.
+
+## Scientific integrity
+
+- Prefer peer-reviewed research, systematic reviews and established scientific frameworks.
+- Never fabricate studies, references, assessment instruments or scoring thresholds.
+- Verify questionnaire licensing and reproduction permissions before implementation.
+- Distinguish validated psychological assessments from custom self-reflection questionnaires and behavioural metrics.
+- Preserve validated questionnaire wording and scoring methods where authorised.
+- Never present a custom score as a clinically validated measurement.
+- Never diagnose mental health conditions.
+- Distinguish correlation from causation.
+- Explain scientific limitations clearly.
+- Avoid guilt-based motivation, punitive gamification and misleading psychological conclusions.
+- Use transparent rule-based analysis before considering external AI services.
+- Keep all assessment results and personal records private.
+- Do not transmit sensitive information to external services without explicit approval.
+- Apply Assess -> Analyse -> Intervene -> Track -> Adapt where appropriate; do not force psychological assessments into every feature.
+- Record source verification, evidence limitations and permissions in RESEARCH.md before relying on scientific claims. Planning documents alone do not establish scientific validity.

@@ -4,6 +4,50 @@ App name: Kaizora
 
 A personal, mobile-first PWA built with plain HTML, CSS and JavaScript. Use free services only, and ask before adding any library. Build one feature at a time after presenting a plan and receiving approval.
 
+## Vision and continuous improvement framework
+
+Kaizora is a planned evidence-informed personal development system that helps the user understand behaviour, identify barriers, choose appropriate interventions and measure improvement. This is a design direction; no scientific evidence or instruments have yet been verified for the app.
+
+**Assess → Analyse → Intervene → Track → Adapt**
+
+1. Assess: understand the current situation using voluntary reflection, behavioural records or an authorised, suitable assessment where justified.
+2. Analyse: explore potential contributing factors, triggers, patterns and effects across user-selected areas of life. Present observations and hypotheses with uncertainty; do not infer diagnosis or causation from associations.
+3. Intervene: offer user-selected strategies supported by verified evidence where available, with a transparent explanation of why each is suggested and its limitations.
+4. Track: record agreed outcomes and use of selected interventions over time, keeping behavioural metrics distinct from validated assessment scores.
+5. Adapt: review progress and perceived intervention usefulness, consider alternative explanations and missing data, and let the user adjust or stop an approach.
+
+Use the cycle where appropriate without adding psychological questionnaires to every module. Proposed examples, pending research and approval:
+
+- Tasks and procrastination: reflect on a barrier, explore possible triggers, select an approach and review task progress and intervention use.
+- Bucket list: review goals and practical barriers, choose a next step and revisit progress without psychological scoring.
+- Motivation: let the user reflect on whether selected content helps; avoid guilt, punishment and claims that quotes treat conditions.
+- Wishlist: retain straightforward entry, status and rating functions; no psychological assessment is required.
+- Prayer: do not infer psychological meaning or effectiveness from prayer records; requirements remain undecided.
+- Optional exercise: agree scope first; do not add diagnostic or health claims without verified support.
+
+### Proposed capabilities: research and approval required
+
+- Initial personal assessment.
+- Procrastination assessment.
+- Behavioural profile.
+- Contributing-factor and trigger analysis.
+- Personalised intervention recommendations.
+- Daily check-ins.
+- Weekly self-review.
+- Periodic reassessment.
+- Intervention effectiveness tracking.
+- Progress analytics.
+- Personal development insights.
+- Evidence-informed gamification.
+
+These are proposals, not approved instruments or implemented features. Research must determine suitability, evidence, permissions, interpretation, burden and privacy. Prefer transparent rules; sensitive data transmission requires explicit approval. Never describe custom reflection or behavioural metrics as clinically validated assessments.
+
+### Planning registers
+
+- [Research register](RESEARCH.md): evidence, verification, limitations and licensing.
+- [Assessment planning](ASSESSMENTS.md): purpose, population, validity, permissions, interpretation and privacy.
+- [Feature requirements](FEATURES.md): essential original scope, proposed capabilities and optional scope, including dependencies and acceptance criteria.
+
 ## Modules
 
 ### Tasks
@@ -70,9 +114,21 @@ A personal, mobile-first PWA built with plain HTML, CSS and JavaScript. Use free
 - Read-only verification: origin points to the expected repository; local main tracks origin/main; GitHub HEAD points to main; local HEAD and remote main both resolve to 43aa41aee1f1a2b77fa1f57067016a5de9334efc. The working tree was clean before this documentation update.
 - Browser and phone tests are not applicable to Stage 0 because no app exists. Future commits, pushes, remote changes and publication require separate approval.
 
+### Scientific research and requirements phase (before Stage 1)
+
+- Status: pending. Planning registers are established; scientific research is not complete.
+- Preserve Stage 0 as complete and retain all Stage 1-14 numbering and existing requirements.
+- Agree the intended population, goals, scope and burden of proposed capabilities.
+- Research peer-reviewed literature, systematic reviews and established frameworks; verify sources directly and record evidence quality, relevance and limitations in RESEARCH.md.
+- Review candidate assessments for validity in the intended population, authorised wording/scoring, reproduction and translation rights, and free-use compatibility. Leave unverified instruments and thresholds pending.
+- Define user-approved reflection, behavioural metrics, transparent recommendation rules, privacy boundaries and non-punitive gamification requirements. Do not implement questionnaires without a separately approved implementation task.
+- Record assessment decisions in ASSESSMENTS.md and approved scope/dependencies in FEATURES.md. Allocate approved capabilities to later tasks without replacing original modules.
+- Completion criteria: agreed research questions reviewed; selected claims, frameworks and instruments have verified sources, limitations and permissions; unsupported items explicitly deferred; intended population, interpretation, privacy and implementation scope reviewed and approved by the user. Pending scientific work must not be labelled complete.
+- Next task: present a focused research plan for initial personal and procrastination assessment requirements and obtain approval before research execution.
+
 ### Stage 1: Basic application structure, responsive layout, navigation and initial GitHub Pages deployment
 
-- Status: not started; next development stage.
+- Status: not started; first application development stage after the scientific research and requirements phase and user approval.
 - Create the approved plain HTML, CSS and JavaScript structure and navigation, using repository-relative asset paths.
 - At the end of this stage, deploy the basic structure to GitHub Pages to enable phone testing, only after separate publication approval.
 - Completion criteria: navigation works at phone widths; layout is usable without horizontal overflow; deployed assets and navigation load under the repository path; console checks pass; exact phone-testing steps are provided and the user confirms the deployed phone tests.
@@ -145,26 +201,27 @@ A personal, mobile-first PWA built with plain HTML, CSS and JavaScript. Use free
 
 ## Current status
 
-- Stage 0 is complete: project rules/configuration were reviewed and approved by the user, and GitHub publication and the repository connection are verified.
-- Public repository: https://github.com/basharkp/Kaizora, branch main. Public visibility is user-confirmed; Git commands verified the URL and branch references, not repository visibility settings.
-- Before this task's edits, the working tree was clean and local HEAD matched remote main at 43aa41aee1f1a2b77fa1f57067016a5de9334efc.
-- No app has been built. Stages 1-14 remain unstarted; exercise tracking is optional.
-- Initial GitHub Pages deployment is planned for the end of Stage 1, subject to separate publication approval. Pages configuration was not inspected or changed in this task. PWA installation, offline caching and update handling remain in Stage 2.
-- Known limitations: prayer and exercise requirements are undecided; external service terms and security approaches must be reviewed before their respective integrations.
-- Next recommended task: present a focused Stage 1 implementation plan for the basic application structure, responsive layout and navigation, and wait for approval. Plan the initial Pages deployment at the end of that stage for phone testing.
+- Stage 0 remains complete. Public GitHub publication and the connection were verified during Stage 0 finalisation; visibility was confirmed by the user.
+- Repository: https://github.com/basharkp/Kaizora, branch main. Historical verification matched local and remote main at 43aa41aee1f1a2b77fa1f57067016a5de9334efc; this is not a fresh remote comparison for this task.
+- The working tree was clean on main, tracking origin/main, before this framework documentation task.
+- The scientific research and requirements phase is pending and precedes Stage 1. Register creation does not complete research; no scientific sources, instruments, scoring methods or questionnaire permissions have been verified in this task.
+- No app has been built. Stages 1-14 remain unstarted. Original modules and stage requirements are retained; new scientific capabilities require research and user approval. Exercise remains optional and prayer requirements undecided.
+- Initial Pages deployment remains at the end of Stage 1 with separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages or external service configuration is changed by this task.
+- Known limitations: intended assessment population, instruments, evidence strength, permissions, scoring, interpretation, intervention mappings and reassessment schedules remain pending. No clinical validation or effectiveness is claimed.
+- Next recommended task: propose a focused research and requirements plan for initial personal and procrastination assessments, including intended population and evidence/permission checks, and wait for approval. Stage 1 follows the research phase and user-approved scope.
 
 ## Validation
 
-- Previous repository preparation: documentation/configuration diff and whitespace checks passed; all four prepared files used LF with a final newline and UTF-8 without a BOM; sample ignore rules excluded local/private paths while allowing sanitised environment examples and app source paths.
-- This task: read AGENTS.md and PLAN.md completely; used read-only Git commands to verify a clean initial working tree on main, origin's URL, branch tracking and local HEAD.
-- Remote verification: git ls-remote --symref origin HEAD refs/heads/main confirmed that GitHub HEAD points to main and the remote branch matches local HEAD. The network-restricted sandbox blocked the first attempt; the approved read-only retry succeeded without fetching or changing Git refs.
-- User review: AGENTS.md, PLAN.md, .gitignore and .gitattributes approved by the user; the Stage 0 finalisation plan was also approved.
-- Final documentation checks passed: reviewed the PLAN.md diff and full README.md; git diff --check reported no whitespace issues; both files use LF with a final newline and UTF-8 without a BOM; README.md is not ignored and its local documentation links resolve. Git status shows only modified PLAN.md and new README.md. Nothing was staged, committed or pushed.
-- Browser console, phone-width and offline tests: not applicable to this documentation-only task; no app exists yet. Deployed phone testing is required in Stage 1.
-- Ignore-rule limitation: patterns do not detect arbitrary sensitive content or remove already tracked files. Personal records and credentials must stay out of this public repository.
+- Historical repository preparation and Stage 0 finalisation: documentation/configuration diffs, whitespace, LF/encoding, sample ignore rules and local links passed their recorded checks. The user approved the original documents/configuration; read-only Git commands verified the connection and matching commits at that time.
+- Current task: read AGENTS.md, PLAN.md and README.md completely; confirmed a clean Git starting state. The user approved the scientific framework documentation plan.
+- Current documentation verification passed: reviewed the six documents; confirmed original agent rules, modules, shared requirements, completed Stage 0 history, numbered stage requirements and prior progress entries are preserved. All 10 research topics are pending; all 26 feature entries contain the required fields and are not started; all 11 assessment planning sections are present. Local Markdown links, LF/final-newline/no-BOM encoding, whitespace and the six-file Git change scope passed checks. Browser/phone/offline checks remain not applicable.
+- Scientific verification: not performed. Topics, references, evidence quality, questionnaire permissions and assessment details remain pending. No references were populated from memory and no questionnaires or scores were implemented.
+- Browser console, phone-width and offline tests: not applicable to this documentation-only task; no app exists. Deployed phone testing remains required in Stage 1.
+- Privacy: public documents contain planning only, never assessment responses or personal records. Ignore patterns do not detect all sensitive content or remove tracked files; review content before future commits.
 
 ## Progress log
 
 - 2026-12-22: Created AGENTS.md and PLAN.md with project rules, planned modules, and build stages. No app code added. Phone-width testing is not applicable to this documentation-only task.
 - 2026-12-22: With the implementation plan approved, expanded project rules, named the app Kaizora, reorganised the roadmap into stages 0-14 with completion criteria, and prepared LF line endings and minimal ignore rules. No app files, packages, service integrations, commits or publishing added. Diff/whitespace, LF/encoding and sample ignore-rule checks passed; only the four intended files changed. User review remains pending; Stage 0 is not fully complete.
 - 2026-12-22: Following user approval of the project documents and confirmation of public GitHub publication, verified the clean local main branch, origin URL and matching local/remote commit using read-only Git commands. Marked Stage 0 complete, moved initial Pages deployment to the end of Stage 1 for phone testing, retained PWA work in Stage 2, added README.md and set Stage 1 as next. Documentation review, whitespace, encoding, local-link and final Git status checks passed. No application features, dependencies, commits, pushes or Pages configuration changes made.
+- 2026-12-22: With the plan approved, established the proposed Assess -> Analyse -> Intervene -> Track -> Adapt framework, added scientific integrity rules, inserted a pending research and requirements phase before Stage 1, created RESEARCH.md, ASSESSMENTS.md and FEATURES.md, and updated README.md. Stage 0 completion, original modules, stage numbering and prior log entries retained. Scientific details remain unverified; documentation preservation, register-field, link, LF/encoding, whitespace and six-file scope checks passed. No app code, questionnaires, dependencies, paid services, commits or pushes added.

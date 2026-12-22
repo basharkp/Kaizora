@@ -1,0 +1,363 @@
+# Kaizora Feature Requirements Register
+
+Status: planning only; no application feature is implemented. Original scope is retained; expanded ideas are not approved for implementation or scientifically verified.
+
+## Scope and status
+
+- Essential: original approved roadmap requirements; implementation plans and approval still apply.
+- Proposed: new scientific capabilities, pending research, requirements and user approval.
+- Optional: exercise tracking; implement only if requested and scoped.
+- Development status, scope and evidence status are separate. All entries below are not started.
+- Firebase remains a future roadmap item requiring separate approval, described as optional future sync in README.md. It is not required for local use. TMDB also retains its separate approval and security/free-tier gate.
+
+## Shared acceptance criteria
+
+All features must preserve privacy, existing data and scope; use approved free technology; pass relevant mobile-width, console and offline checks; and receive user confirmation before stage completion. Data features require safe export/import and migration checks. Existing stage criteria in [PLAN.md](PLAN.md) also apply.
+
+Scientific features additionally require verified evidence/limitations in [RESEARCH.md](RESEARCH.md), approved assessment purpose/population/permissions/interpretation where relevant in [ASSESSMENTS.md](ASSESSMENTS.md), and user approval. No diagnosis, unsupported causal claims, fabricated thresholds, guilt or punitive mechanics. Distinguish validated assessments, custom reflection and behavioural metrics. Prefer transparent rules; sensitive external data transmission is not approved.
+
+Required data below is a proposed minimum, not permission to collect it. Never place personal records in this register. Each entry includes all required fields; shared criteria supplement its specific acceptance criteria.
+
+## Essential original scope
+
+### F01: Basic structure, navigation and initial deployment
+
+- Feature name: Basic structure, navigation and initial deployment.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Make the app usable on a phone.
+- User problem addressed: No interface exists.
+- Proposed functionality: Responsive plain HTML/CSS/JS structure and navigation; initial Pages deployment at end of Stage 1.
+- Scientific basis, where applicable: Engineering scope; no psychological measurement.
+- Required data: Navigation state; final design pending.
+- Dependencies: Stage 1 plan approval; separate Pages publication approval.
+- Acceptance criteria: No horizontal overflow; usable navigation; repository-relative assets load on deployment; user confirms deployed phone tests. Shared criteria also apply.
+- Development status: Not started.
+
+### F02: PWA installation, offline use and safe updates
+
+- Feature name: PWA installation, offline use and safe updates.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Enable resilient access.
+- User problem addressed: Offline access and updates must preserve usability and data.
+- Proposed functionality: Manifest, installation support, caching and update handling.
+- Scientific basis, where applicable: Engineering scope; no psychological measurement.
+- Required data: Cache metadata; never expose private records as public assets.
+- Dependencies: Stage 2; basic deployment and agreed update approach.
+- Acceptance criteria: Supported installation works; cached app opens offline; updates preserve records; browser limitations documented. Shared criteria also apply.
+- Development status: Not started.
+
+### F03: Local storage and export/import backups
+
+- Feature name: Local storage and export/import backups.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Preserve and recover records.
+- User problem addressed: Local records need persistence and recovery.
+- Proposed functionality: Storage architecture, versioning, migrations, export and validated import.
+- Scientific basis, where applicable: Engineering scope; no psychological measurement.
+- Required data: Approved module records and schema metadata; private backup files.
+- Dependencies: Stage 3; approved data model.
+- Acceptance criteria: Reload/offline persistence; backup round-trip; invalid imports preserve data; safe migrations; destructive replacement requires confirmation. Shared criteria also apply.
+- Development status: Not started.
+
+### F04: Tasks and Today top 3
+
+- Feature name: Tasks and Today top 3.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Prioritise daily action.
+- User problem addressed: Many tasks can obscure the next action.
+- Proposed functionality: Priority/urgency sorting, Eisenhower matrix and Today showing up to 3.
+- Scientific basis, where applicable: Original organisational framework; effectiveness not established here. Added behavioural claims need research.
+- Required data: Task details, priority, urgency and completion; schema pending.
+- Dependencies: Stage 4; storage/backups.
+- Acceptance criteria: Matrix follows priority/urgency; Today follows agreed ordering; task changes persist and survive backup/restore. Shared criteria also apply.
+- Development status: Not started.
+
+### F05: Procrastination fighter and focus tools
+
+- Feature name: Procrastination fighter and focus tools.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Support starting and focusing.
+- User problem addressed: The user may struggle to start or describe a barrier.
+- Proposed functionality: Just 5 minutes timer, focus timer and What is stopping me note.
+- Scientific basis, where applicable: Original tools retained; effectiveness and intervention claims pending R02/R04.
+- Required data: Timer settings/state and voluntary barrier note.
+- Dependencies: Stage 5; storage/backups; research for scientific claims.
+- Acceptance criteria: Timer controls work; background/reload limits documented; private notes persist and round-trip through backups. Shared criteria also apply.
+- Development status: Not started.
+
+### F06: Manual movie and game wishlist
+
+- Feature name: Manual movie and game wishlist.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Organise leisure interests.
+- User problem addressed: Desired movies/games need a record.
+- Proposed functionality: Manual entries with status and rating.
+- Scientific basis, where applicable: No psychological assessment needed.
+- Required data: Entry details, status and rating.
+- Dependencies: Stage 6; storage/backups.
+- Acceptance criteria: Entries can be managed, retained offline and restored from backup. Shared criteria also apply.
+- Development status: Not started.
+
+### F07: TMDB movie search
+
+- Feature name: TMDB movie search.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Reduce manual entry.
+- User problem addressed: Finding movie details takes effort.
+- Proposed functionality: Movie search after separate approval.
+- Scientific basis, where applicable: No psychological assessment; security/free-tier review pending.
+- Required data: Search query and selected public metadata; no private record transmission approved.
+- Dependencies: Stage 7; wishlist; security/free-tier review and approved credential handling.
+- Acceptance criteria: No confidential frontend credentials; search/failure states work; offline manual entry retained; free-use constraints met. Shared criteria also apply.
+- Development status: Not started.
+
+### F08: Bucket list
+
+- Feature name: Bucket list.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Organise long-term goals.
+- User problem addressed: Goals need categorisation and progress records.
+- Proposed functionality: Categories, target year and done/not-done status.
+- Scientific basis, where applicable: Core recordkeeping needs no psychological instrument; extensions pending R10.
+- Required data: Goal, category, target year and completion.
+- Dependencies: Stage 8; storage/backups.
+- Acceptance criteria: Fields and entries can be managed and persist offline and through backups. Shared criteria also apply.
+- Development status: Not started.
+
+### F09: Prayer
+
+- Feature name: Prayer.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Support user-defined prayer practice.
+- User problem addressed: Requirements have not been supplied.
+- Proposed functionality: Details undecided; retain agreed home prayer checklist requirement.
+- Scientific basis, where applicable: Do not infer psychological meaning or effectiveness from prayer records.
+- Required data: Pending user requirements; records private.
+- Dependencies: Stage 9; user requirements and implementation approval.
+- Acceptance criteria: Requirements approved before implementation; agreed behaviour/privacy and applicable backup/offline checks pass. Shared criteria also apply.
+- Development status: Not started.
+
+### F10: Motivation
+
+- Feature name: Motivation.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Provide selected encouraging content.
+- User problem addressed: The user wants a daily quote and favourites.
+- Proposed functionality: Daily quote and personal favourites from local content or an approved free source.
+- Scientific basis, where applicable: No treatment/effectiveness claim; scientific extensions pending R10.
+- Required data: Content metadata and private favourites.
+- Dependencies: Stage 10; content/source approval and storage/backups.
+- Acceptance criteria: Agreed daily behaviour; persistent favourites; documented offline content availability. Shared criteria also apply.
+- Development status: Not started.
+
+### F11: Home screen
+
+- Feature name: Home screen.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Bring daily priorities together.
+- User problem addressed: Daily items are scattered.
+- Proposed functionality: Top 3 tasks, agreed prayer checklist and quote.
+- Scientific basis, where applicable: Practical aggregation; no composite psychological score.
+- Required data: Approved task/prayer/quote views; minimise duplication.
+- Dependencies: Stage 11; constituent modules and prayer requirements.
+- Acceptance criteria: Reflects module changes; useful empty/offline states; user confirms phone tests. Shared criteria also apply.
+- Development status: Not started.
+
+### F12: Future Firebase sync
+
+- Feature name: Future Firebase sync.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Offer approved cross-device continuity.
+- User problem addressed: Local-only use may not meet future needs.
+- Proposed functionality: Future Spark-only sync with authentication and restrictive rules.
+- Scientific basis, where applicable: Engineering scope; external assessment analysis not approved.
+- Required data: Only explicitly approved sync records, account identity and sync metadata.
+- Dependencies: Stage 12; separate approval, limits/security review, backups and conflict policy.
+- Acceptance criteria: Users access only their records; rules verified; conflicts/offline recovery preserve data; no paid billing; sensitive sync scope approved. Shared criteria also apply.
+- Development status: Not started.
+
+### F13: Accessibility, performance and polish
+
+- Feature name: Accessibility, performance and polish.
+- Scope: Essential original roadmap; separate integration gates retained.
+- Purpose: Make the app usable and reliable.
+- User problem addressed: Usability issues could prevent use.
+- Proposed functionality: Accessibility, keyboard, performance, visual, offline/update and backup review.
+- Scientific basis, where applicable: No psychological claim.
+- Required data: Non-sensitive test fixtures; no telemetry authorised.
+- Dependencies: Stage 13; implemented feature set.
+- Acceptance criteria: Checks recorded; material issues resolved or accepted; user confirms final phone tests. Shared criteria also apply.
+- Development status: Not started.
+
+## Proposed scientific capabilities
+
+### F14: Initial personal assessment
+
+- Feature name: Initial personal assessment.
+- Scope: Proposed; research and user approval required.
+- Purpose: Understand the starting situation.
+- User problem addressed: Goals, context and barriers are not organised.
+- Proposed functionality: Voluntary initial overview; authorised instrument only if justified.
+- Scientific basis, where applicable: Pending R01; none selected.
+- Required data: Minimum voluntary responses/context; fields pending.
+- Dependencies: Research phase; assessment approval; storage/backups before real records.
+- Acceptance criteria: Purpose/population agreed; permissions verified if applicable; measure type clear; no diagnostic interpretation. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F15: Procrastination assessment
+
+- Feature name: Procrastination assessment.
+- Scope: Proposed; research and user approval required.
+- Purpose: Explore reported procrastination.
+- User problem addressed: Barriers may need structured exploration.
+- Proposed functionality: Approved reflection or a suitable authorised instrument; design pending.
+- Scientific basis, where applicable: Pending R02; no wording, scores or thresholds selected.
+- Required data: Approved responses and instrument/version metadata if selected.
+- Dependencies: R02; ASSESSMENTS.md; storage/backups.
+- Acceptance criteria: Preserve authorised wording/scoring; explain limitations; never call custom reflection validated. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F16: Behavioural profile
+
+- Feature name: Behavioural profile.
+- Scope: Proposed; research and user approval required.
+- Purpose: Summarise patterns.
+- User problem addressed: Records may be difficult to interpret together.
+- Proposed functionality: Transparent descriptive summary the user can correct.
+- Scientific basis, where applicable: Pending R03; no personality/diagnostic model selected.
+- Required data: Approved records, context and provenance.
+- Dependencies: R03; approved inputs and rules.
+- Acceptance criteria: Summary traces to inputs; gaps/uncertainty visible; no fixed personality or diagnostic labels. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F17: Contributing-factor and trigger analysis
+
+- Feature name: Contributing-factor and trigger analysis.
+- Scope: Proposed; research and user approval required.
+- Purpose: Explore possible barriers.
+- User problem addressed: Recurring situations may be unclear.
+- Proposed functionality: User-confirmed associations/hypotheses and user-described effects across life areas.
+- Scientific basis, where applicable: Pending R03; no causal model asserted.
+- Required data: Voluntary context/trigger notes and relevant events.
+- Dependencies: R03; minimum data agreement and storage/backups.
+- Acceptance criteria: User can correct/reject hypotheses; separate reports, associations and causes; do not infer clinical impairment. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F18: Personalised intervention recommendations
+
+- Feature name: Personalised intervention recommendations.
+- Scope: Proposed; research and user approval required.
+- Purpose: Suggest relevant strategies with explanations.
+- User problem addressed: The user needs help choosing an approach.
+- Proposed functionality: Transparent rule-based suggestions, rationale and user choice.
+- Scientific basis, where applicable: Pending R04; no mapping verified.
+- Required data: Approved barriers/context, preferences and selected approach.
+- Dependencies: Verified evidence; approved rules; assessment decisions if relevant.
+- Acceptance criteria: Trace suggestions to rules/sources; allow skip/stop; show limits; no guarantee, diagnosis or unapproved transmission. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F19: Daily check-ins
+
+- Feature name: Daily check-ins.
+- Scope: Proposed; research and user approval required.
+- Purpose: Record brief voluntary updates.
+- User problem addressed: Day-to-day experiences may be forgotten.
+- Proposed functionality: Short reflection at proposed daily cadence.
+- Scientific basis, where applicable: Pending R05; no questionnaire or validated cadence selected.
+- Required data: Minimum voluntary reflection/date; fields pending.
+- Dependencies: R05; burden/privacy review and storage/backups.
+- Acceptance criteria: Optional participation; burden reviewed; no guilt for missed entries; label custom reflection. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F20: Weekly self-review
+
+- Feature name: Weekly self-review.
+- Scope: Proposed; research and user approval required.
+- Purpose: Review experience and choose next steps.
+- User problem addressed: Daily records may not prompt useful reflection.
+- Proposed functionality: User-controlled summary/reflection at proposed weekly cadence.
+- Scientific basis, where applicable: Pending R05; method unverified.
+- Required data: Approved records, voluntary review and chosen next step.
+- Dependencies: R05; approved summary rules.
+- Acceptance criteria: Show missing data; user can revise interpretations/next steps; no unsupported progress claims. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F21: Periodic reassessment
+
+- Feature name: Periodic reassessment.
+- Scope: Proposed; research and user approval required.
+- Purpose: Revisit the agreed baseline.
+- User problem addressed: Change needs a consistent review method.
+- Proposed functionality: Repeat only at a justified, agreed interval.
+- Scientific basis, where applicable: Pending R06; no interval/change threshold selected.
+- Required data: Repeated observations and measure/version metadata where applicable.
+- Dependencies: R06; guidance, permission and comparability review.
+- Acceptance criteria: Timing justified; authorised scoring followed; uncertainty explicit; no invented meaningful-change bands. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F22: Intervention effectiveness tracking
+
+- Feature name: Intervention effectiveness tracking.
+- Scope: Proposed; research and user approval required.
+- Purpose: Review whether an approach appears useful.
+- User problem addressed: Use and outcomes are hard to compare.
+- Proposed functionality: Record agreed outcomes alongside intervention use for descriptive review.
+- Scientific basis, where applicable: Pending R07; individual change does not establish causation.
+- Required data: Selected approach, use dates, outcomes and context.
+- Dependencies: R07; approved outcome definitions/data/comparison rules.
+- Acceptance criteria: Separate adherence, perceived usefulness and outcomes; show gaps/alternative explanations; no causal guarantee. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F23: Progress analytics
+
+- Feature name: Progress analytics.
+- Scope: Proposed; research and user approval required.
+- Purpose: Make change over time understandable.
+- User problem addressed: Raw records obscure trends.
+- Proposed functionality: Descriptive summaries using agreed metrics.
+- Scientific basis, where applicable: Pending R08; no composite scientific score selected.
+- Required data: Approved outcomes, time windows and units.
+- Dependencies: R08; metric definitions and sufficient agreed observations.
+- Acceptance criteria: Calculations/units clear; gaps visible; no fabricated norms, cutoffs or clinical labels. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F24: Personal development insights
+
+- Feature name: Personal development insights.
+- Scope: Proposed; research and user approval required.
+- Purpose: Support reflection or adjustment.
+- User problem addressed: Trends alone may not suggest next steps.
+- Proposed functionality: Explainable observations and reviewable suggestions linked to the cycle.
+- Scientific basis, where applicable: Pending R08/R04; no inference model validated.
+- Required data: Approved summaries and user feedback.
+- Dependencies: Verified limitations; transparent rules and user control.
+- Acceptance criteria: Trace observations to inputs/rules; explain limits; user can reject; no diagnosis or causal inference. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+### F25: Evidence-informed gamification
+
+- Feature name: Evidence-informed gamification.
+- Scope: Proposed; research and user approval required.
+- Purpose: Support voluntary engagement.
+- User problem addressed: Engagement tools could create pressure.
+- Proposed functionality: Supportive mechanics only after evidence and harm review.
+- Scientific basis, where applicable: Pending R09; no reward model or efficacy claim selected.
+- Required data: Only approved engagement/progress records and preferences.
+- Dependencies: R09; user-approved design and opt-out.
+- Acceptance criteria: No guilt, punitive mechanics or misleading scores; opting out preserves core functionality and records. Shared criteria also apply.
+- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+
+## Optional scope
+
+### F26: Exercise tracking
+
+- Feature name: Exercise tracking.
+- Scope: Optional.
+- Purpose: Support future user-defined exercise goals.
+- User problem addressed: Need and scope are undecided.
+- Proposed functionality: Scope agreed only if requested.
+- Scientific basis, where applicable: Pending R10 if relevant; no health or diagnostic claims approved.
+- Required data: Pending minimum fields; records private.
+- Dependencies: Stage 14; explicit request, requirements and implementation approval.
+- Acceptance criteria: Agreed tracking protects privacy and data, supports backups and relevant offline use; user confirms phone tests. Shared criteria also apply.
+- Development status: Not started; requirements undecided.

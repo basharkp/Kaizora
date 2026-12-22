@@ -1,8 +1,10 @@
 # Kaizora
 
-Kaizora is a planned personal development app for organising daily priorities, building focus and keeping personal goals in one place. It will be a mobile-first progressive web app (PWA) designed for offline use.
+Kaizora is a planned evidence-informed personal development system. It aims to help the user understand behaviour, identify barriers, choose appropriate strategies and review improvement over time, alongside practical tools for daily priorities, focus and personal goals.
 
-## Planned features
+The guiding cycle is **Assess → Analyse → Intervene → Track → Adapt**. It applies where useful, without forcing psychological assessments into every feature. No research, instrument or scientific effectiveness has yet been verified for the app.
+
+## Original planned features
 
 - Tasks organised by priority and urgency using the Eisenhower matrix, with a Today view showing the top 3.
 - Procrastination tools: a "Just 5 minutes" timer, focus timer and "What's stopping me?" note.
@@ -14,24 +16,43 @@ Kaizora is a planned personal development app for organising daily priorities, b
 - Local storage with export/import backups; optional future Firebase sync using the free Spark plan only, subject to separate approval and security review.
 - Optional future exercise tracking, with scope still to be agreed.
 
-## Technology and approach
+## Proposed scientific capabilities
 
-- Plain HTML, CSS and JavaScript.
-- Mobile-first layout, planned PWA installation and offline caching.
-- Planned hosting on GitHub Pages, using repository-relative asset paths.
+Subject to research, permissions and user approval:
+
+- Initial personal and procrastination assessments.
+- Behavioural profile and contributing-factor/trigger analysis.
+- Personalised intervention recommendations.
+- Daily check-ins and weekly self-review.
+- Periodic reassessment and intervention effectiveness tracking.
+- Progress analytics and personal development insights.
+- Evidence-informed gamification without guilt or punitive mechanics.
+
+Validated assessments, custom self-reflection and behavioural metrics must remain clearly distinguished. Kaizora must never diagnose mental health conditions or present correlations as causes. Instrument wording, scoring, permissions and scientific claims require verification before implementation. Prefer transparent rules before considering external AI services.
+
+## Technology and privacy
+
+- Plain HTML, CSS and JavaScript; mobile-first PWA with planned installation and offline use.
+- Planned GitHub Pages hosting with repository-relative asset paths.
 - Free services within their free usage limits; libraries, frameworks, build tools and external dependencies require explicit approval.
-- Personal records and confidential credentials must stay out of this public repository.
+- All assessment results, tasks, notes, prayer records and other personal data are private and must stay out of this public repository.
+- Sensitive information must not be transmitted externally without explicit approval. Future sync and service integrations retain separate approval and security requirements.
 
 ## Current development status
 
-Stage 0 (documentation, Git setup and repository preparation) is complete. The repository is published on GitHub on the main branch. No application features have been built yet.
+Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. No application features, questionnaires or scientific scoring have been implemented.
 
-Stage 1 is next: basic application structure, responsive layout and navigation, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling are planned for Stage 2.
+A scientific research and requirements phase now precedes Stage 1. The research, assessment and feature registers are established, but research and scientific details remain pending. Documentation preparation does not establish scientific validity or complete the research phase.
 
-This task does not configure GitHub Pages or publish a working app.
+After that phase and user approval, Stage 1 covers the basic structure, responsive layout and navigation, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
 
+## Project documents
+
+- [Roadmap and development history](PLAN.md)
+- [Scientific research register](RESEARCH.md)
+- [Assessment planning](ASSESSMENTS.md)
+- [Feature requirements and scope](FEATURES.md)
+- [Development agent rules](AGENTS.md)
 - [GitHub repository](https://github.com/basharkp/Kaizora)
-- [Full roadmap and progress log](PLAN.md)
-- [Project rules for development agents](AGENTS.md)
 
 Read AGENTS.md and PLAN.md before each task. Present an implementation plan and wait for approval before making changes.
