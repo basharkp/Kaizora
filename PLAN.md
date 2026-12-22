@@ -62,20 +62,25 @@ A personal, mobile-first PWA built with plain HTML, CSS and JavaScript. Use free
 
 ### Stage 0: Project documentation, Git setup and repository preparation
 
+- Status: complete.
 - Maintain the existing local repository and project rules.
 - Prepare GitHub integration with consistent LF text line endings and minimal ignore rules for local/private files.
-- Completion criteria: documentation reviewed; configuration and Git diff checked; any remaining GitHub connection work recorded; user confirms the required review. Commits, pushes, remote changes and publication require separate approval.
+- Completion criteria satisfied: the user reviewed and approved AGENTS.md, PLAN.md, .gitignore and .gitattributes; configuration and Git diff checks passed during repository preparation; GitHub publication is confirmed by the user and the remote connection is verified. No GitHub connection work remains for this stage.
+- Repository: https://github.com/basharkp/Kaizora (public, as confirmed by the user), branch main.
+- Read-only verification: origin points to the expected repository; local main tracks origin/main; GitHub HEAD points to main; local HEAD and remote main both resolve to 43aa41aee1f1a2b77fa1f57067016a5de9334efc. The working tree was clean before this documentation update.
+- Browser and phone tests are not applicable to Stage 0 because no app exists. Future commits, pushes, remote changes and publication require separate approval.
 
-### Stage 1: Basic application structure, responsive layout and navigation
+### Stage 1: Basic application structure, responsive layout, navigation and initial GitHub Pages deployment
 
-- Create the approved plain HTML, CSS and JavaScript structure and navigation.
-- Completion criteria: navigation works at phone widths; layout is usable without horizontal overflow; console checks pass; user confirms phone tests.
+- Status: not started; next development stage.
+- Create the approved plain HTML, CSS and JavaScript structure and navigation, using repository-relative asset paths.
+- At the end of this stage, deploy the basic structure to GitHub Pages to enable phone testing, only after separate publication approval.
+- Completion criteria: navigation works at phone widths; layout is usable without horizontal overflow; deployed assets and navigation load under the repository path; console checks pass; exact phone-testing steps are provided and the user confirms the deployed phone tests.
 
-### Stage 2: GitHub Pages deployment, PWA manifest, installation, offline caching and update handling
+### Stage 2: PWA manifest, installation, offline caching and update handling
 
-- Prepare and deploy to GitHub Pages only with publication approval.
-- Add repository-relative asset paths, PWA metadata, installation support, offline caching and safe update handling.
-- Completion criteria: deployed assets and navigation load under the repository path; supported installation works; cached app opens offline; an update preserves user data; console checks pass; user confirms phone tests. Document browser installation limitations.
+- Extend the Stage 1 deployment with PWA metadata, installation support, offline caching and safe update handling, retaining repository-relative asset paths.
+- Completion criteria: supported installation works; cached app opens offline; an update preserves user data; deployed assets and navigation continue to load under the repository path; console checks pass; user confirms phone tests. Document browser installation limitations.
 
 ### Stage 3: Local data storage architecture and export/import backups
 
@@ -140,25 +145,26 @@ A personal, mobile-first PWA built with plain HTML, CSS and JavaScript. Use free
 
 ## Current status
 
-- Existing local Git repository on main; no app has been built.
-- Stage 0 documentation and configuration changes implemented and verified; user review is pending. Stage 0 is not marked fully complete.
-- No GitHub connection, deployment, Firebase integration or TMDB integration has been configured in this task. Remote configuration has not been inspected.
-- All application stages remain unstarted. Exercise tracking is optional.
+- Stage 0 is complete: project rules/configuration were reviewed and approved by the user, and GitHub publication and the repository connection are verified.
+- Public repository: https://github.com/basharkp/Kaizora, branch main. Public visibility is user-confirmed; Git commands verified the URL and branch references, not repository visibility settings.
+- Before this task's edits, the working tree was clean and local HEAD matched remote main at 43aa41aee1f1a2b77fa1f57067016a5de9334efc.
+- No app has been built. Stages 1-14 remain unstarted; exercise tracking is optional.
+- Initial GitHub Pages deployment is planned for the end of Stage 1, subject to separate publication approval. Pages configuration was not inspected or changed in this task. PWA installation, offline caching and update handling remain in Stage 2.
 - Known limitations: prayer and exercise requirements are undecided; external service terms and security approaches must be reviewed before their respective integrations.
-- Next recommended task: review the Stage 0 changes and confirm the documentation checks, then propose a focused GitHub connection task for approval before changing remotes, committing or publishing.
+- Next recommended task: present a focused Stage 1 implementation plan for the basic application structure, responsive layout and navigation, and wait for approval. Plan the initial Pages deployment at the end of that stage for phone testing.
 
 ## Validation
 
-- Before editing: read AGENTS.md and PLAN.md completely; confirmed a clean Git working tree on main; reviewed the existing .gitattributes.
-- Performed: reviewed the final documentation/configuration diff; git diff --check passed; verified all four changed files use LF with a final newline and UTF-8 without a BOM.
-- Performed: checked ignore rules against sample environment, credential, private export, temporary and editor paths. These paths are ignored; sanitised .env.example and standard HTML/CSS/JavaScript/PWA source paths remain allowed. No sample files were created.
-- Performed: final Git status contains only the intended changes to AGENTS.md, PLAN.md and .gitattributes, plus the new .gitignore. No files were staged or committed.
-- Check limitation resolved: the sandbox blocked the initial PowerShell byte inspection; the approved read-only retry verified the file encodings and line endings.
-- Ignore-rule limitation: patterns do not detect arbitrary sensitive content or remove files already tracked by Git. Review file contents before any future commit; example environment files must contain placeholders only.
-- Browser console, phone-width and offline tests: not applicable to this documentation/configuration task; no app exists yet.
-- User review: pending. Review the changed documents, stage criteria and ignore patterns before confirming Stage 0.
+- Previous repository preparation: documentation/configuration diff and whitespace checks passed; all four prepared files used LF with a final newline and UTF-8 without a BOM; sample ignore rules excluded local/private paths while allowing sanitised environment examples and app source paths.
+- This task: read AGENTS.md and PLAN.md completely; used read-only Git commands to verify a clean initial working tree on main, origin's URL, branch tracking and local HEAD.
+- Remote verification: git ls-remote --symref origin HEAD refs/heads/main confirmed that GitHub HEAD points to main and the remote branch matches local HEAD. The network-restricted sandbox blocked the first attempt; the approved read-only retry succeeded without fetching or changing Git refs.
+- User review: AGENTS.md, PLAN.md, .gitignore and .gitattributes approved by the user; the Stage 0 finalisation plan was also approved.
+- Final documentation checks passed: reviewed the PLAN.md diff and full README.md; git diff --check reported no whitespace issues; both files use LF with a final newline and UTF-8 without a BOM; README.md is not ignored and its local documentation links resolve. Git status shows only modified PLAN.md and new README.md. Nothing was staged, committed or pushed.
+- Browser console, phone-width and offline tests: not applicable to this documentation-only task; no app exists yet. Deployed phone testing is required in Stage 1.
+- Ignore-rule limitation: patterns do not detect arbitrary sensitive content or remove already tracked files. Personal records and credentials must stay out of this public repository.
 
 ## Progress log
 
 - 2026-12-22: Created AGENTS.md and PLAN.md with project rules, planned modules, and build stages. No app code added. Phone-width testing is not applicable to this documentation-only task.
 - 2026-12-22: With the implementation plan approved, expanded project rules, named the app Kaizora, reorganised the roadmap into stages 0-14 with completion criteria, and prepared LF line endings and minimal ignore rules. No app files, packages, service integrations, commits or publishing added. Diff/whitespace, LF/encoding and sample ignore-rule checks passed; only the four intended files changed. User review remains pending; Stage 0 is not fully complete.
+- 2026-12-22: Following user approval of the project documents and confirmation of public GitHub publication, verified the clean local main branch, origin URL and matching local/remote commit using read-only Git commands. Marked Stage 0 complete, moved initial Pages deployment to the end of Stage 1 for phone testing, retained PWA work in Stage 2, added README.md and set Stage 1 as next. Documentation review, whitespace, encoding, local-link and final Git status checks passed. No application features, dependencies, commits, pushes or Pages configuration changes made.
