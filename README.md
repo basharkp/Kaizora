@@ -2,7 +2,7 @@
 
 Kaizora is a planned evidence-informed personal development system. It aims to help the user understand behaviour, identify barriers, choose appropriate strategies and review improvement over time, alongside practical tools for daily priorities, focus and personal goals.
 
-The guiding cycle is **Assess → Analyse → Intervene → Track → Adapt**. It applies where useful, without forcing psychological assessments into every feature. No research, instrument or scientific effectiveness has yet been verified for the app.
+The guiding cycle is **Assess → Analyse → Intervene → Track → Adapt**. It applies where useful, without forcing psychological assessments into every feature. Preliminary source verification is recorded in RESEARCH.md; no clinical validity or effectiveness is established for Kaizora, and questionnaire redistribution/translation permissions remain unresolved.
 
 ## Original planned features
 
@@ -42,7 +42,7 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 
 Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. No application features, questionnaires or scientific scoring have been implemented.
 
-A scientific research and requirements phase now precedes Stage 1. The research, assessment and feature registers are established, but research and scientific details remain pending. Documentation preparation does not establish scientific validity or complete the research phase.
+A scientific research and requirements phase now precedes Stage 1. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched, R03/R04 incomplete and R05-R10 pending. Scientific details and instrument permissions remain unresolved; this does not complete the research phase or establish app validity.
 
 After that phase and user approval, Stage 1 covers the basic structure, responsive layout and navigation, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
 

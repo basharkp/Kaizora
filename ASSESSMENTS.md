@@ -1,77 +1,126 @@
 # Kaizora Assessment Planning
 
-Status: planning only. No instrument, questionnaire, scoring algorithm, threshold or reassessment interval is selected or authorised. Scientific details remain pending verified research in [RESEARCH.md](RESEARCH.md) and user approval. This document is not a questionnaire and contains no personal responses.
+Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03/R04 preliminary and incomplete. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
+
+## Approved user requirements
+
+- Adults aged 18 and above.
+- Initial context: personal development for adult working professionals, retaining compatibility with other adults.
+- Languages: English and Malayalam. This approves product language support, not the validity or reproduction of any translated questionnaire.
+- Assessment structure: modular; ongoing assessment adaptive and voluntary.
+- Analysis: transparent local JavaScript rules; no paid services or external AI APIs.
+- Keep validated assessments, custom reflection and behavioural measurements separate. No diagnosis, invented severity thresholds or clinical classifications.
+
+### Assessment areas
+
+1. Procrastination.
+2. Time management.
+3. Focus and concentration.
+4. Motivation.
+5. Self-discipline.
+6. Goal setting.
+7. Habits and routines.
+8. Stress and emotional regulation.
+9. Digital distractions.
+10. Sleep and energy.
+11. Work-life balance.
+12. Confidence and self-efficacy.
+
+Area inclusion is approved scope for research/requirements, not evidence that one instrument measures every area. No questionnaires or interventions for the remaining areas are selected.
 
 ## Assessment purpose
 
-Proposed purpose: describe the current situation, identify possible barriers, choose an appropriate strategy and review progress through Assess -> Analyse -> Intervene -> Track -> Adapt. Initial personal and procrastination assessments are proposed entry points, not diagnostic services.
+Use Assess -> Analyse -> Intervene -> Track -> Adapt to support understanding, user-chosen action and review. Procrastination planning must cover level, possible reasons, triggers, effects and potential solutions.
 
-Pending: agree which questions the assessment should answer and which decisions would follow. Do not collect information without an agreed purpose.
+Keep these layers separate: a suitable authorised scale may describe self-reported level; voluntary custom reflection may explore reasons, triggers and life effects; behavioural records describe agreed observations; verified evidence may inform proposed strategies. A procrastination score does not itself identify causes or prescribe a solution.
 
 ## Intended population
 
-Pending user requirements: age group, language, context, accessibility needs and whether evidence applies to that population. Do not assume validation in one population, language or setting transfers to another.
+Adults 18+, initially working professionals, with compatibility for other adults. English and Malayalam support is approved. Accessibility needs, reading burden, working contexts and instrument suitability across groups remain to be specified.
+
+Evidence from European, online or student samples does not establish suitability for all adult professionals or Malayalam-speaking users. Malayalam validation remains unverified; no claim of equivalent English/Malayalam scores is authorised.
 
 ## Assessment instruments
 
-| Type | Proposed role | Status |
+| Type or candidate | Planning decision | Scientific/permission status |
 | --- | --- | --- |
-| Validated psychological assessment | Only if necessary, suitable and authorised; record exact version and source | Pending research; none selected |
-| Custom self-reflection questionnaire | Voluntary goals, barriers and experience; label custom and not clinically validated | Pending approval; no questions drafted |
-| Behavioural metric | Descriptive record of app activity or user-reported behaviour with explicit units and limitations | Pending definitions; no composite score selected |
+| IPS-9, Irrational Procrastination Scale | Preferred procrastination shortlist | Preliminary measurement evidence recorded in R02; research/clinical permission identified; public application redistribution and Malayalam translation unresolved |
+| PPS, Pure Procrastination Scale | Alternative shortlist | Exact version, interpretation, population fit and intended-use/translation permissions require review |
+| GSE, General Self-Efficacy Scale | Candidate for confidence/self-efficacy, not approved | Official documentation reviewed in R01/S09-S10; applicability, Malayalam evidence and intended app rights unresolved |
+| Other validated psychological assessments | None selected | Research and approval required for each intended area/population/language |
+| Custom self-reflection | Separate voluntary reflection layer | Clearly label custom and not clinically validated; wording/design still pending, no questions drafted |
+| Behavioural measurements | Separate descriptive records | Units, observation limits and collection approval pending; no composite scientific score selected |
 
-Map initial assessment to R01, procrastination assessment to R02 and later proposals to R03-R10 in the research register. Do not force assessments into every feature.
+Validated instruments must not be silently shortened, reworded or translated. Modular/adaptive use should route the user to optional relevant modules; it does not authorise skipping items or changing an instrument's scoring. Any adaptive administration claim needs its own evidence and permission review.
 
 ## Scientific validity
 
-Pending: verify relevant validity, reliability, population/language suitability, limitations and evidence for interpreting change. Record what the evidence supports and does not support. Selecting an instrument does not validate the app, a custom adaptation or a recommendation engine.
+See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03/R04 incomplete. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
+
+Still pending: target-population/language suitability, detailed validity/reliability appraisal, missing-response rules, interpretation of change and independent replication. Clearly distinguish source findings from product hypotheses and user requirements.
 
 ## Questionnaire permissions
 
-Pending: rights holder, instrument/version, permission source, reproduction, digital use, scoring, translation/adaptation, attribution, cost restrictions and verification date. Public availability does not grant reuse rights.
+The supplied summary that IPS research/clinical-use permission exists was independently corroborated on the official page (S08). This does not resolve public repository/deployed-app redistribution or Malayalam translation. PPS rights require separate review.
 
-Implementation remains blocked until the intended use is permitted and approved. Preserve authorised validated wording and scoring. Do not silently shorten, rewrite or translate an instrument while retaining validation claims.
+The official GSE FAQ identifies study-use/reproduction permission with attribution (S10); this scoped check is not blanket clearance for Kaizora redistribution or translation. GSE remains a candidate.
+
+Before implementation, document exact instrument/version, rights holder, allowed digital use/redistribution, translation/adaptation, attribution, cost restrictions, evidence of permission and verification date. No items are reproduced in these documents. No contact with rights holders is authorised by this documentation task.
 
 ## Scoring and interpretation
 
-Pending: authorised scoring instructions, missing-response handling, applicable norms, interpretation limits and any supported thresholds. Do not invent scores, risk bands, clinical cutoffs or meaningful-change thresholds.
+No Kaizora scoring algorithm, severity bands, clinical labels or meaningful-change thresholds are approved. Candidate scoring instructions must be verified for the exact permitted version before implementation. The official GSE FAQ does not endorse generic high/low cutoff categorisation (S10).
 
-Keep validated scores, custom reflection and behavioural metrics visibly distinct. Never present a custom score as clinically validated, infer a diagnosis or claim that a score explains the cause of behaviour. Explain uncertainty in beginner-friendly language.
+Present validated scale results, custom reflection and behavioural measures distinctly. A custom score must never be called clinically validated. Do not infer diagnosis, cause, attention or intent from a score or sparse activity record.
 
 ## Potential contributing factors
 
-Pending research and user agreement: relevant factors/contexts, voluntary reporting and permissible inferences. No factor taxonomy or causal model is asserted here.
+R03 records preliminary research leads, not an exhaustive factor taxonomy or causal model. Source-associated factors, user-reported reasons and observed triggers are different evidence types. Let the user correct or reject a hypothesis.
 
-Any future analysis should distinguish user reports, observed associations and untested hypotheses. Let the user correct or reject interpretations. Effects across areas of life should be user-described, not inferred as clinical impairment.
+Proposed reflection about reasons, contexts and effects needs user-approved wording. Do not infer mental health conditions or impairment from the approved stress, focus, sleep or confidence areas. Unassessed causes remain unknown.
 
 ## Intervention mapping
 
-Pending: verified sources, population/context fit, transparent rule conditions, rationale, limitations, outcome definitions and approval. Link mapping decisions to research and feature entries before implementation.
+R04 records preliminary evidence about treatments, time management and planning strategies. Detailed recommendation rules are unapproved. A study of treatment packages or goal attainment does not validate a five-minute timer, a personalised app rule or clinical care.
 
-Prefer understandable rules and user choice. Allow a strategy to be skipped or stopped. A recommendation is a suggestion, not a diagnosis or guarantee. External AI use is not approved; sensitive data transmission requires explicit approval.
+Approved analysis approach: transparent local JavaScript rules; no paid services or external AI APIs. Future rules must explain inputs, rationale, evidence and uncertainty; recommendations remain voluntary and non-diagnostic, with options to skip, correct or stop.
+
+Still pending: rule conditions, source-specific limits, appropriate outcomes, population fit and user-approved implementation scope. Do not present an observed improvement as causal proof of an intervention's effect.
 
 ## Reassessment frequency
 
-Pending verified instrument guidance and agreement on burden, recall periods and the decision being evaluated. Proposed daily check-ins and weekly reviews do not establish that a validated assessment should repeat daily or weekly.
+Ongoing assessment is approved as adaptive and voluntary. Exact reassessment intervals remain pending instrument guidance, burden/recall review and approval.
 
-Do not infer intervention effectiveness from a score change alone. Consider missing observations, context, simultaneous changes and alternative explanations. This plan authorises no causal or statistical significance claim.
+Daily check-ins and weekly self-review are proposed usability schedules, not validated assessment intervals. They must not automatically repeat a validated questionnaire daily/weekly or silently change its reference period. No streak pressure or punishment for skipped entries.
+
+## Proposed optional Personal Discovery Centre
+
+Proposed product decision, not an approved feature implementation: an optional centre with independent modules for the twelve assessment areas. Users could choose, skip or revisit modules without a mandatory all-area battery or a global clinical score.
+
+Keep language availability, instrument permissions, measurement type and limits visible for each module. English/Malayalam interface support must not imply validated questionnaires exist in both languages. Scope and navigation require separate user approval; see F27 in [FEATURES.md](FEATURES.md).
+
+## PWA observation limitations
+
+[RESEARCH.md](RESEARCH.md) T01 records technical documentation: page visibility concerns Kaizora's document; idle signals have limited support/permission requirements; background timers may be throttled.
+
+Do not promise standard PWA access to phone-wide per-app usage, external app identity, screen-time totals, app blocking or reliable continuous background monitoring. A hidden page is not proof of distraction, and an active page is not proof of focus. Proposed alternatives are voluntary manual reports and explicitly limited in-app records; native integrations and phone data imports are not approved.
 
 ## Privacy requirements
 
-- Responses, results, behavioural records and notes are private; never place them in the repository or these documents.
-- Define minimum necessary data and explain its purpose before collection. Participation and disclosures should be voluntary.
-- Plan local storage and safe export/import before relying on records. Keep backup files private.
-- Preserve data during migrations and updates; never clear it without explicit confirmation.
-- Do not transmit sensitive information externally without explicit approval. No telemetry, external AI or cloud assessment processing is authorised here.
-- Firebase remains separately gated with authentication and restrictive rules. Agree which records, if any, may sync before implementation.
-- Research storage, retention, access and deletion requirements before approving assessment implementation.
+- Assessment responses/results, tasks, notes, prayer records and behavioural records are private; never place them in this repository or planning documents.
+- Define minimum necessary data and its purpose before collection; participation and disclosures remain voluntary.
+- Use approved local storage and export/import backups before relying on records; backup files stay private.
+- Preserve records during migrations and updates; never clear data without explicit confirmation.
+- No sensitive external transmission without explicit approval. No telemetry, external AI APIs or cloud assessment processing is authorised here.
+- Future Firebase sync remains separately gated with authentication and restrictive rules; no change to its roadmap approval requirements.
+- Storage, retention, access, deletion and consent details still require review. Adaptive analysis remains local.
 
 ## Known limitations
 
-No research has been verified, rights checked or clinical validity established for Kaizora. Population, exact fields, scoring, interpretation, interventions and measurement schedules remain pending.
-
-Self-report and behavioural records may be incomplete or context-dependent; proposed analytics must not overstate their meaning. Never diagnose mental health conditions or use guilt, punitive gamification or misleading conclusions.
+Preliminary research is not a completed scientific review. IPS-9/PPS shortlisting does not grant implementation rights; GSE is unapproved. Malayalam validation and translation rights remain unresolved. No validity or effectiveness is established for Kaizora's proposed modules or rules.
 
 ## Approval gate and next decisions
 
-Research first, then review verified evidence, permissions and requirements with the user. Explicitly defer unsupported ideas. Separate approval is required for implementation. Keep evidence status in RESEARCH.md and feature status in [FEATURES.md](FEATURES.md) aligned with [PLAN.md](PLAN.md).
+Recommend completing essential instrument/translation permissions, population/language applicability, privacy and a minimal transparent rule specification first. Recommend deferring remaining module-specific research to the relevant implementation stage, subject to user approval; evidence gates still apply before any scientific claim or questionnaire implementation.
+
+The research phase remains incomplete. Explicitly defer unsupported modules if approved, without relabelling custom reflection as validated. Separate implementation approval remains necessary. Keep [PLAN.md](PLAN.md), RESEARCH.md and FEATURES.md aligned.

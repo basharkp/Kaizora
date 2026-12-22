@@ -1,6 +1,6 @@
 # Kaizora Feature Requirements Register
 
-Status: planning only; no application feature is implemented. Original scope is retained; expanded ideas are not approved for implementation or scientifically verified.
+Status: planning only; no application feature is implemented. Original scope is retained. Adult, bilingual, modular and local-analysis requirements are approved; proposed features remain unimplemented and require evidence/permission review and implementation approval.
 
 ## Scope and status
 
@@ -10,11 +10,26 @@ Status: planning only; no application feature is implemented. Original scope is 
 - Development status, scope and evidence status are separate. All entries below are not started.
 - Firebase remains a future roadmap item requiring separate approval, described as optional future sync in README.md. It is not required for local use. TMDB also retains its separate approval and security/free-tier gate.
 
+## Approved assessment requirements (2026-12-23)
+
+- Population: adults aged 18+, initially working professionals while compatible with other adults.
+- Languages: English and Malayalam; interface language support is separate from questionnaire translation rights and validation.
+- Modular structure; adaptive and voluntary ongoing assessment.
+- Transparent local JavaScript rules; no paid services or external AI APIs.
+- Areas: procrastination; time management; focus and concentration; motivation; self-discipline; goal setting; habits and routines; stress and emotional regulation; digital distractions; sleep and energy; work-life balance; confidence and self-efficacy.
+- Validated instruments, custom reflection and behavioural measurements stay separate. IPS-9 is the preferred procrastination shortlist; PPS alternative; GSE candidate only. No questionnaire implementation, translation, thresholds or clinical classes approved.
+- Adaptation routes users to independent voluntary modules; it does not authorise altering validated wording, item coverage, reference periods or scoring.
+- Procrastination planning covers level, possible reasons, triggers, effects and potential solutions, with each layer labelled by its measurement/evidence type.
+- Recommendations remain explainable, voluntary and non-diagnostic. Daily/weekly check-ins are proposed usability cadences, not validated reassessment intervals.
+- Standard PWA observations must not be presented as phone-wide external app monitoring or objective attention measurement. See RESEARCH.md T01 and ASSESSMENTS.md.
+
+Evidence findings and unresolved rights are recorded separately in [RESEARCH.md](RESEARCH.md); approved requirements do not establish instrument validity. The optional Personal Discovery Centre (F27) remains proposed.
+
 ## Shared acceptance criteria
 
 All features must preserve privacy, existing data and scope; use approved free technology; pass relevant mobile-width, console and offline checks; and receive user confirmation before stage completion. Data features require safe export/import and migration checks. Existing stage criteria in [PLAN.md](PLAN.md) also apply.
 
-Scientific features additionally require verified evidence/limitations in [RESEARCH.md](RESEARCH.md), approved assessment purpose/population/permissions/interpretation where relevant in [ASSESSMENTS.md](ASSESSMENTS.md), and user approval. No diagnosis, unsupported causal claims, fabricated thresholds, guilt or punitive mechanics. Distinguish validated assessments, custom reflection and behavioural metrics. Prefer transparent rules; sensitive external data transmission is not approved.
+Scientific features additionally require verified evidence/limitations in [RESEARCH.md](RESEARCH.md), approved assessment purpose/population/permissions/interpretation where relevant in [ASSESSMENTS.md](ASSESSMENTS.md), and user approval. No diagnosis, unsupported causal claims, fabricated thresholds, guilt or punitive mechanics. Distinguish validated assessments, custom reflection and behavioural metrics. Use transparent local JavaScript rules; no paid services or external AI APIs; sensitive external data transmission is not approved.
 
 Required data below is a proposed minimum, not permission to collect it. Never place personal records in this register. Each entry includes all required fields; shared criteria supplement its specific acceptance criteria.
 
@@ -79,7 +94,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Support starting and focusing.
 - User problem addressed: The user may struggle to start or describe a barrier.
 - Proposed functionality: Just 5 minutes timer, focus timer and What is stopping me note.
-- Scientific basis, where applicable: Original tools retained; effectiveness and intervention claims pending R02/R04.
+- Scientific basis, where applicable: Original tools retained; R02 is partial and R04 preliminary/incomplete. No effectiveness claim for these app tools is established.
 - Required data: Timer settings/state and voluntary barrier note.
 - Dependencies: Stage 5; storage/backups; research for scientific claims.
 - Acceptance criteria: Timer controls work; background/reload limits documented; private notes persist and round-trip through backups. Shared criteria also apply.
@@ -197,11 +212,11 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; research and user approval required.
 - Purpose: Understand the starting situation.
 - User problem addressed: Goals, context and barriers are not organised.
-- Proposed functionality: Voluntary initial overview; authorised instrument only if justified.
-- Scientific basis, where applicable: Pending R01; none selected.
+- Proposed functionality: Independent voluntary assessment modules for approved areas; optional discovery-centre entry point proposed. Suitable authorised instruments only if justified.
+- Scientific basis, where applicable: R01 partially researched; official GSE resources reviewed, GSE remains a candidate only. Full applicability and permissions pending.
 - Required data: Minimum voluntary responses/context; fields pending.
 - Dependencies: Research phase; assessment approval; storage/backups before real records.
-- Acceptance criteria: Purpose/population agreed; permissions verified if applicable; measure type clear; no diagnostic interpretation. Shared criteria also apply.
+- Acceptance criteria: Approved adult/context/language constraints honoured; permissions and language suitability resolved before instrument use; type/limits clear; optional participation; no diagnosis or all-area clinical score. Shared criteria also apply.
 - Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
 
 ### F15: Procrastination assessment
@@ -210,11 +225,11 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; research and user approval required.
 - Purpose: Explore reported procrastination.
 - User problem addressed: Barriers may need structured exploration.
-- Proposed functionality: Approved reflection or a suitable authorised instrument; design pending.
-- Scientific basis, where applicable: Pending R02; no wording, scores or thresholds selected.
+- Proposed functionality: IPS-9 preferred shortlist, PPS alternative; separately labelled reflection about possible reasons, triggers and effects, plus research-reviewed potential solutions. Items/design not implemented.
+- Scientific basis, where applicable: R02 partially researched; S02/S03/S05 provide preliminary measurement evidence and S08 limited permissions. Public redistribution, Malayalam translation/validation and detailed scoring interpretation unresolved.
 - Required data: Approved responses and instrument/version metadata if selected.
-- Dependencies: R02; ASSESSMENTS.md; storage/backups.
-- Acceptance criteria: Preserve authorised wording/scoring; explain limitations; never call custom reflection validated. Shared criteria also apply.
+- Dependencies: R02; exact instrument/version and intended-use permissions; English/Malayalam applicability review; ASSESSMENTS.md; storage/backups.
+- Acceptance criteria: No items reproduced until authorised; preserve approved wording/scoring; no severity thresholds or clinical labels; separate level, reflection, observations and solutions; never call custom reflection validated. Shared criteria also apply.
 - Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
 
 ### F16: Behavioural profile
@@ -224,7 +239,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Summarise patterns.
 - User problem addressed: Records may be difficult to interpret together.
 - Proposed functionality: Transparent descriptive summary the user can correct.
-- Scientific basis, where applicable: Pending R03; no personality/diagnostic model selected.
+- Scientific basis, where applicable: R03 preliminary/incomplete; no personality, diagnostic or causal profile model selected.
 - Required data: Approved records, context and provenance.
 - Dependencies: R03; approved inputs and rules.
 - Acceptance criteria: Summary traces to inputs; gaps/uncertainty visible; no fixed personality or diagnostic labels. Shared criteria also apply.
@@ -237,7 +252,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Explore possible barriers.
 - User problem addressed: Recurring situations may be unclear.
 - Proposed functionality: User-confirmed associations/hypotheses and user-described effects across life areas.
-- Scientific basis, where applicable: Pending R03; no causal model asserted.
+- Scientific basis, where applicable: R03 preliminary/incomplete; association leads do not establish individual causes.
 - Required data: Voluntary context/trigger notes and relevant events.
 - Dependencies: R03; minimum data agreement and storage/backups.
 - Acceptance criteria: User can correct/reject hypotheses; separate reports, associations and causes; do not infer clinical impairment. Shared criteria also apply.
@@ -249,8 +264,8 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; research and user approval required.
 - Purpose: Suggest relevant strategies with explanations.
 - User problem addressed: The user needs help choosing an approach.
-- Proposed functionality: Transparent rule-based suggestions, rationale and user choice.
-- Scientific basis, where applicable: Pending R04; no mapping verified.
+- Proposed functionality: Transparent local JavaScript suggestions with rationale, evidence limits and user choice; no paid services or external AI APIs.
+- Scientific basis, where applicable: R04 preliminary/incomplete; treatment, time-management and planning research does not validate a Kaizora recommendation mapping.
 - Required data: Approved barriers/context, preferences and selected approach.
 - Dependencies: Verified evidence; approved rules; assessment decisions if relevant.
 - Acceptance criteria: Trace suggestions to rules/sources; allow skip/stop; show limits; no guarantee, diagnosis or unapproved transmission. Shared criteria also apply.
@@ -288,7 +303,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; research and user approval required.
 - Purpose: Revisit the agreed baseline.
 - User problem addressed: Change needs a consistent review method.
-- Proposed functionality: Repeat only at a justified, agreed interval.
+- Proposed functionality: Adaptive voluntary module invitations and reassessment only at justified, agreed intervals; do not adapt validated items without evidence/permission.
 - Scientific basis, where applicable: Pending R06; no interval/change threshold selected.
 - Required data: Repeated observations and measure/version metadata where applicable.
 - Dependencies: R06; guidance, permission and comparability review.
@@ -361,3 +376,18 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Dependencies: Stage 14; explicit request, requirements and implementation approval.
 - Acceptance criteria: Agreed tracking protects privacy and data, supports backups and relevant offline use; user confirms phone tests. Shared criteria also apply.
 - Development status: Not started; requirements undecided.
+
+## Proposed optional product capability
+
+### F27: Personal Discovery Centre
+
+- Feature name: Personal Discovery Centre.
+- Scope: Proposed optional capability; user approval required before implementation.
+- Purpose: Offer independent entry points to personal assessment areas.
+- User problem addressed: An all-area mandatory assessment could be burdensome or irrelevant.
+- Proposed functionality: Optional centre for the twelve approved areas, allowing users to choose, skip or revisit modules with transparent local suggestions; no mandatory full battery or global clinical score.
+- Scientific basis, where applicable: R01/R02 partially researched; R03/R04 preliminary/incomplete. The centre is a product proposal, not a validated assessment framework.
+- Required data: Minimum module preferences and approved local records; precise fields and retention pending. No personal records in the repository.
+- Dependencies: User approval of centre scope/navigation; F14/F15 and relevant later modules; per-instrument rights, population/language review, privacy and storage/backups. General Self-Efficacy Scale remains a candidate only.
+- Acceptance criteria: Centre is optional; independent modules can be skipped; English/Malayalam UI availability does not imply questionnaire validation; validated/custom/behavioural types and limitations visible; adaptive rules explained; no changes to validated item/scoring requirements; no external app monitoring, paid services or external AI APIs. Shared criteria apply.
+- Development status: Not started; proposed scope and implementation require approval. No implementation stage allocated.

@@ -6,7 +6,7 @@ A personal, mobile-first PWA built with plain HTML, CSS and JavaScript. Use free
 
 ## Vision and continuous improvement framework
 
-Kaizora is a planned evidence-informed personal development system that helps the user understand behaviour, identify barriers, choose appropriate interventions and measure improvement. This is a design direction; no scientific evidence or instruments have yet been verified for the app.
+Kaizora is a planned evidence-informed personal development system that helps the user understand behaviour, identify barriers, choose appropriate interventions and measure improvement. This is a design direction. Preliminary source checks are recorded in RESEARCH.md; no clinical validity or effectiveness is established for Kaizora or its proposed modules.
 
 **Assess → Analyse → Intervene → Track → Adapt**
 
@@ -91,6 +91,20 @@ These are proposals, not approved instruments or implemented features. Research 
 
 - Optional module; requirements and scope must be agreed before implementation.
 
+## Approved assessment requirements (2026-12-23)
+
+- Adults aged 18+, initially adult working professionals while compatible with other adults.
+- English and Malayalam support; modular structure and adaptive voluntary ongoing assessment.
+- Transparent local JavaScript analysis; no paid services or external AI APIs.
+- Twelve approved research/requirements areas are listed in ASSESSMENTS.md: procrastination, time management, focus/concentration, motivation, self-discipline, goal setting, habits/routines, stress/emotional regulation, digital distractions, sleep/energy, work-life balance and confidence/self-efficacy.
+- IPS-9 preferred shortlist and PPS alternative; GSE candidate only. No instrument implementation, questionnaire reproduction, clinical classes or invented severity thresholds approved.
+- Procrastination planning covers level, possible reasons, triggers, effects and potential solutions, keeping validated assessments, custom reflection and behavioural measurements separate.
+- Public-app redistribution, Malayalam translation permissions and Malayalam validation remain unresolved. Limited research/clinical permissions do not resolve all intended uses.
+- Proposed optional Personal Discovery Centre: independent modules, user choice and no mandatory full battery. It is not approved for implementation.
+- Adaptive recommendations must be transparent, voluntary and non-diagnostic. Daily/weekly check-ins are usability proposals, not validated assessment intervals. PWA limits on external phone-app monitoring must be clear.
+
+Approved product requirements, proposed design choices, independently checked findings, unresolved permissions and pending scientific work are labelled separately in RESEARCH.md, ASSESSMENTS.md and FEATURES.md.
+
 ## Shared requirements and completion gate
 
 - Prioritise mobile usability, offline functionality and GitHub Pages compatibility, including repository-relative asset paths.
@@ -116,15 +130,15 @@ These are proposals, not approved instruments or implemented features. Research 
 
 ### Scientific research and requirements phase (before Stage 1)
 
-- Status: pending. Planning registers are established; scientific research is not complete.
+- Status: in progress, incomplete. Approved requirements and preliminary sources are recorded. R01/R02 are partially researched, R03/R04 preliminary and incomplete; R05-R10 remain pending.
 - Preserve Stage 0 as complete and retain all Stage 1-14 numbering and existing requirements.
-- Agree the intended population, goals, scope and burden of proposed capabilities.
+- Population, initial context, languages, modularity and local analysis constraints are approved as recorded above. Specific goals, burden, instrument suitability and implementation details still require review.
 - Research peer-reviewed literature, systematic reviews and established frameworks; verify sources directly and record evidence quality, relevance and limitations in RESEARCH.md.
 - Review candidate assessments for validity in the intended population, authorised wording/scoring, reproduction and translation rights, and free-use compatibility. Leave unverified instruments and thresholds pending.
 - Define user-approved reflection, behavioural metrics, transparent recommendation rules, privacy boundaries and non-punitive gamification requirements. Do not implement questionnaires without a separately approved implementation task.
 - Record assessment decisions in ASSESSMENTS.md and approved scope/dependencies in FEATURES.md. Allocate approved capabilities to later tasks without replacing original modules.
 - Completion criteria: agreed research questions reviewed; selected claims, frameworks and instruments have verified sources, limitations and permissions; unsupported items explicitly deferred; intended population, interpretation, privacy and implementation scope reviewed and approved by the user. Pending scientific work must not be labelled complete.
-- Next task: present a focused research plan for initial personal and procrastination assessment requirements and obtain approval before research execution.
+- Next task: review essential research gaps and the proposed sequencing with the user. Prioritise intended-use/translation permissions, language/population applicability, privacy and a minimal local recommendation specification; recommend module-specific research at its implementation stage only with user approval. Do not waive unresolved gates or mark pending research complete.
 
 ### Stage 1: Basic application structure, responsive layout, navigation and initial GitHub Pages deployment
 
@@ -201,23 +215,24 @@ These are proposals, not approved instruments or implemented features. Research 
 
 ## Current status
 
-- Stage 0 remains complete. Public GitHub publication and the connection were verified during Stage 0 finalisation; visibility was confirmed by the user.
-- Repository: https://github.com/basharkp/Kaizora, branch main. Historical verification matched local and remote main at 43aa41aee1f1a2b77fa1f57067016a5de9334efc; this is not a fresh remote comparison for this task.
-- The working tree was clean on main, tracking origin/main, before this framework documentation task.
-- The scientific research and requirements phase is pending and precedes Stage 1. Register creation does not complete research; no scientific sources, instruments, scoring methods or questionnaire permissions have been verified in this task.
-- No app has been built. Stages 1-14 remain unstarted. Original modules and stage requirements are retained; new scientific capabilities require research and user approval. Exercise remains optional and prayer requirements undecided.
-- Initial Pages deployment remains at the end of Stage 1 with separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages or external service configuration is changed by this task.
-- Known limitations: intended assessment population, instruments, evidence strength, permissions, scoring, interpretation, intervention mappings and reassessment schedules remain pending. No clinical validation or effectiveness is claimed.
-- Next recommended task: propose a focused research and requirements plan for initial personal and procrastination assessments, including intended population and evidence/permission checks, and wait for approval. Stage 1 follows the research phase and user-approved scope.
+- Stage 0 remains complete. Public publication/connection verification belongs to its recorded history; no fresh remote comparison was needed for this documentation task.
+- Existing repository: https://github.com/basharkp/Kaizora, branch main. Git status was clean on main tracking origin/main before editing on 2026-12-23.
+- Adult population/context, English/Malayalam, modular/adaptive voluntary assessment and local JavaScript analysis requirements are approved. No paid services or external AI APIs.
+- R01 and R02 are partially researched, not complete; R03/R04 have preliminary findings and remain incomplete. R05-R10 remain pending. RESEARCH.md records all ten supplied sources, inspected alternatives/scopes, access limitations and technical PWA references.
+- IPS-9 is the preferred procrastination shortlist, PPS alternative; GSE candidate only. Official IPS research/clinical-use permission was corroborated, but public redistribution and Malayalam translation rights remain unresolved. Malayalam validation remains unverified.
+- Personal Discovery Centre is a proposed optional capability, not approved implementation. Daily/weekly schedules remain usability proposals; exact reassessment intervals and rules remain pending.
+- No app, questionnaires, scoring or recommendation engine has been implemented. Stages 1-14 remain unstarted; exercise optional, prayer requirements undecided. Initial Pages deployment remains at the end of Stage 1 and PWA work in Stage 2, with existing approvals required.
+- Next recommended task: agree the essential-research checklist and resolve intended-use/translation permissions and population/language suitability before assessment implementation. Consider deferring module-specific research until its implementation stage, subject to user approval; do not claim that deferral is already approved.
 
 ## Validation
 
-- Historical repository preparation and Stage 0 finalisation: documentation/configuration diffs, whitespace, LF/encoding, sample ignore rules and local links passed their recorded checks. The user approved the original documents/configuration; read-only Git commands verified the connection and matching commits at that time.
-- Current task: read AGENTS.md, PLAN.md and README.md completely; confirmed a clean Git starting state. The user approved the scientific framework documentation plan.
-- Current documentation verification passed: reviewed the six documents; confirmed original agent rules, modules, shared requirements, completed Stage 0 history, numbered stage requirements and prior progress entries are preserved. All 10 research topics are pending; all 26 feature entries contain the required fields and are not started; all 11 assessment planning sections are present. Local Markdown links, LF/final-newline/no-BOM encoding, whitespace and the six-file Git change scope passed checks. Browser/phone/offline checks remain not applicable.
-- Scientific verification: not performed. Topics, references, evidence quality, questionnaire permissions and assessment details remain pending. No references were populated from memory and no questionnaires or scores were implemented.
-- Browser console, phone-width and offline tests: not applicable to this documentation-only task; no app exists. Deployed phone testing remains required in Stage 1.
-- Privacy: public documents contain planning only, never assessment responses or personal records. Ignore patterns do not detect all sensitive content or remove tracked files; review content before future commits.
+- Historical documentation work: previous checks and approvals are retained in the progress log; the 2026-12-22 framework setup did not perform scientific verification.
+- Current task (2026-12-23): read all six project documents and checked Git status before editing. User approved the documentation/source-verification plan.
+- Source verification: checked accessible official, publisher and bibliographic sources without reproducing questionnaire items. DOI/PMC/PubMed access failures and verified alternate versions are recorded per source; some checks were abstract/preview only, not full methodological appraisals. No scores, thresholds or permissions were invented.
+- Current documentation checks passed: reviewed source claims against inspected scopes and distinguished supplied requirements from findings/permissions; preserved R01-R10, F01-F26, original modules, numbered stages and all prior log entries. Confirmed 10 scoped source records, proposed F27, twelve assessment areas and required fields. Local links, LF/final-newline/no-BOM, whitespace and five-file Git scope checks passed. R01/R02 partial, R03/R04 incomplete and R05-R10 pending; no runtime phone tests performed.
+- Research limitations: no completed systematic review or formal certainty grade; public distribution/translation rights, Malayalam validity, population transfer, scoring interpretation and exact intervention rules remain pending.
+- Phone-width, browser console and offline runtime tests: not applicable to documentation only; no app exists. T01 is a documented platform-boundary review, not a phone/browser implementation test.
+- Privacy: public documents contain no personal assessment records. Nothing was installed, committed, pushed or published in this task.
 
 ## Progress log
 
@@ -225,3 +240,4 @@ These are proposals, not approved instruments or implemented features. Research 
 - 2026-12-22: With the implementation plan approved, expanded project rules, named the app Kaizora, reorganised the roadmap into stages 0-14 with completion criteria, and prepared LF line endings and minimal ignore rules. No app files, packages, service integrations, commits or publishing added. Diff/whitespace, LF/encoding and sample ignore-rule checks passed; only the four intended files changed. User review remains pending; Stage 0 is not fully complete.
 - 2026-12-22: Following user approval of the project documents and confirmation of public GitHub publication, verified the clean local main branch, origin URL and matching local/remote commit using read-only Git commands. Marked Stage 0 complete, moved initial Pages deployment to the end of Stage 1 for phone testing, retained PWA work in Stage 2, added README.md and set Stage 1 as next. Documentation review, whitespace, encoding, local-link and final Git status checks passed. No application features, dependencies, commits, pushes or Pages configuration changes made.
 - 2026-12-22: With the plan approved, established the proposed Assess -> Analyse -> Intervene -> Track -> Adapt framework, added scientific integrity rules, inserted a pending research and requirements phase before Stage 1, created RESEARCH.md, ASSESSMENTS.md and FEATURES.md, and updated README.md. Stage 0 completion, original modules, stage numbering and prior log entries retained. Scientific details remain unverified; documentation preservation, register-field, link, LF/encoding, whitespace and six-file scope checks passed. No app code, questionnaires, dependencies, paid services, commits or pushes added.
+- 2026-12-23: Recorded approved adult/bilingual/modular assessment requirements and twelve areas; checked supplied research sources at documented scopes and recorded unresolved permissions and access limits. R01/R02 partially researched; R03/R04 preliminary and incomplete; R05-R10 pending. IPS-9 preferred shortlist, PPS alternative, GSE candidate only; Malayalam validity and intended redistribution/translation rights unresolved. Added proposed optional F27 Personal Discovery Centre and PWA monitoring limits. Recommended essential-first/module-specific-later research subject to approval. README status aligned; existing history, modules and stages retained. Source/claim, preservation, field, link, LF/encoding, whitespace and five-file scope checks passed; phone tests not applicable. No code, questionnaire items, dependencies, paid services, personal records, commits or pushes.

@@ -1,93 +1,88 @@
 # Kaizora Research Register
 
-Status: planning register established; all topics below are pending verification. No studies, references, instruments, scoring thresholds or findings have been populated from memory. The improvement cycle is a product planning structure; no scientific validation is claimed for it.
+Status (2026-12-23): preliminary research only. R01 and R02 are partially researched, not complete. R03 and R04 contain preliminary findings and remain incomplete. R05-R10 remain pending. No questionnaire reproduction, implementation, clinical classification or Kaizora validation is authorised.
 
-This public register contains evidence and design decisions only. Never enter personal results, notes or identifiable records here.
+This public register contains evidence and design decisions only, never personal assessment responses or records.
+
+## Evidence and decision labels
+
+- Approved user requirement: a product constraint supplied and approved by the user, not scientific evidence.
+- Proposed product decision: a design idea requiring further review and user approval.
+- Independently verified: the stated information was checked in the source/version and scope listed below on 2026-12-23; this is not a completed systematic review.
+- Supplied information: a user-provided summary or decision; retain this label unless corroborated directly.
+- Unresolved permission: no sufficient permission for the specified application use has been established. Research-use permission is distinct from public redistribution and translation.
+- Pending scientific verification: population/language validity, interpretation or intervention mapping has not been established.
+
+A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S10 below supplement them.
 
 ## Verification process
 
-1. Agree the research question, intended population, outcomes and context.
-2. Prefer peer-reviewed research, systematic reviews and established frameworks; consult primary publications and official instrument/rights-holder documentation where appropriate.
-3. Verify authors, year and DOI or reliable URL directly. Record access and verification dates when a source is actually reviewed.
-4. Appraise design, relevance, bias, uncertainty and applicability. Explain evidence quality rather than assuming publication proves effectiveness.
-5. Verify reproduction, scoring, digital use, adaptation, translation and cost permissions. Free access to an article does not grant questionnaire reuse rights.
-6. Distinguish observations, hypotheses and causal findings; record disagreement, missing evidence and limitations.
-7. Link supported proposals to FEATURES.md and ASSESSMENTS.md. Do not implement questionnaires while evidence or rights remain unresolved.
+1. Define the question, population, outcomes and context. Prefer peer-reviewed research, systematic reviews and established frameworks.
+2. Verify authors/year, DOI or reliable URL against primary publications or official instrument sources. Record date, inspected scope and access limitations.
+3. Appraise relevance, design, uncertainty, bias and applicability. The preliminary quality descriptions below are not formal certainty grades or a complete risk-of-bias review.
+4. Separately check digital reproduction, redistribution in a public repository/deployed app, translation/adaptation, attribution and free-use terms. Free article access does not grant all questionnaire rights.
+5. Distinguish reports, associations and causal findings; note disagreement and missing evidence. Preserve authorised instrument wording/scoring if later approved.
+6. Link decisions to ASSESSMENTS.md and FEATURES.md. Do not implement instruments while intended-use rights or suitability remain unresolved.
 
-Statuses: pending; under review; verified for a stated use; blocked by evidence or permissions; deferred. A verified citation alone does not verify its application, licensing or clinical validity.
+Topic statuses: pending; partially researched; preliminary findings, incomplete; verified for a stated use; blocked; deferred with user approval. No topic is marked complete here.
 
-## Entry template
+## Entry fields
 
-Use a separate entry for each reviewed source, retaining its topic ID. Record verified use, reviewer/date and permission evidence in the verification record.
+Every topic retains research topic; scientific framework or instrument; authors and publication year; DOI or reliable source URL; evidence quality; relevant findings; limitations; licensing or reproduction permissions; proposed application; and verification status. Source records document provenance separately.
 
-- Research topic:
-- Scientific framework or instrument:
-- Authors and publication year:
-- DOI or reliable source URL:
-- Evidence quality:
-- Relevant findings:
-- Limitations:
-- Licensing or reproduction permissions:
-- Proposed application in Kaizora:
-- Verification status:
-
-## Pending topics
+## Research topics
 
 ### R01: Initial personal assessment and intended population
 
 - Research topic: Initial personal assessment and intended population.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Determine whether voluntary reflection, behavioural records or an authorised instrument fits the initial overview. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Scientific framework or instrument: modular assessment planning; General Self-Efficacy Scale (GSE) is a candidate only, not approved. See S09-S10.
+- Authors and publication year: source details in S09-S10; user population/language choices are requirements, not study findings.
+- DOI or reliable source URL: S09 official GSE resource and S10 permission FAQ below.
+- Evidence quality: official documentation reviewed; GSE validation literature and target-population suitability not fully appraised.
+- Relevant findings: independently checked instrument description and study-use permission scope; no Kaizora measurement validity established.
+- Limitations: adults 18+, initially working professionals but compatible with other adults, and English/Malayalam are approved requirements. Malayalam validity and appropriate instruments for all 12 areas remain unverified.
+- Licensing or reproduction permissions: S10 identifies permission for study use/reproduction with attribution. Public app redistribution and Malayalam translation require separate clarification; no items reproduced.
+- Proposed application in Kaizora: voluntary independent modules; optional Personal Discovery Centre remains proposed. Separate validated measures, custom reflection and behavioural metrics.
+- Verification status: partially researched, not complete; population requirements recorded, evidence and intended-use permissions still pending.
 
 ### R02: Procrastination assessment
 
 - Research topic: Procrastination assessment.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Review suitable measures, permitted use and non-diagnostic interpretation for the agreed population. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Scientific framework or instrument: IPS-9 preferred shortlist; PPS alternative. Shortlisting is an approved planning decision, not deployment approval.
+- Authors and publication year: Steel (2007); Svartdal et al. (2016); Svartdal and Steel (2017); Vangsness et al. (2022); official IPS permission page. See S01-S03, S05, S08.
+- DOI or reliable source URL: linked source records below retain the supplied URLs and inspected alternatives.
+- Evidence quality: measurement comparisons and a meta-analytic review inspected at the stated scope; no completed instrument-selection or target-language review.
+- Relevant findings: research supports considering IPS/PPS while noting cultural and behavioural-validity limitations. See source-specific findings; a scale does not measure every reason, trigger, effect or solution.
+- Limitations: Malayalam validation unverified; no adult working-professional or cross-language equivalence is assumed. Do not infer objective delay or diagnosis from self-report alone.
+- Licensing or reproduction permissions: official IPS research/clinical-use permission independently identified (S08). Public redistribution and Malayalam translation remain unresolved; PPS rights also require review. No questionnaire items reproduced.
+- Proposed application in Kaizora: level via an authorised suitable measure, with separate optional reflection about possible reasons, triggers and effects, and evidence-reviewed potential solutions. No severity thresholds or clinical classes.
+- Verification status: partially researched, not complete; intended-use rights, Malayalam evidence and detailed interpretation remain pending.
 
 ### R03: Behavioural profile and contributing-factor/trigger analysis
 
 - Research topic: Behavioural profile and contributing-factor/trigger analysis.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Explore transparent summaries and user-confirmed hypotheses without personality labels or causal conclusions. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Scientific framework or instrument: temporal motivation theory as a research lead, not a validated Kaizora causal model; descriptive profiles remain proposed.
+- Authors and publication year: Steel (2007), S01; Vangsness et al. (2022), S05.
+- DOI or reliable source URL: S01 and S05 below.
+- Evidence quality: meta-analytic abstract and measurement-study findings inspected; source-specific limitations apply.
+- Relevant findings: S01 identifies associations worth exploring; S05 cautions against equating self-report and observed delay. Neither provides a complete causal explanation for an individual.
+- Limitations: possible factors and user-reported triggers are hypotheses, not diagnoses. App visibility or timer activity does not establish attention, intent or external phone-app use; see T01.
+- Licensing or reproduction permissions: no diagnostic questionnaire or new item reproduction authorised. Instrument rights remain separate.
+- Proposed application in Kaizora: transparent local JavaScript summaries with user-correctable observations; no paid services or external AI APIs.
+- Verification status: preliminary findings recorded; incomplete. Factor definitions, rules, population fit and interpretation need review.
 
 ### R04: Interventions and personalised recommendation rules
 
 - Research topic: Interventions and personalised recommendation rules.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Investigate strategies and explicit mapping criteria, including limitations and user choice. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Scientific framework or instrument: psychological treatment research, time management and implementation intentions are research leads, not selected app treatments.
+- Authors and publication year: Rozental et al. (2018), S04; Aeon, Faber and Panaccio (2021), S06; Gollwitzer and Sheeran (2006), S07.
+- DOI or reliable source URL: S04, S06 and S07 below.
+- Evidence quality: treatment systematic review/meta-analysis, time-management meta-analysis and goal-attainment meta-analysis preview; no completed appraisal of a Kaizora intervention library.
+- Relevant findings: these sources justify further investigation of possible strategies; they do not establish effectiveness of the existing five-minute timer or any specific app recommendation rule.
+- Limitations: distinguish goal attainment from procrastination treatment, associations from causation, and clinical treatment packages from app tools. No guaranteed benefits.
+- Licensing or reproduction permissions: no therapy materials or instruments approved for reproduction; article access does not resolve those rights.
+- Proposed application in Kaizora: voluntary, explainable local rules connecting user-confirmed barriers to researched options; user can skip, correct or stop. Detailed mappings remain proposed.
+- Verification status: preliminary findings recorded; incomplete. Essential mapping, safety/limits and outcome definitions remain pending.
 
 ### R05: Daily check-ins and weekly self-review
 
@@ -171,3 +166,158 @@ Use a separate entry for each reviewed source, retaining its topic ID. Record ve
 - Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
 - Proposed application in Kaizora: Identify where the cycle helps tasks, goals or motivation without imposing psychological assessments on simple functions. Subject to research and user approval.
 - Verification status: pending; no research completed.
+
+## Preliminary source records
+
+All checks below were performed on 2026-12-23. Titles and supplied summaries were leads, not proof. No questionnaire items are copied. Evidence descriptions are preliminary appraisals, not formal evidence grades.
+
+### S01: Steel (2007)
+
+- Research topic: R02/R03; procrastination correlates and theory.
+- Scientific framework or instrument: temporal motivation theory; meta-analytic/theoretical review.
+- Authors and publication year: Piers Steel, 2007.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1037/0033-2909.133.1.65); [inspected PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/17201571/).
+- Title: The Nature of Procrastination: A Meta-Analytic and Theoretical Review of Quintessential Self-Regulatory Failure.
+- Evidence quality: meta-analysis; only metadata and abstract independently inspected because the DOI endpoint failed.
+- Relevant findings: the abstract synthesises 691 correlations and identifies task aversiveness, task delay, self-efficacy, impulsiveness and conscientiousness-related factors as relevant associations.
+- Limitations: full methods not reviewed; group associations cannot identify an individual's cause.
+- Licensing or reproduction permissions: no instrument rights established.
+- Proposed application in Kaizora: research leads for voluntary reflection, not diagnostic labels.
+- Verification status: citation/abstract findings independently verified; full appraisal pending.
+
+### S02: Svartdal et al. (2016)
+
+- Research topic: R02; cross-cultural measurement.
+- Scientific framework or instrument: IPS and PPS comparison.
+- Authors and publication year: Frode Svartdal et al., 2016.
+- DOI or reliable source URL: [supplied PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5005418/); [inspected publisher article](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01307/full); DOI 10.3389/fpsyg.2016.01307.
+- Title: On the Measurement of Procrastination: Comparing Two Scales in Six European Countries.
+- Evidence quality: peer-reviewed measurement comparison; students and employees, N = 2,893 across six European countries.
+- Relevant findings: PPS fit a three-factor structure better than a single factor; cross-country/group equivalence had limitations.
+- Limitations: does not establish Malayalam validation or interchangeable cross-language scores.
+- Licensing or reproduction permissions: questionnaire redistribution/translation rights not established by this review.
+- Proposed application in Kaizora: inform the IPS/PPS shortlist and language-equivalence caution.
+- Verification status: publisher metadata/abstract and relevant measurement passages checked; supplied PMC link challenged access; broader appraisal pending.
+
+### S03: Svartdal and Steel (2017)
+
+- Research topic: R02; instrument comparison.
+- Scientific framework or instrument: IPS/PPS and three other procrastination scales.
+- Authors and publication year: Frode Svartdal and Piers Steel, 2017.
+- DOI or reliable source URL: [supplied PubMed](https://pubmed.ncbi.nlm.nih.gov/29163302/); [inspected publisher article](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01927/full); DOI 10.3389/fpsyg.2017.01927.
+- Title: Irrational Delay Revisited: Examining Five Procrastination Scales in a Global Sample.
+- Evidence quality: peer-reviewed psychometric comparison, global online sample N = 4,169.
+- Relevant findings: supports IPS and selected PPS constructs while distinguishing different delay facets.
+- Limitations: online-sample results do not establish Malayalam validity, clinical thresholds or permission to modify IPS-9.
+- Licensing or reproduction permissions: unresolved for intended public application and translation.
+- Proposed application in Kaizora: shortlist rationale; no item removal or shortened version adopted.
+- Verification status: publisher metadata/abstract and study description independently inspected; supplied PubMed link challenged access; full applicability review pending.
+
+### S04: Rozental et al. (2018)
+
+- Research topic: R04; possible interventions.
+- Scientific framework or instrument: systematic review and meta-analysis of psychological treatments.
+- Authors and publication year: Alexander Rozental et al., 2018.
+- DOI or reliable source URL: [supplied DOI/publisher](https://doi.org/10.3389/fpsyg.2018.01588).
+- Title: Targeting Procrastination Using Psychological Treatments: A Systematic Review and Meta-Analysis.
+- Evidence quality: randomised trials versus inactive controls; preliminary review of abstract, inclusion criteria and discussion.
+- Relevant findings: small overall benefit with substantial between-study variation; the CBT subgroup suggested greater benefit but involved few studies.
+- Limitations: self-report outcomes and a small heterogeneous evidence base; treatment packages do not validate a standalone app tool.
+- Licensing or reproduction permissions: no questionnaire or therapy-material rights established for Kaizora.
+- Proposed application in Kaizora: intervention research leads only; no clinical treatment implementation.
+- Verification status: publication and stated findings independently verified; intervention selection/mapping pending.
+
+### S05: Vangsness et al. (2022)
+
+- Research topic: R02/R03; self-report versus behaviour.
+- Scientific framework or instrument: comparison of ten procrastination self-report measures.
+- Authors and publication year: Lisa Vangsness, Nathaniel M. Voss, Noelle Maddox, Victoria Devereaux and Emma Martin, 2022.
+- DOI or reliable source URL: [supplied PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8907120/); [inspected publisher article](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.784471/full); DOI 10.3389/fpsyg.2022.784471.
+- Title: Self-Report Measures of Procrastination Exhibit Inconsistent Concurrent Validity, Predictive Validity, and Psychometric Properties.
+- Evidence quality: measurement study, 242 students recruited; exclusions described in methods.
+- Relevant findings: predictive performance and model fit varied; none predicted the deadline-action pacing outcome.
+- Limitations: student/sample/task context limits transfer to adult professionals; internal consistency alone does not establish behavioural prediction.
+- Licensing or reproduction permissions: no questionnaire rights established for Kaizora.
+- Proposed application in Kaizora: keep self-report, custom reflection and behavioural records separate.
+- Verification status: publisher metadata, abstract and participant passages checked; supplied PMC access challenged; broader replication/applicability review pending.
+
+### S06: Aeon, Faber and Panaccio (2021)
+
+- Research topic: R04; time management.
+- Scientific framework or instrument: meta-analysis of time management and outcomes.
+- Authors and publication year: Brad Aeon, Aida Faber and Alexandra Panaccio, 2021.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1371/journal.pone.0245066); [inspected publisher PDF](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0245066&type=printable).
+- Title: Does Time Management Work? A Meta-Analysis.
+- Evidence quality: meta-analysis; abstract and methodological context inspected in publisher PDF after DOI/HTML access failed.
+- Relevant findings: time management was associated with performance and wellbeing; wellbeing deserves attention alongside productivity.
+- Limitations: much evidence is correlational; findings do not validate a particular app rule or imply everyone has the same opportunities to manage time.
+- Licensing or reproduction permissions: no questionnaire reuse decision made.
+- Proposed application in Kaizora: research practical time-management options without productivity-only claims.
+- Verification status: publication/abstract findings independently checked; detailed intervention appraisal pending.
+
+### S07: Gollwitzer and Sheeran (2006)
+
+- Research topic: R04; planning strategies.
+- Scientific framework or instrument: implementation intentions and goal attainment.
+- Authors and publication year: Peter M. Gollwitzer and Paschal Sheeran, 2006.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1016/S0065-2601%2806%2938002-1); [inspected publisher preview](https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0065260106380021).
+- Title: Implementation Intentions and Goal Achievement: A Meta-Analysis of Effects and Processes.
+- Evidence quality: review/meta-analysis; publisher abstract/preview inspected, full chapter not accessed or purchased.
+- Relevant findings: implementation intentions specifying a situation and intended action supported goal attainment across the reviewed tests.
+- Limitations: general goal attainment is not equivalent to treatment of procrastination; no Kaizora rule is validated.
+- Licensing or reproduction permissions: no questionnaire/material reproduction authorised.
+- Proposed application in Kaizora: investigate optional planning prompts, not approved content.
+- Verification status: publication/preview findings independently verified; full methods/applicability review pending.
+
+### S08: Official IPS permission information
+
+- Research topic: R02; IPS rights.
+- Scientific framework or instrument: Irrational Procrastination Scale.
+- Authors and publication year: Piers Steel's official resource; page publication year not established.
+- DOI or reliable source URL: [supplied and inspected permission page](https://procrastinus.com/piers-steel/about-the-measure/).
+- Evidence quality: official permission statement, not independent psychometric evidence.
+- Relevant findings: the page permits research or clinical use. This corroborates the supplied summary of that limited permission scope.
+- Limitations: reviewed wording does not settle public application/source redistribution or Malayalam translation. Linked claims about other studies were not treated as independently reviewed evidence.
+- Licensing or reproduction permissions: research/clinical permission identified; intended app redistribution and Malayalam translation unresolved. No items reproduced or modifications adopted.
+- Proposed application in Kaizora: keep IPS-9 shortlisted but blocked for questionnaire implementation until rights and suitability are resolved.
+- Verification status: stated permission scope independently verified; no comprehensive licence clearance.
+
+### S09: Official General Self-Efficacy Scale resource
+
+- Research topic: R01; confidence/self-efficacy candidate.
+- Scientific framework or instrument: General Self-Efficacy Scale (GSE).
+- Authors and publication year: official resource credits Matthias Jerusalem and Ralf Schwarzer; describes original German development in 1981, page last updated 2012.
+- DOI or reliable source URL: [supplied and inspected official resource](https://userpage.fu-berlin.de/~health/selfscal.htm).
+- Evidence quality: instrument description/resource list; no independent validation review completed.
+- Relevant findings: describes a ten-item measure of general coping-related self-beliefs and links language versions and FAQ.
+- Limitations: language availability is not proof of validation; Malayalam validation not verified.
+- Licensing or reproduction permissions: see S10; no implementation approval.
+- Proposed application in Kaizora: candidate only, not an approved instrument or general confidence diagnosis.
+- Verification status: description/resource links checked; intended-population and Malayalam review pending.
+
+### S10: GSE permission documentation
+
+- Research topic: R01; GSE permissions and interpretation.
+- Scientific framework or instrument: GSE official FAQ.
+- Authors and publication year: Ralf Schwarzer, 30 May 2014; cites Schwarzer and Jerusalem (1995) as the main instrument reference.
+- DOI or reliable source URL: [supplied and inspected FAQ PDF](https://userpage.fu-berlin.de/health/faq_gse.pdf).
+- Evidence quality: official documentation/permission statement, not new validation research.
+- Relevant findings: page 1 permits study use/reproduction with source recognition; page 2 advises against high/low categorisation and gives no general cutoff.
+- Limitations: this scoped check does not establish intended app redistribution or Malayalam translation rights; detailed validation remains unreviewed.
+- Licensing or reproduction permissions: study-use statement verified; public app and translation clearance unresolved. No questionnaire items reproduced.
+- Proposed application in Kaizora: maintain candidate status and avoid invented classification thresholds.
+- Verification status: FAQ text on pages 1-2 inspected; broader rights and population-specific interpretation review pending.
+
+## T01: PWA external-app monitoring limitations (technical, not psychological evidence)
+
+- Source: MDN contributors, [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API) and [Idle Detection API](https://developer.mozilla.org/en-US/docs/Web/API/Idle_Detection_API), inspected 2026-12-23.
+- Independently verified platform scope: visibility describes Kaizora's own document; hidden-page timers can be throttled. Idle detection reports active/idle and screen state, has limited support and requires permission where implemented.
+- Product limitation inferred from that documented scope: these signals are not phone-wide per-app usage records, do not identify which other app is open, and do not establish concentration or distraction. Standard PWA scope must not promise external app monitoring or blocking, reliable device-wide screen-time totals, or continuous background tracking.
+- Proposed approach: optional manual reports and clearly labelled in-app observations only. User-supplied phone screen-time summaries could be considered later with separate approval; no native integration, monitoring or data collection implemented.
+- Verification status: documented API boundaries checked; device/browser tests remain pending during implementation.
+
+## Research sequencing recommendation (not yet approved)
+
+Complete essential requirements, instrument/translation rights, suitable English/Malayalam interpretation, privacy boundaries and a small transparent recommendation specification before relying on assessments. If permissions or language evidence cannot be resolved, explicitly defer the affected validated module rather than presenting a custom translation as validated.
+
+Recommend deferring module-specific literature work until the relevant implementation stage, subject to user approval, while retaining each evidence/permission gate. R05-R10 are still pending, not completed or silently deferred. Daily/weekly cadences are proposed usability choices, not validated instrument intervals. No paid services or external AI APIs.
