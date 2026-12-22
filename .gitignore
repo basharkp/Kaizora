@@ -1,0 +1,38 @@
+# Local environment configuration (keep only sanitised examples).
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credentials and confidential local configuration.
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*serviceAccount*.json
+
+# Private personal records and local backup exports.
+# Keep personal data in these folders; do not commit exports elsewhere.
+private/
+private-data/
+exports/
+backups/
+*.backup.json
+
+# Temporary files and logs.
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local editor and operating-system metadata.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
