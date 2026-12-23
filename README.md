@@ -32,8 +32,8 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 
 ## Technology and privacy
 
-- Plain HTML, CSS and JavaScript; mobile-first PWA with planned installation and offline use.
-- Planned GitHub Pages hosting with repository-relative asset paths.
+- Plain HTML, CSS and JavaScript; one codebase and deployment for a responsive website and installable PWA in supporting browsers. Mobile-first, with appropriate tablet/desktop layouts and planned offline use. English and Malayalam support; translations require review.
+- Planned GitHub Pages hosting with repository-relative asset paths. Local-first, completely free within approved free-service limits; no cross-device sync promise before the separately approved Firebase stage.
 - Free services within their free usage limits; libraries, frameworks, build tools and external dependencies require explicit approval.
 - All assessment results, tasks, notes, prayer records and other personal data are private and must stay out of this public repository.
 - Sensitive information must not be transmitted externally without explicit approval. Future sync and service integrations retain separate approval and security requirements.
@@ -42,9 +42,9 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 
 Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. No application features, questionnaires or scientific scoring have been implemented.
 
-A scientific research and requirements phase now precedes Stage 1. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched, R03/R04 incomplete and R05-R10 pending. Scientific details and instrument permissions remain unresolved; this does not complete the research phase or establish app validity.
+A scientific research and requirements phase now precedes Stage 1. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched; R03/R04 documentation reviews are approved with scientific verification open; R05-R08 research and proposed KPAE specification are drafted pending user review and remaining verification; R09/R10 are deferred to relevant stages. Scientific details and instrument permissions remain unresolved; this does not complete the research phase or establish app validity.
 
-After that phase and user approval, Stage 1 covers the basic structure, responsive layout and navigation, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
+After the essential-research exit review, feature-to-stage allocation and separate implementation approval, Stage 1 covers the basic structure, responsive mobile/tablet/desktop website layout and navigation, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
 
 ## Project documents
 
@@ -53,6 +53,7 @@ After that phase and user approval, Stage 1 covers the basic structure, responsi
 - [Assessment planning](ASSESSMENTS.md)
 - [Proposed behavioural engine specification](BEHAVIOURAL_ENGINE.md)
 - [Proposed intervention engine specification](INTERVENTION_ENGINE.md)
+- [Proposed progress and adaptation specification](PROGRESS_ENGINE.md)
 - [Feature requirements and scope](FEATURES.md)
 - [Development agent rules](AGENTS.md)
 - [GitHub repository](https://github.com/basharkp/Kaizora)

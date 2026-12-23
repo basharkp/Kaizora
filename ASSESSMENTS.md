@@ -1,6 +1,6 @@
 # Kaizora Assessment Planning
 
-Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03 documentation review approved with scientific verification open; R04 literature/specification drafted pending user review and remaining verification. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
+Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03 documentation review approved with scientific verification open; R04 documentation review approved with scientific verification open; R05-R08 literature/specification drafted pending user review and remaining verification. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
 
 ## Approved user requirements
 
@@ -55,7 +55,7 @@ Validated instruments must not be silently shortened, reworded or translated. Mo
 
 ## Scientific validity
 
-See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03 documentation review is approved with scientific verification open; R04 literature/specification is drafted pending user review and remaining verification. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
+See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03 documentation review is approved with scientific verification open; R04 documentation review is approved with scientific verification open; R05-R08 literature/KPAE specification is drafted pending user review and remaining verification. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
 
 Still pending: target-population/language suitability, detailed validity/reliability appraisal, missing-response rules, interpretation of change and independent replication. Clearly distinguish source findings from product hypotheses and user requirements.
 
@@ -89,7 +89,7 @@ The proposed 0 / 1-4 / 5-9 / 10+ routing bands, multi-week views and interventio
 
 ## Intervention mapping and proposed KPIE specification
 
-R04 literature and [INTERVENTION_ENGINE.md](INTERVENTION_ENGINE.md) are drafted pending user review and remaining verification. Existing F18 uses KPIE with KBIE; no duplicate feature or development approval is created. S19-S32 add scoped research, reusing S04/S06/S07. Exact content, Malayalam adaptation and barrier-to-strategy matching remain unvalidated proposals; original content is required, without therapy-programme/worksheet or questionnaire reproduction.
+R04 documentation review and [INTERVENTION_ENGINE.md](INTERVENTION_ENGINE.md) review are approved, with outstanding scientific verification; neither establishes scientific validity. Existing F18 uses KPIE with KBIE; no duplicate feature or development approval is created. S19-S32 add scoped research, reusing S04/S06/S07. Exact content, Malayalam adaptation and barrier-to-strategy matching remain unvalidated proposals; original content is required, without therapy-programme/worksheet or questionnaire reproduction.
 
 Keep programme/package evidence, individual-technique evidence and exact Kaizora adaptation evidence separate. Proposed E1-E4 categories are not numerical effectiveness ranks or formal certainty grades. Preserve the Focus single-session null result, mixed break/recovery findings, active-comparator limitations and unresolved S31 reporting. No effect size is a personalised recommendation score.
 
@@ -97,16 +97,27 @@ KPIE specifies I01-I18, B01-B16 candidate mappings and R04-01 to R04-12. Safety,
 
 Separate suggestion, acceptance, attempt, skip/rejection, stop and review. Explicit nonattempt, unmet planned outcome and unreviewed/missing feedback are distinct. Timer completion is not task completion; missing feedback or no complaints is not evidence of benefit or harm absence. Preserve strategy/content/evidence/rule versions for retained history, and recompute current descriptive views after correction/deletion without restoring exclusions or deleted sensitive content.
 
-Outcome views require explicit comparable observations, sample sizes, eligible-response denominators and response-state coverage. Comparisons acknowledge task difficulty, circumstances, logging frequency, missing observations and version/definition changes. Personal feedback can guide preferences, not establish causal efficacy. Detailed personal experiment methodology remains pending R07; R05-R08 are the next proposed essential measurement group subject to approval. R09/R10 remain deferred with gates intact.
+Outcome views require explicit comparable observations, sample sizes, eligible-response denominators and response-state coverage. Comparisons acknowledge task difficulty, circumstances, logging frequency, missing observations and version/definition changes. Personal feedback can guide preferences, not establish causal efficacy. R07 descriptive trial specification is drafted pending review/verification; advanced methods remain deferred. R05-R08 combined research scope is approved, with KPAE drafted pending review and remaining verification. R09/R10 remain deferred with gates intact.
 
 Version priorities alongside Stage 5 are proposals only; existing stages/criteria remain unchanged. Wider source appraisal, rights, original bilingual content, retention/restore rules and outcome formats need review before implementation.
 
 ## Reassessment frequency
 
-Ongoing assessment is approved as adaptive and voluntary. Exact reassessment intervals remain pending instrument guidance, burden/recall review and approval.
+Ongoing assessment is adaptive and voluntary; avoid unnecessary assessments, daily batteries and retesting to fill a data quota. Exact intervals remain instrument-specific, pending permission, language/version, scoring, recall-period, reliability/error, responsiveness and burden review plus implementation approval. No generic daily/weekly/monthly reassessment requirement.
 
-Daily check-ins and weekly self-review are proposed usability schedules, not validated assessment intervals. They must not automatically repeat a validated questionnaire daily/weekly or silently change its reference period. No streak pressure or punishment for skipped entries.
+Daily check-ins, weekly review and monthly reflections are proposed usability schedules, not validated assessment intervals. Custom reflection is separate from a questionnaire. Let users skip, pause and resume without guilt; missing data is not failure or lack of progress.
 
+[KPAE](PROGRESS_ENGINE.md) distinguishes observed change, personally meaningful change, statistically reliable change and causal improvement. Comparable authorised observations may support a descriptive difference only. Do not subtract/pool incompatible instrument versions, scoring formats or languages without verified equivalence. No RCI, clinical-significance threshold, diagnosis or causal improvement inference is approved.
+
+## Proposed progress and adaptation specification
+
+[PROGRESS_ENGINE.md](PROGRESS_ENGINE.md) specifies existing F19-F24 as KPAE, one logical application component sharing KBIE/KPIE records and calculations. R05-R08 literature/specification are drafted pending user review and remaining verification, not scientifically complete. All priorities remain proposals; application development is not authorised.
+
+Version 1 proposes optional low-burden check-ins, weekly/manual review, basic descriptive analytics, coverage and strategy feedback. Advanced trials/context comparisons and guided monthly workflows are deferred to Version 2. Validated reassessment remains independently gated. Daily logging is not necessary for ordinary use or meaningful personal development.
+
+Use original voluntary reflection about current energy, perceived experience, relevant task updates and optional notes, not a psychological score. M01-M12 have explicit eligibility, denominators, timing, missingness, versions and limits; task rates require approved opportunities rather than event-only logs. Each eligible scheduled local day counts once; paused/notApplicable/open/future/transition days and retrospective observations are distinguished. Coverage describes retained scheduled responses, not all-life behaviour.
+
+Adaptation is supportive, explainable, non-judgemental and user-reviewable. Safety/rest/assistance, preferences, refusal, persistent exclusions and rejected insights override mappings/history. Missing outcomes imply neither effectiveness nor ineffectiveness; changed logging cannot establish improvement. Keep data private/local, preserve bilingual dictionaries and instrument-language gates, and recompute/delete traces safely without restoring excluded strategies.
 ## Proposed optional Personal Discovery Centre
 
 Proposed product decision, not an approved feature implementation: an optional centre with independent modules for the twelve assessment areas. Users could choose, skip or revisit modules without a mandatory all-area battery or a global clinical score.
@@ -135,6 +146,6 @@ Preliminary research is not a completed scientific review. IPS-9/PPS shortlistin
 
 ## Approval gate and next decisions
 
-Essential-first sequencing is approved by the user: prioritise essential instrument/translation permissions, population/language applicability and privacy. Remaining module-specific research may be deferred until its implementation stage, while evidence, permissions, privacy and implementation approval gates remain mandatory. R03 documentation review is approved with scientific verification still open; R04 literature and proposed KPIE specification are drafted pending user review and remaining verification. R05-R08 are the next proposed essential progress-measurement group, subject to approval; R09/R10 remain deferred to relevant stages with gates intact.
+Essential-first sequencing is approved by the user: prioritise essential instrument/translation permissions, population/language applicability and privacy. Remaining module-specific research may be deferred until its implementation stage, while evidence, permissions, privacy and implementation approval gates remain mandatory. R03 documentation review is approved with scientific verification still open; R04 documentation review is approved with scientific verification open. The combined R05-R08 phase is approved and its research/KPAE specification drafted pending user review and remaining verification. Next is the essential-research exit review and feature-to-stage allocation, without automatically starting Stage 1; R09/R10 remain deferred to relevant stages with gates intact.
 
 The research phase remains incomplete. Explicitly defer unsupported modules if approved, without relabelling custom reflection as validated. Separate implementation approval remains necessary. Keep [PLAN.md](PLAN.md), RESEARCH.md and FEATURES.md aligned.

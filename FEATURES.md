@@ -25,6 +25,7 @@ Status: planning only; no application feature is implemented. Original scope is 
 
 Evidence findings and unresolved rights are recorded separately in [RESEARCH.md](RESEARCH.md); approved requirements do not establish instrument validity. The optional Personal Discovery Centre (F27) remains proposed.
 
+Approved delivery requirement: one plain HTML/CSS/JavaScript codebase and one deployment serving a responsive website and installable PWA in supporting browsers. Mobile-first with useful tablet/desktop layouts; installation and assessment are not prerequisites to website use. Preserve English/Malayalam support and the completely free, local-first architecture. No cross-device data-sync promise before separately approved Stage 12 Firebase. Browser/standalone storage continuity needs platform testing, not assumption. Existing numbered stage scopes and gates remain unchanged.
 ## Shared acceptance criteria
 
 All features must preserve privacy, existing data and scope; use approved free technology; pass relevant mobile-width, console and offline checks; and receive user confirmation before stage completion. Data features require safe export/import and migration checks. Existing stage criteria in [PLAN.md](PLAN.md) also apply.
@@ -94,7 +95,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Support starting and focusing.
 - User problem addressed: The user may struggle to start or describe a barrier.
 - Proposed functionality: Just 5 minutes timer, focus timer and What is stopping me note.
-- Scientific basis, where applicable: Original tools retained; R02 is partial and R04 specification drafted pending review/verification. No effectiveness claim for these app tools is established.
+- Scientific basis, where applicable: Original tools retained; R02 is partial and R04 documentation review approved with scientific verification open; R05-R08 specification drafted pending review/verification. No effectiveness claim for these app tools is established.
 - Required data: Timer settings/state and voluntary barrier note.
 - Dependencies: Stage 5; storage/backups; research for scientific claims.
 - Acceptance criteria: Timer controls work; background/reload limits documented; private notes persist and round-trip through backups. Shared criteria also apply.
@@ -265,89 +266,89 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Suggest relevant strategies with transparent explanations and user control.
 - User problem addressed: Choosing an appropriate approach requires context, safety and preference awareness.
 - Proposed functionality: [KPIE specification](INTERVENTION_ENGINE.md), integrated with KBIE; I01-I18 candidate strategies, proposed B01-B16 mappings and R04-01 to R04-12; local JavaScript, no paid services, external AI APIs or unapproved dependencies. No duplicate feature.
-- Scientific basis, where applicable: R04 literature/specification drafted pending user review and remaining verification; S04/S06/S07 reused and S19-S32 scoped. Programme, technique and exact adaptation evidence separate. E1-E4 are not numerical ranks/certainty grades. Null/conflicting findings and unresolved rights remain visible.
+- Scientific basis, where applicable: R04 documentation review approved with outstanding scientific verification; R05-R08/KPAE drafted pending user review and remaining verification; S04/S06/S07 reused and S19-S32 scoped. Programme, technique and exact adaptation evidence separate. E1-E4 are not numerical ranks/certainty grades. Null/conflicting findings and unresolved rights remain visible.
 - Required data: Voluntary confirmed context, preferences/exclusions and versioned intervention records; suggestion/acceptance/attempt/rejection/stop/review states, explicit outcomes/usefulness/burden/unwanted effects and missingness. Minimum fields and final retention details pending; no personal records in repository.
 - Dependencies: R04 review; original bilingual content, permissions/privacy, KBIE and F03 backups; R05-R08 approval before advanced history/analytics; R07 for personal experiment methodology.
-- Acceptance criteria: Safety/preferences/rest/assistance override mappings; reject/stop/disable/permanent exclusion and manual restore work across versions; no automatic productivity response to fatigue/constraints. Trace input/strategy/rule versions; missing feedback is not efficacy; timers do not imply completion. Correct/delete/recalculate without resurrecting data or exclusions. Show denominators/coverage and context limits; no causal/clinical claims. Shared criteria apply.
-- Development status: Not started; specification drafted pending user review and remaining verification. Version 1 alongside Stage 5 remains a proposal, not implementation authority; stage numbering unchanged.
+- Acceptance criteria: Safety/preferences/rest/assistance override mappings; reject/stop/disable/permanent exclusion and manual restore work across versions; no automatic productivity response to fatigue/constraints. Trace input/strategy/rule versions; missing feedback is not efficacy; timers do not imply completion. Correct/delete/recalculate without resurrecting deleted data or restoring excluded strategies. Show denominators/coverage and context limits; no causal/clinical claims. Shared criteria apply.
+- Development status: Not started; R04 documentation review approved with outstanding scientific verification. Version 1 alongside Stage 5 remains a proposal, not implementation authority; stage numbering unchanged.
 
 ### F19: Daily check-ins
 
 - Feature name: Daily check-ins.
-- Scope: Proposed; research and user approval required.
-- Purpose: Record brief voluntary updates.
-- User problem addressed: Day-to-day experiences may be forgotten.
-- Proposed functionality: Short reflection at proposed daily cadence.
-- Scientific basis, where applicable: Pending R05; no questionnaire or validated cadence selected.
-- Required data: Minimum voluntary reflection/date; fields pending.
-- Dependencies: R05; burden/privacy review and storage/backups.
-- Acceptance criteria: Optional participation; burden reviewed; no guilt for missed entries; label custom reflection. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Scope: Proposed; requirements/specification review and implementation approval required.
+- Purpose: Offer brief voluntary reflection without unnecessary daily logging.
+- User problem addressed: Useful experiences may be forgotten, while compulsory collection can burden the user.
+- Proposed functionality: [KPAE](PROGRESS_ENGINE.md) Version 1 original optional energy/experience/task-update/note prompts, skip/pause/resume/disable and one local-day response count; no daily battery or questionnaire.
+- Scientific basis, where applicable: R05/S33-S36/S42 scoped methodological/contextual evidence; exact prompts/cadence unvalidated. Daily/weekly/monthly schedules are usability proposals.
+- Required data: Minimum voluntary reflection and observation/creation times, local date/zone, schedule/record versions, eligibility/reason and response states; no personal records in repository.
+- Dependencies: R05/KPAE review, original bilingual content, local calendar/eligibility design, burden/privacy and F03 backups.
+- Acceptance criteria: Ordinary use without tracking; no guilt/catch-up; one eligible closed day once; paused/notApplicable days excluded; skipped/missing not behavioural failure; retrospective entries labelled; M10 coverage not all-life observation. Shared criteria apply.
+- Development status: Not started; R05-R08 research/specification drafted pending user review and remaining verification; Version 1 proposal, no stage allocated.
 
 ### F20: Weekly self-review
 
 - Feature name: Weekly self-review.
-- Scope: Proposed; research and user approval required.
-- Purpose: Review experience and choose next steps.
-- User problem addressed: Daily records may not prompt useful reflection.
-- Proposed functionality: User-controlled summary/reflection at proposed weekly cadence.
-- Scientific basis, where applicable: Pending R05; method unverified.
-- Required data: Approved records, voluntary review and chosen next step.
-- Dependencies: R05; approved summary rules.
-- Acceptance criteria: Show missing data; user can revise interpretations/next steps; no unsupported progress claims. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Scope: Proposed; requirements/specification review and implementation approval required.
+- Purpose: Review chosen priorities and records with low burden.
+- User problem addressed: Records can be hard to interpret, and daily logging may be unnecessary.
+- Proposed functionality: KPAE Version 1 user-controlled weekly/manual date-range review with coverage, optional reflection/next steps and skip/pause controls; guided monthly workflow deferred to Version 2.
+- Scientific basis, where applicable: R05/S33-S36/S25 context; no validated weekly/monthly assessment schedule or Kaizora review efficacy.
+- Required data: References to existing approved observations, review range/zone, optional reflection and choices; avoid duplicated outcomes.
+- Dependencies: KPAE/R05 review, original bilingual wording, shared calculations, approved privacy/storage/backups.
+- Acceptance criteria: Review possible without daily check-ins; actual periods/coverage/missingness visible; user can correct/reject interpretations or choose rest/no action; no causal claim or punishment. Shared criteria apply.
+- Development status: Not started; R05-R08 drafted pending review/remaining verification; essential Version 1 proposal, guided monthly improvements deferred; no stage allocated.
 
 ### F21: Periodic reassessment
 
 - Feature name: Periodic reassessment.
-- Scope: Proposed; research and user approval required.
-- Purpose: Revisit the agreed baseline.
-- User problem addressed: Change needs a consistent review method.
-- Proposed functionality: Adaptive voluntary module invitations and reassessment only at justified, agreed intervals; do not adapt validated items without evidence/permission.
-- Scientific basis, where applicable: Pending R06; no interval/change threshold selected.
-- Required data: Repeated observations and measure/version metadata where applicable.
-- Dependencies: R06; guidance, permission and comparability review.
-- Acceptance criteria: Timing justified; authorised scoring followed; uncertainty explicit; no invented meaningful-change bands. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Scope: Proposed; instrument-specific gates and implementation approval required.
+- Purpose: Review comparable authorised observations when useful, without unnecessary retesting.
+- User problem addressed: Apparent score changes may reflect incompatible measures or measurement error.
+- Proposed functionality: KPAE gated M11 comparable observed change; voluntary reassessment only under verified instrument/version/language/scoring and interval rules. No generic daily/monthly testing schedule.
+- Scientific basis, where applicable: R06/S37-S39 methodology and S05 limitations; no instrument clearance, RCI, clinical threshold or causal improvement established.
+- Required data: Authorised scores/units, instrument/language/scoring/recall versions, observation dates, completeness and evidence/permission references; no items here.
+- Dependencies: ASSESSMENTS.md, R01/R02 permissions/language gaps, R06 review, reliability/error/responsiveness and suitability evidence; explicit implementation approval.
+- Acceptance criteria: Separate incompatible versions/formats/languages; no subtraction without comparability; distinguish observed, personally meaningful, reliable and causal change; no invented cutoffs or mandatory extra assessments. Shared criteria apply.
+- Development status: Not started; R06 drafted pending review/remaining verification; independently gated, not an ungated Version 1 feature; no stage allocated.
 
 ### F22: Intervention effectiveness tracking
 
 - Feature name: Intervention effectiveness tracking.
-- Scope: Proposed; research and user approval required.
-- Purpose: Review whether an approach appears useful.
-- User problem addressed: Use and outcomes are hard to compare.
-- Proposed functionality: Record agreed outcomes alongside intervention use for descriptive review.
-- Scientific basis, where applicable: Pending R07; individual change does not establish causation.
-- Required data: Selected approach, use dates, outcomes and context.
-- Dependencies: R07; approved outcome definitions/data/comparison rules.
-- Acceptance criteria: Separate adherence, perceived usefulness and outcomes; show gaps/alternative explanations; no causal guarantee. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Scope: Proposed; requirements/specification review and implementation approval required.
+- Purpose: Review recorded strategy attempts, experiences and outcomes descriptively.
+- User problem addressed: Acceptance, attempts, helpfulness and goal outcomes may otherwise be confused.
+- Proposed functionality: KPAE Version 1 reuses KPIE strategy feedback and M07-M09; advanced optional descriptive personal trials deferred to Version 2, with preplanned outcomes/periods/context/stop conditions.
+- Scientific basis, where applicable: R07/S39-S41 and S13/S25/S30 context; methodology does not validate matching/causal effectiveness. Seven-day periods are optional product defaults only.
+- Required data: Existing KPIE records/versioned outcome references; optional trial definition and deviations/missingness in deferred scope, not a second attempt log.
+- Dependencies: KPIE/KPAE/R07 review, approved local outcome formats, privacy/backups; additional trial scope/methodology and implementation approval.
+- Acceptance criteria: Keep rejected, unattempted, unmet and unreviewed distinct; show denominators/coverage/context and alternative explanations; safety/rest/support/exclusions override trials; no medication changes, reduced rest, significance or causal guarantees. Shared criteria apply.
+- Development status: Not started; R07 drafted pending review/remaining verification; feedback Version 1 proposed, advanced trials deferred; no stage allocated.
 
 ### F23: Progress analytics
 
 - Feature name: Progress analytics.
-- Scope: Proposed; research and user approval required.
-- Purpose: Make change over time understandable.
-- User problem addressed: Raw records obscure trends.
-- Proposed functionality: Descriptive summaries using agreed metrics.
-- Scientific basis, where applicable: Pending R08; no composite scientific score selected.
-- Required data: Approved outcomes, time windows and units.
-- Dependencies: R08; metric definitions and sufficient agreed observations.
-- Acceptance criteria: Calculations/units clear; gaps visible; no fabricated norms, cutoffs or clinical labels. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Scope: Proposed; requirements/specification review and implementation approval required.
+- Purpose: Explain recorded observations and coverage over time.
+- User problem addressed: Raw data and missing observations can yield misleading trends.
+- Proposed functionality: KPAE versioned M01-M12, single shared KBIE/KPIE calculations, known-outcome rates/coverage and chart gaps; basic views Version 1, advanced comparisons deferred to Version 2.
+- Scientific basis, where applicable: R08/S33-S42 and reused S05/S13/S25/S27/S30; exact metrics/routing are proposed engineering definitions, not validated scores.
+- Required data: Approved canonical observations, units, eligible opportunity/day cohorts, periods/zone/cutoff and calculation/provenance versions; missing states remain explicit.
+- Dependencies: KPAE/R08 review; M01-M03 require approved task-opportunity design rather than event-only logs; M11 instrument-gated; owning modules, local storage/backups and privacy.
+- Acceptance criteria: Stable M IDs; precise numerator/denominator/time basis; zero denominator unavailable; known non-starts retained in M03; no overlapping focus double counts, missing zeros, incompatible pooling, composite Life/Discipline/Productivity Score or causal trend claim. Shared criteria apply.
+- Development status: Not started; R08 drafted pending review/remaining verification; Version 1 basics proposed, improved comparisons deferred; no stage allocated.
 
 ### F24: Personal development insights
 
 - Feature name: Personal development insights.
-- Scope: Proposed; research and user approval required.
-- Purpose: Support reflection or adjustment.
-- User problem addressed: Trends alone may not suggest next steps.
-- Proposed functionality: Explainable observations and reviewable suggestions linked to the cycle.
-- Scientific basis, where applicable: Pending R08/R04; no inference model validated.
-- Required data: Approved summaries and user feedback.
-- Dependencies: Verified limitations; transparent rules and user control.
-- Acceptance criteria: Trace observations to inputs/rules; explain limits; user can reject; no diagnosis or causal inference. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Scope: Proposed; requirements/specification review and implementation approval required.
+- Purpose: Offer supportive, explainable reflections and user-chosen adaptation.
+- User problem addressed: Summaries can feel judgemental or suggest unjustified conclusions.
+- Proposed functionality: KPAE R05/R06/R07/R08 rules with local traceable input/metric versions; users can view, correct, reject or disable feedback, and choose no action/rest/assistance.
+- Scientific basis, where applicable: R08/R04 and S42 design context; rules are unvalidated engineering proposals, not psychological or diagnostic conclusions.
+- Required data: Existing approved summaries, context/preferences/exclusions and optional insight feedback; no silent note analysis or duplicate behavioural profile.
+- Dependencies: KBIE/KPIE/KPAE review, approved original bilingual feedback/safety copy, privacy and data/version/restore rules.
+- Acceptance criteria: Supportive/non-judgemental wording, visible rationale/uncertainty/coverage; missing data not failure/lack of progress; refusal, safety/rest, permanent exclusions and rejected insights override adaptation. Correct/delete/recalculate safely without automatic restoration. Shared criteria apply.
+- Development status: Not started; R05-R08 drafted pending review/remaining verification; simple descriptive feedback Version 1 proposed, advanced adaptation deferred; no stage allocated.
 
 ### F25: Evidence-informed gamification
 
@@ -386,12 +387,12 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Offer independent entry points to personal assessment areas.
 - User problem addressed: An all-area mandatory assessment could be burdensome or irrelevant.
 - Proposed functionality: Optional centre for the twelve approved areas, allowing users to choose, skip or revisit modules with transparent local suggestions; no mandatory full battery or global clinical score.
-- Scientific basis, where applicable: R01/R02 partial; R03 documentation review approved with verification open; R04 specification drafted pending review/verification. The centre remains a product proposal, not a validated assessment framework.
+- Scientific basis, where applicable: R01/R02 partial; R03 documentation review approved with verification open; R04 documentation review approved with scientific verification open; R05-R08 specification drafted pending review/verification. The centre remains a product proposal, not a validated assessment framework.
 - Required data: Minimum module preferences and approved local records; precise fields and retention pending. No personal records in the repository.
 - Dependencies: User approval of centre scope/navigation; F14/F15 and relevant later modules; per-instrument rights, population/language review, privacy and storage/backups. General Self-Efficacy Scale remains a candidate only.
 - Acceptance criteria: Centre is optional; independent modules can be skipped; English/Malayalam UI availability does not imply questionnaire validation; validated/custom/behavioural types and limitations visible; adaptive rules explained; no changes to validated item/scoring requirements; no external app monitoring, paid services or external AI APIs. Shared criteria apply.
 - Development status: Not started; proposed scope and implementation require approval. No implementation stage allocated.
 
-## R03 documentation status and sequencing
+## Documentation status and sequencing
 
-Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. R03 documentation review is approved, with scientific verification open; application development remains not started. R04 literature/KPIE specification is drafted pending review and remaining verification. R05-R08 are the next proposed essential measurement research group subject to approval; R09/R10 remain deferred with gates intact. No feature IDs or implementation stages are added by the engine specification.
+Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. R03 documentation review is approved, with scientific verification open; application development remains not started. R04 documentation review is approved with scientific verification open. The combined R05-R08 research phase is approved; literature/KPAE specification drafted pending user review and remaining verification. Next task is essential-research exit review and feature-to-stage allocation, not automatic Stage 1; R09/R10 remain deferred with gates intact. No feature IDs or implementation stages are added by the engine specification.

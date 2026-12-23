@@ -1,6 +1,6 @@
 # Kaizora Research Register
 
-Status (2026-12-23): preliminary research only. R01 and R02 are partially researched, not complete. R03 documentation review is approved, with scientific verification still open. R04 literature review and proposed specification are drafted, pending user review and remaining verification. R05-R10 remain pending. No questionnaire reproduction, implementation, clinical classification or Kaizora validation is authorised.
+Status (2026-12-23): preliminary research only. R01/R02 partially researched; R03/R04 documentation review approved with outstanding scientific verification. R05-R08 literature and KPAE specification drafted pending user review and remaining verification; combined research scope approved, scientific completion not claimed. R09/R10 remain scientifically pending and deferred to relevant stages. No questionnaire reproduction, implementation, clinical classification or Kaizora validation authorised.
 
 This public register contains evidence and design decisions only, never personal assessment responses or records.
 
@@ -13,7 +13,7 @@ This public register contains evidence and design decisions only, never personal
 - Unresolved permission: no sufficient permission for the specified application use has been established. Research-use permission is distinct from public redistribution and translation.
 - Pending scientific verification: population/language validity, interpretation or intervention mapping has not been established.
 
-A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S32 below supplement them; S01-S18 records are preserved.
+A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S42 below supplement them; S01-S32 records are preserved.
 
 ## Verification process
 
@@ -69,7 +69,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: mostly student, online or selected national samples; workplace evidence does not establish Malayalam applicability. Self-reports and selected event logs cannot identify individual causes, diagnosis or probability of procrastination.
 - Licensing or reproduction permissions: article notices inspected where accessible; no questionnaire items reproduced. Instrument redistribution/translation and third-party material rights remain separately gated.
 - Proposed application in Kaizora: F16/F17 share local, transparent, bilingual, voluntary and user-correctable descriptive analysis. See BEHAVIOURAL_ENGINE.md for denominators, missingness, timestamp separation and provenance.
-- Verification status: R03 documentation review approved by the user; outstanding scientific verification retained, not scientifically validated or fully complete. R04 literature/specification now drafted pending review and verification; R05-R08 are next proposed essential measurement work, subject to approval.
+- Verification status: R03 documentation review approved by the user; outstanding scientific verification retained, not scientifically validated or fully complete. R04 documentation review approved with scientific verification open; R05-R08 research/specification drafted pending user review and remaining verification.
 
 ### R04: Interventions and personalised recommendation rules
 
@@ -82,63 +82,59 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: full appraisals, population/Malayalam applicability and several effect/permission questions remain open; S31 reporting issue unresolved; comparisons cannot ignore design differences.
 - Licensing or reproduction permissions: no therapy materials or questionnaire items reproduced or cleared. New original content and bilingual review required; instrument gates remain.
 - Proposed application in Kaizora: F18 shares local KPIE/KBIE integration, I01-I18 and R04-01 to R04-12. Safety, rest, assistance, refusal and persistent exclusions override mappings; preferences do not prove effectiveness.
-- Verification status: literature review and proposed specification drafted, pending user review and remaining verification; not scientifically validated or fully complete. R03 documentation review approved, outstanding verification retained. R05-R08 proposed as next essential progress-measurement research group, subject to approval; R09/R10 remain deferred to relevant stages with gates intact.
+- Verification status: R04 documentation review approved by the user; outstanding scientific verification retained, not validated or scientifically complete. R05-R08 combined research phase approved; literature/KPAE specification drafted pending user review and remaining verification. R09/R10 remain deferred to relevant stages with gates intact.
 
 ### R05: Daily check-ins and weekly self-review
 
-- Research topic: Daily check-ins and weekly self-review.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Review useful outcomes, user burden and reflection designs without inventing validated questionnaires. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Research topic: Daily check-ins and weekly/monthly personal review.
+- Scientific framework or instrument: contextual repeated observation and lived informatics; original voluntary reflection, not a validated instrument.
+- Authors and publication year: Shiffman et al. (2008), Williams et al. (2021), Stinson et al. (2022), Epstein et al. (2015); S33-S36, with S25/S42 context.
+- DOI or reliable source URL: scoped S33-S36/S42 records; [KPAE specification](PROGRESS_ENGINE.md).
+- Evidence quality: methodological review, heterogeneous review evidence and qualitative/design research; no exact KPAE schedule validation.
+- Relevant findings: contextual self-report has limits; tracking can lapse/resume and collection burden/response coverage matter. No daily-logging requirement follows.
+- Limitations: daily/weekly/monthly cadences are proposed usability schedules; subjective energy/experience are not clinical measurements. Adult-professional/Malayalam applicability and final prompt design remain unverified.
+- Licensing or reproduction permissions: article notices scoped below; no instrument/checklist/proprietary reproduction; original English prompts proposed, Malayalam linguistic review pending.
+- Proposed application in Kaizora: F19/F20 optional low-burden check-ins/reviews; local-day eligibility, pause/resume and transparent missingness, without guilt or inferred failure.
+- Verification status: literature and specification drafted pending user review and remaining verification; not scientifically complete. Combined R05-R08 research phase approved, implementation not authorised.
 
 ### R06: Periodic reassessment and measurement of change
 
-- Research topic: Periodic reassessment and measurement of change.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Determine justified timing and interpretation; do not invent meaningful-change thresholds. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Research topic: Instrument-specific reassessment and interpretation of observed change.
+- Scientific framework or instrument: measurement-property/comparability review; reliable-change concepts, not a Kaizora RCI.
+- Authors and publication year: Mokkink, Elsman and Terwee (2024), Jacobson and Truax (1991), Barnett et al. (2005); S37-S39, existing S05.
+- DOI or reliable source URL: scoped source records S37-S39; [KPAE reassessment gates](PROGRESS_ENGINE.md).
+- Evidence quality: methodological guidance, not instrument-specific clearance, population validation or treatment evidence.
+- Relevant findings: observed, personally meaningful, statistically reliable and causal change must remain separate; measurement properties and regression to the mean matter.
+- Limitations: exact-version rights/language/scoring, recall, reliability/error, responsiveness and interval review remain mandatory. No generic cadence, reliable-change index or clinical threshold selected.
+- Licensing or reproduction permissions: no questionnaire items, formula or clinical norms reproduced; intended instrument/translation rights unresolved in R01/R02.
+- Proposed application in Kaizora: F21/M11 only after per-instrument gates; separate incompatible versions/formats/languages without subtraction or pooling; no unnecessary retesting.
+- Verification status: literature/specification drafted pending user review and remaining verification; not scientifically complete or implementation approval. S38 DOI-format difference and S39 correction recorded.
 
 ### R07: Intervention effectiveness tracking
 
-- Research topic: Intervention effectiveness tracking.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Plan descriptive comparisons of intervention use and outcomes with alternative explanations explicit. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Research topic: Descriptive strategy feedback and optional personal comparisons.
+- Scientific framework or instrument: prospective outcome definitions and descriptive comparisons; formal N-of-1/crossover methods deferred.
+- Authors and publication year: Barnett et al. (2005), Shamseer et al. (2015), Ledford et al. (2018); S39-S41 and existing S13/S25/S30.
+- DOI or reliable source URL: scoped S39-S41 records; [KPAE trial/outcome specification](PROGRESS_ENGINE.md); existing KPIE.
+- Evidence quality: methodological/reporting guidance; no validation of exact Kaizora strategy matching or trial efficacy.
+- Relevant findings: planned outcomes, context, periods, missing observations and alternative explanations need explicit treatment. Reporting guidance is not proof of sound design or efficacy.
+- Limitations: simple baseline-versus-strategy observations cannot establish causation; task difficulty/workload, logging changes, time trends, carryover, simultaneous changes and regression to the mean can distort comparison. Seven days is a product default only.
+- Licensing or reproduction permissions: no trial checklist/proprietary material copied; permissions unresolved where not explicitly established.
+- Proposed application in Kaizora: F22 reuses KPIE feedback; advanced voluntary descriptive trials deferred to Version 2 with stop/safety/exclusion gates. No medication changes, reduced rest or necessary-support withdrawal.
+- Verification status: literature and descriptive specification drafted pending user review and remaining verification; not scientifically complete. Advanced design and any implementation require separate approval.
 
 ### R08: Progress analytics and personal development insights
 
-- Research topic: Progress analytics and personal development insights.
-- Scientific framework or instrument: pending selection and verification.
-- Authors and publication year: pending; no reference selected.
-- DOI or reliable source URL: pending direct verification.
-- Evidence quality: pending appraisal.
-- Relevant findings: pending; no findings asserted.
-- Limitations: pending source-specific review; applicability is not established.
-- Licensing or reproduction permissions: pending rights-holder verification; no reproduction authorised.
-- Proposed application in Kaizora: Review understandable metrics, missing-data handling and uncertainty without diagnosis or causal claims. Subject to research and user approval.
-- Verification status: pending; no research completed.
-
+- Research topic: Versioned descriptive metrics and supportive adaptation.
+- Scientific framework or instrument: transparent local rules and measurement/data-quality safeguards; not a predictive or psychological score model.
+- Authors and publication year: S33-S42 methodologies and reused S05/S13/S25/S27/S30; source-specific dates/scopes below.
+- DOI or reliable source URL: source records and [KPAE metrics/rules](PROGRESS_ENGINE.md), linked to KBIE/KPIE.
+- Evidence quality: mixed methods/review/design guidance; no causal validation of M01-M12 or R05-R08 rules.
+- Relevant findings: data completeness and comparability limit interpretation; adaptation needs explicit decisions, optional support and attention to burden.
+- Limitations: local self-selected records are not all-life behaviour coverage; simple timing/activity is not attention, missing data is neither success nor failure, and reduced logging is not progress. Data bands are usability rules.
+- Licensing or reproduction permissions: original local bilingual dictionaries/rules planned; no instrument/material reproduction authorised.
+- Proposed application in Kaizora: existing F23/F24 reuse canonical records, versioned metrics/denominators/coverage and user-correctable, non-judgemental insights; safety/preferences/refusal/exclusions override adaptation. No composite Life/Discipline/Productivity Score.
+- Verification status: literature/specification drafted pending user review and remaining verification; not scientifically complete. Essential Version 1 versus deferred improvements explicit; next task essential-research exit review and feature-to-stage allocation, not automatic Stage 1.
 
 ### R09: Evidence-informed gamification
 
@@ -675,6 +671,178 @@ Corrections/clarifications established in this task:
 
 No invented values fill unverified effect-size fields. Programme, technique and exact Kaizora adaptation evidence remain separate; E1-E4 are descriptive coverage categories, not numerical ranks or certainty grades.
 
+## R05-R08 source additions S33-S42
+
+Checked 2026-12-23 after confirming all ten IDs were free. S01-S32 remain unchanged. Source checks below are scoped inspections, not a systematic full-text appraisal, formal certainty grade or validation of KPAE. Methods papers are not evidence of an intervention effect. No questionnaire, checklist or proprietary material is reproduced. Unspecified rights remain unresolved; no paid access purchased.
+
+### S33: Shiffman, Stone and Hufford (2008)
+
+- Research topic: R05/R08; repeated contextual observation.
+- Scientific framework or instrument: ecological momentary assessment (EMA).
+- Authors and publication year: Saul Shiffman, Arthur A. Stone and Michael R. Hufford (2008).
+- Title: Ecological Momentary Assessment.
+- Publication: Annual Review of Clinical Psychology, 4, 1-32.
+- DOI or reliable source URL: [publisher](https://www.annualreviews.org/content/journals/10.1146/annurev.clinpsy.3.022806.091415); DOI 10.1146/annurev.clinpsy.3.022806.091415.
+- Evidence quality: methodological review; not a Kaizora validation trial.
+- Relevant findings: repeated contextual reports can address limitations of global retrospective recall.
+- Effect sizes: none extracted; not an efficacy estimate.
+- Limitations: a voluntary daily/retrospective check-in is not automatically an EMA research protocol.
+- Licensing or reproduction permissions: Annual Reviews copyright; no material-reproduction clearance.
+- Proposed application in Kaizora: separate observation/creation times and disclose retrospective context.
+- Verification status: publisher citation, abstract and copyright checked; full text not appraised.
+
+### S34: Williams et al. (2021)
+
+- Research topic: R05/R08; collection burden and response coverage.
+- Scientific framework or instrument: systematic review/meta-analysis of adult mobile EMA compliance.
+- Authors and publication year: Marie T. Williams, Hayley Lewthwaite, François Fraysse, Alexandra Gajewska, Jordan Ignatavicius and Katia Ferrar (2021).
+- Title: Compliance With Mobile Ecological Momentary Assessment of Self-Reported Health-Related Behaviors and Psychological Constructs in Adults: Systematic Review and Meta-analysis.
+- Publication: Journal of Medical Internet Research, 23(3), e17023.
+- DOI or reliable source URL: [publisher](https://www.jmir.org/2021/3/e17023); DOI 10.2196/17023.
+- Evidence quality: heterogeneous observational protocols; incomplete reporting.
+- Relevant findings: pooled compliance 81.9%, 95% CI 79.1-84.4, from 68 meta-analysed data sets; 105 data sets in the broader review.
+- Effect sizes: this is response compliance, not improvement or Kaizora's target.
+- Limitations: underreporting may bias estimates; no validated daily burden limit or optimal schedule established for Kaizora.
+- Licensing or reproduction permissions: article CC BY 4.0; embedded materials/third-party rights separate.
+- Proposed application in Kaizora: minimise burden and expose denominators; no compliance benchmark.
+- Verification status: metadata, abstract, selected methods/results/limitations and licence checked; full appraisal pending.
+
+### S35: Stinson, Liu and Dallery (2022)
+
+- Research topic: R05/R08; self-report measurement limits.
+- Scientific framework or instrument: systematic review comparing mobile EMA with more objective observations.
+- Authors and publication year: Lesleigh Stinson, Yunchao Liu and Jesse Dallery (2022).
+- Title: Ecological Momentary Assessment: A Systematic Review of Validity Research.
+- Publication: Perspectives on Behavior Science, 45, 469-493.
+- DOI or reliable source URL: [publisher](https://link.springer.com/article/10.1007/s40614-022-00339-w); DOI 10.1007/s40614-022-00339-w.
+- Evidence quality: review of 32 studies; correspondence varied across behaviours, people and studies.
+- Relevant findings: self-report accuracy cannot be presumed from using EMA technology.
+- Effect sizes: no pooled efficacy or accuracy value assigned to Kaizora.
+- Limitations: different behaviours and comparison methods; not a validation of energy, focus or task prompts.
+- Licensing or reproduction permissions: publisher rights-request notice; intended material reuse unresolved.
+- Proposed application in Kaizora: label reported versus recorded observations.
+- Verification status: publisher metadata/abstract/rights notice checked after DOI failure; PMC challenged; full text not appraised.
+
+### S36: Epstein et al. (2015)
+
+- Research topic: R05/R08; intermittent tracking and resumption.
+- Scientific framework or instrument: lived informatics model; survey/interview research.
+- Authors and publication year: Daniel A. Epstein, An Ping, James Fogarty and Sean A. Munson (2015).
+- Title: A Lived Informatics Model of Personal Informatics.
+- Publication: Proceedings of the 2015 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp '15), 731-742.
+- DOI or reliable source URL: [author-hosted paper](https://smunson.com/portfolio/projects/lifelogs/livedinformaticsmodel_ubicomp15.pdf); DOI 10.1145/2750858.2804250.
+- Evidence quality: qualitative/design model, not controlled efficacy evidence.
+- Relevant findings: tracking may lapse, intentionally pause and resume within everyday life.
+- Effect sizes: none; not an effectiveness test.
+- Limitations: studied domains and users do not validate exact Kaizora feedback or schedules.
+- Licensing or reproduction permissions: ACM personal/classroom-use notice; wider republication requires permission; no materials copied.
+- Proposed application in Kaizora: optional pause/resume without judging non-use.
+- Verification status: author PDF citation, abstract, selected introductory findings and notice checked; ACM DOI failed; full appraisal pending.
+
+### S37: Mokkink, Elsman and Terwee (2024)
+
+- Research topic: R06; instrument measurement-property review.
+- Scientific framework or instrument: COSMIN systematic-review guideline version 2.0.
+- Authors and publication year: Lidwine B. Mokkink, Ellen B. M. Elsman and Caroline B. Terwee (2024).
+- Title: COSMIN guideline for systematic reviews of patient-reported outcome measures version 2.0.
+- Publication: Quality of Life Research, 33, 2929-2939.
+- DOI or reliable source URL: [publisher](https://link.springer.com/article/10.1007/s11136-024-03761-6); DOI 10.1007/s11136-024-03761-6.
+- Evidence quality: methods guideline; no instrument-specific approval.
+- Relevant findings: validity, reliability, measurement error, cross-cultural comparability and responsiveness need distinct consideration.
+- Effect sizes: none assigned; not intervention efficacy.
+- Limitations: PROM review guidance does not make custom prompts validated or supply Kaizora reassessment thresholds.
+- Licensing or reproduction permissions: article CC BY 4.0, third-party exceptions; instrument rights separate.
+- Proposed application in Kaizora: exact-version/language reassessment gates.
+- Verification status: publisher citation, abstract, selected measurement-property passage and licence checked; full guideline appraisal pending.
+
+### S38: Jacobson and Truax (1991)
+
+- Research topic: R06; reliable versus clinically significant change.
+- Scientific framework or instrument: reliable-change and clinical-significance methodology.
+- Authors and publication year: N. S. Jacobson and P. Truax (1991).
+- Title: Clinical significance: a statistical approach to defining meaningful change in psychotherapy research.
+- Publication: Journal of Consulting and Clinical Psychology, 59(1), 12-19.
+- DOI or reliable source URL: [NLM record](https://pubmed.ncbi.nlm.nih.gov/2002127/); supplied DOI 10.1037/0022-006X.59.1.12; NLM indexes legacy double-slash form 10.1037//0022-006x.59.1.12.
+- Evidence quality: clinical methods paper; not general app scoring guidance.
+- Relevant findings: reliable change and clinical significance are distinct methodological judgements.
+- Effect sizes: no Kaizora reliable-change value, norm or threshold adopted.
+- Limitations: suitable instrument-specific reliability/error/reference evidence required; clinical classification outside Kaizora scope.
+- Licensing or reproduction permissions: intended material reproduction unresolved.
+- Proposed application in Kaizora: withhold unsupported reliable/clinical-change claims.
+- Verification status: NLM indexed citation/abstract via search after direct DOI/NLM challenge; no full-text appraisal or formula reproduction; DOI formatting difference explicit.
+
+### S39: Barnett, van der Pols and Dobson (2005)
+
+- Research topic: R06/R07/R08; alternative explanations for change.
+- Scientific framework or instrument: regression-to-the-mean methodology.
+- Authors and publication year: Adrian G. Barnett, Jolieke C. van der Pols and Annette J. Dobson (2005 issue; online 2004).
+- Title: Regression to the mean: what it is and how to deal with it.
+- Publication: International Journal of Epidemiology, 34(1), 215-220.
+- DOI or reliable source URL: [publisher](https://academic.oup.com/ije/article/34/1/215/638499); DOI 10.1093/ije/dyh299; [2015 correction](https://academic.oup.com/ije/article/44/5/1748/2594579), DOI 10.1093/ije/dyv161, 44(5), 1748.
+- Evidence quality: methodological tutorial, not a strategy trial.
+- Relevant findings: extreme baseline observations may move toward usual levels without intervention benefit.
+- Effect sizes: none applied; original formula has a published correction.
+- Limitations: no regression adjustment or causal inference is implemented; corrected formula not reproduced.
+- Licensing or reproduction permissions: publisher copyright/all rights reserved.
+- Proposed application in Kaizora: disclose regression to the mean in descriptive trials.
+- Verification status: publisher citation/abstract and correction extract checked; direct DOI failed; full methods/corrected formula appraisal pending.
+
+### S40: Shamseer et al. (2015)
+
+- Research topic: R07; boundary between personal comparisons and formal trials.
+- Scientific framework or instrument: CENT explanation and elaboration, a reporting guideline.
+- Authors and publication year: Larissa Shamseer, Margaret Sampson, Cecilia Bukutu, Christopher H. Schmid, Jane Nikles, Robyn Tate, Bradley C. Johnston, Deborah Zucker, William R. Shadish, Richard Kravitz, Gordon Guyatt, Douglas G. Altman, David Moher and Sunita Vohra; CENT group (2015).
+- Title: CONSORT extension for reporting N-of-1 trials (CENT) 2015: Explanation and elaboration.
+- Publication: BMJ, 350, h1793.
+- DOI or reliable source URL: [BMJ](https://www.bmj.com/content/350/bmj.h1793); DOI 10.1136/bmj.h1793; [EQUATOR entry](https://equator-network.org/reporting-guidelines/consort-cent/index.html).
+- Evidence quality: reporting guidance, not an efficacy study/design validation.
+- Relevant findings: formal N-of-1 reporting concerns planned crossover trials; outcomes and missing observations need clarity.
+- Effect sizes: none adopted from illustrative clinical examples.
+- Limitations: a simple baseline/strategy comparison is not a CENT-compliant clinical trial.
+- Licensing or reproduction permissions: exact article/checklist reuse terms unresolved; no checklist copied.
+- Proposed application in Kaizora: defer formal clinical/randomised methods.
+- Verification status: EQUATOR citation and BMJ search-indexed explanatory passages checked; direct BMJ HTML/PDF/NLM blocked; full-text appraisal pending.
+
+### S41: Ledford, Lane and Severini (2018)
+
+- Research topic: R07/R08; limits of interpreting time-series displays.
+- Scientific framework or instrument: systematic visual analysis of single-case designs.
+- Authors and publication year: Jennifer R. Ledford, Justin D. Lane and Katherine E. Severini (2018 issue; online 2 October 2017).
+- Title: Systematic Use of Visual Analysis for Assessing Outcomes in Single Case Design Studies.
+- Publication: Brain Impairment, 19(1), 4-17.
+- DOI or reliable source URL: [publisher](https://www.cambridge.org/core/journals/brain-impairment/article/systematic-use-of-visual-analysis-for-assessing-outcomes-in-single-case-design-studies/57014928F0BDC5D2E26F331627D94341); DOI 10.1017/BrImp.2017.16.
+- Evidence quality: methodological guidance, not a trial of Kaizora charts.
+- Relevant findings: interpretation considers level, trend, variability, consistency, overlap and immediacy within designed conditions.
+- Effect sizes: none adopted; charts alone do not establish causation.
+- Limitations: experimental-control requirements cannot be replaced by before/after graphics.
+- Licensing or reproduction permissions: society copyright; checklist reproduction not cleared.
+- Proposed application in Kaizora: context-labelled, non-causal descriptive graphs only.
+- Verification status: publisher metadata, abstract, selected introduction and copyright checked after DOI failure; full appraisal pending.
+
+### S42: Nahum-Shani et al. (2018)
+
+- Research topic: R05/R08; transparent adaptation and burden.
+- Scientific framework or instrument: just-in-time adaptive intervention (JITAI) design principles.
+- Authors and publication year: Inbal Nahum-Shani, Shawna N. Smith, Bonnie J. Spring, Linda M. Collins, Katie Witkiewitz, Ambuj Tewari and Susan A. Murphy (2018 issue).
+- Title: Just-in-Time Adaptive Interventions (JITAIs) in Mobile Health: Key Components and Design Principles for Ongoing Health Behavior Support.
+- Publication: Annals of Behavioral Medicine, 52(6), 446-462.
+- DOI or reliable source URL: [publisher](https://academic.oup.com/abm/article/52/6/446/4733473); [NLM](https://pubmed.ncbi.nlm.nih.gov/27663578/); DOI 10.1007/s12160-016-9830-8.
+- Evidence quality: conceptual/design guidance; no KPAE efficacy test.
+- Relevant findings: decisions, options and tailoring information should be explicit; active assessment adds burden.
+- Effect sizes: none assigned to KPAE rules.
+- Limitations: does not authorise frequent prompts, sensing or untested psychological inferences.
+- Licensing or reproduction permissions: publisher CC BY-NC 4.0; third-party/material rights separate.
+- Proposed application in Kaizora: user-controlled local rules including no intervention.
+- Verification status: publisher/NLM citation/abstract, selected burden/design passages and licence checked. Publisher lists December 2017 online and 2018 issue; earlier online chronology not resolved from inspected records; not inferred from 2016 in DOI. Full appraisal pending.
+
+## R05-R08 reuse notes, corrections and verification limits
+
+Reuse S05 (self-report/behaviour distinction), S13 (task context), S25 (monitoring, not guaranteed benefit), S27 (habit variation, no fixed timetable) and S30 (null brief-intervention result) at their existing scopes. Their records are preserved; none validates exact KPAE schedules, prompts, calculations or recommendations.
+
+Clarifications: S36 is a conference paper, not a journal trial. S37 is COSMIN version 2.0, not instrument-specific validation. S38's indexed DOI formatting differs from the supplied form; citation identity is corroborated, registry-format resolution remains open. S39 issue/online dates differ and its 2015 correction affects a formula; no original or corrected formula is used. S40 h1793 is Explanation and elaboration, distinct from the h1738 Statement; no new source ID assigned to that companion. S41 uses the 2018 issue year despite 2017 online date. S42 retains the 2018 issue year, with online chronology explicitly limited above. These are bibliographic/methodological clarifications, not invented new findings.
+
+No pooled compliance proportion is a wellbeing/progress target. No scientific reassessment interval, seven-day treatment dose, reliable-change cutoff or personal causal effect is established. R05-R08 literature and specification are drafted pending user review and remaining verification, not scientifically complete. Remaining gaps include full appraisal, population/Malayalam applicability, instrument permissions and exact outcome/retention/restore decisions. Research scope remains R05-R08; R09/R10 stay deferred with their approval gates intact.
+
 ## T01: PWA external-app monitoring limitations (technical, not psychological evidence)
 
 - Source: MDN contributors, [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API) and [Idle Detection API](https://developer.mozilla.org/en-US/docs/Web/API/Idle_Detection_API), inspected 2026-12-23.
@@ -685,6 +853,6 @@ No invented values fill unverified effect-size fields. Programme, technique and 
 
 ## Approved essential-first research sequencing
 
-Approved by the user for this R03 task: prioritise essential research. Remaining module-specific literature may be deferred to its relevant implementation stage; scientific evidence, permissions, privacy and implementation approvals remain mandatory before use. R05-R10 stay scientifically pending, not complete; scheduling deferral does not validate them.
+Approved by the user: prioritise essential research; the combined R05-R08 research phase is approved. Remaining module-specific literature may be deferred to its relevant implementation stage; scientific evidence, permissions, privacy and implementation approvals remain mandatory before use. R05-R08 are drafted pending review/remaining verification and R09/R10 stay scientifically pending, not complete; scheduling deferral does not validate them.
 
-Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 documentation review is approved with open scientific verification; R04 literature/specification are drafted pending user review and remaining verification. R05-R08 are the next proposed essential progress-measurement research group, subject to approval; R09/R10 remain deferred to relevant stages with evidence/permission/privacy/implementation gates intact. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.
+Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 documentation review is approved with open scientific verification; R04 documentation review is approved with scientific verification open. R05-R08 literature/specification are drafted pending user review and remaining verification; next is the essential-research exit review and feature-to-stage allocation, without automatically starting Stage 1; R09/R10 remain deferred to relevant stages with evidence/permission/privacy/implementation gates intact. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.
