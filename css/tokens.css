@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --color-bg: #f7f8f5;
+  --color-surface: #ffffff;
+  --color-surface-muted: #edf2ef;
+  --color-text: #1d2d27;
+  --color-text-muted: #52635b;
+  --color-accent: #246653;
+  --color-on-accent: #ffffff;
+  --color-border: #cad5ce;
+  /* Meaningful boundaries must contrast with both adjacent surfaces. */
+  --color-control-border: #6c7f73;
+  --color-focus: #285bc5;
+  --color-error: #a52b36;
+  --font-ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-ml: "Nirmala UI", "Kartika", system-ui, sans-serif;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  --text-section: 1.375rem;
+  --text-title: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+  --line-body: 1.6;
+  --line-ml: 1.8;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --radius-control: 0.625rem;
+  --radius-card: 1rem;
+  --content-max: 72rem;
+  --reading-max: 65ch;
+  --target-min: 3rem;
+  --focus-width: 3px;
+  --focus-offset: 3px;
+  --mobile-nav-height: 6rem;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #121a18;
+  --color-surface: #1b2622;
+  --color-surface-muted: #25352e;
+  --color-text: #edf4ef;
+  --color-text-muted: #b5c5bc;
+  --color-accent: #91d5b5;
+  --color-on-accent: #12271e;
+  --color-border: #4b6256;
+  --color-control-border: #819b8b;
+  --color-focus: #b8ccff;
+  --color-error: #ffabb2;
+}
+/* Initial paint and JavaScript-disabled System appearance. Explicit choices
+   continue to use the data-theme rules above. No inline script is needed. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --color-bg: #121a18;
+    --color-surface: #1b2622;
+    --color-surface-muted: #25352e;
+    --color-text: #edf4ef;
+    --color-text-muted: #b5c5bc;
+    --color-accent: #91d5b5;
+    --color-on-accent: #12271e;
+    --color-border: #4b6256;
+    --color-control-border: #819b8b;
+    --color-focus: #b8ccff;
+    --color-error: #ffabb2;
+  }
+}

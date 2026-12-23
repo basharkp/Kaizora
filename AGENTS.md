@@ -63,6 +63,16 @@
 - Do not mark a stage fully complete until the user confirms the required tests.
 - Update PLAN.md with changes, test results, known issues and the next task.
 
+### Security, privacy, bug and regression reviews
+
+- For every implementation task, review security/privacy risks, bugs, data integrity and regressions before editing, and review the final diff before reporting completion.
+- Check relevant input handling, DOM rendering, credentials, external requests, storage, destructive operations and failure paths. Use only non-sensitive test data.
+- Run proportionate checks for affected behaviour and existing behaviour that could break, including applicable responsive, accessibility, console and offline checks. Data changes also require preservation, backup/import and migration checks.
+- Give each finding a severity (critical, high, medium or low), explain its impact and fix, and record actual test results and unresolved risks in every review. Distinguish unperformed tests from passing tests.
+- Fix findings within the approved scope. Report unresolved findings and blocked checks; do not claim unperformed tests passed.
+- Record review results, actual tests, pending tests and known issues in PLAN.md. Do not mark a stage complete before required user confirmation.
+- CodeRabbit is not currently part of this workflow. These reviews are mandatory without it and must not introduce paid tools, dependencies, external uploads or additional coding agents without the required approval.
+
 ## Scientific integrity
 
 - Prefer peer-reviewed research, systematic reviews and established scientific frameworks.

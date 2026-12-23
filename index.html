@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Kaizora application shell preview. Personal development tools are not yet implemented.">
+  <title>Home · Kaizora</title>
+  <link rel="icon" href="./assets/kaizora-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/shell.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-text="a11y.skip">Skip to content</a>
+  <aside class="sidebar" aria-label="Kaizora">
+    <a class="brand" href="#home"><img src="./assets/kaizora-mark.svg" alt="" width="40" height="40"><span><span class="wordmark" lang="en">Kaizora</span><span class="brand-caption" data-text="brand.caption">Room to move forward</span></span></a>
+    <p class="nav-caption" data-text="nav.caption">Your space</p>
+    <nav id="desktop-nav" aria-label="Main navigation" data-aria="a11y.navigation"></nav>
+    <div class="sidebar-note"><span class="small-mark" aria-hidden="true">K</span><p data-text="shell.sidebarNote">A little space for what matters.</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <a class="brand mobile-brand" href="#home"><img src="./assets/kaizora-mark.svg" alt="" width="36" height="36"><span class="wordmark" lang="en">Kaizora</span></a>
+      <span class="preview-label" data-text="shell.preview">Application preview</span>
+      <div class="preferences">
+        <label><span data-text="settings.language">Language</span><select id="language" aria-describedby="temporary-preferences"><option value="en" lang="en">English</option><option value="ml" lang="ml">മലയാളം</option></select></label>
+        <label><span data-text="settings.appearance">Appearance</span><select id="appearance" aria-describedby="temporary-preferences"><option value="system" data-text="theme.system">System</option><option value="light" data-text="theme.light">Light</option><option value="dark" data-text="theme.dark">Dark</option></select></label>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="view"></div>
+      <footer class="page-footer"><p id="temporary-preferences" data-text="settings.temporary">Language and appearance choices are temporary and reset on reload.</p><p data-text="shell.scope">Shell preview only. Personal records and offline installation are not yet available.</p><p class="translation-note" hidden data-text="settings.translationReview">Malayalam wording is provisional and awaiting review.</p></footer>
+    </main>
+  </div>
+  <div class="mobile-navigation">
+    <nav class="bottom-nav" aria-label="Main navigation" data-aria="a11y.navigation">
+      <div id="primary-nav"></div>
+      <button id="more-toggle" type="button" aria-expanded="false" aria-controls="more-panel"><span id="more-icon"></span><span data-text="nav.more">More</span></button>
+    </nav>
+    <nav id="more-panel" class="more-panel" aria-label="More navigation" data-aria="a11y.moreNavigation" hidden></nav>
+  </div>
+  <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  <noscript><p class="noscript">Enable JavaScript to explore this application preview. No personal records are collected.<br><span lang="ml">ഈ പ്രിവ്യൂ കാണാൻ JavaScript പ്രവർത്തനക്ഷമമാക്കുക. വ്യക്തിഗത വിവരങ്ങൾ ശേഖരിക്കുന്നില്ല.</span></p></noscript>
+</body>
+</html>

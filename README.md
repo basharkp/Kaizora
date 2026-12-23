@@ -40,11 +40,11 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 
 ## Current development status
 
-Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. No application features, questionnaires or scientific scoring have been implemented.
+Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. The Stage 1 application shell is implemented locally for review, with seven views, bilingual navigation and temporary appearance/language controls. Functional modules, questionnaires and scientific scoring have not been implemented. Stage 1 is not complete; publication, Malayalam review and required user phone confirmation remain pending.
 
 The essential-research exit review and feature-to-stage allocation are documented; preliminary planning is sufficient to prepare the basic Stage 1 implementation plan. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched; R03/R04 documentation reviews are approved with scientific verification open; R05-R08 documentation review is approved with remaining scientific verification and permission gaps retained; R09/R10 are deferred to relevant stages. Scientific details and instrument permissions remain unresolved; closing preliminary planning does not establish scientific completion or app validity. Affected instruments remain blocked independently of the basic shell.
 
-After separate implementation-plan approval, Stage 1 covers the basic structure, responsive mobile/tablet/desktop layout, reusable interface patterns/design tokens, shared bilingual text architecture and navigation with every unfinished module labelled not yet implemented, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
+The user approved the Stage 1 implementation plan. The local shell has responsive mobile/tablet/desktop layouts, reusable semantic patterns/design tokens, English/Malayalam dictionaries and hash navigation. Every unfinished module is labelled not yet implemented. Initial GitHub Pages deployment still requires separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes, deployment, dependencies or service integrations were added.
 
 ## Local Version 1 and progressive integration
 
@@ -54,7 +54,25 @@ Optional original non-scored reflection, user-selected support choices, simple s
 
 TMDB (Stage 7) and Firebase (Stage 12) remain planned, separately gated extensions; they need not block independent local modules or Stage 13 release checks. Validated assessments/reassessment, task-opportunity metrics, detailed delay analytics, advanced experiments, predictive analytics, unnecessary gamification and the optional Discovery Centre remain deferred or independently blocked. Exercise remains optional. No original requirement is removed.
 
-Next: a concrete Stage 1 implementation plan for separate approval. No application development, dependency installation, commit, push or deployment has started in this documentation task.
+Next: review the local shell, screenshots and test findings in PLAN.md; review Malayalam copy and agree publication separately. No commit, push or deployment was performed.
+
+## Local preview and review
+
+From this repository in PowerShell, use the already installed Python standard library:
+
+```powershell
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [the local shell](http://127.0.0.1:8000/). Stop the server with Ctrl+C. Use HTTP rather than opening index.html directly, because JavaScript modules require an HTTP origin. This local-only server is for this computer; no publication or installation is required. Local verification also used an application-only preview under /Kaizora/ to check repository-prefixed paths.
+
+Language and appearance choices are temporary, kept only in memory and reset on full reload. The hash route survives reload. Persistent settings require separate implementation approval. No personal records are collected or saved, and no personal-data storage is read, modified or cleared by the shell.
+
+Review all seven views, More navigation, both languages and System/Light/Dark. On desktop, use Tab/Shift+Tab, Enter and Escape and try native browser zoom at 200%. Resize to 320, 390, 768 and 1280 CSS pixels. Malayalam wording is provisional. Local screenshots and temporary verification scripts are in ignored private/stage1-review/; they are not application assets or intended commit content.
+
+Once the shell is loaded, navigation and preference controls can work without network access. Opening or reloading it offline is not supported by Stage 1; normal browser caching is not an offline guarantee. Installation, service workers and safe updates belong to Stage 2.
+
+After separately approved publication, phone checks are: open the approved repository URL; visit every view including all More destinations; switch English/Malayalam and inspect text/touch targets; test appearance choices; rotate and enlarge text/zoom where supported; reload a module and test back/forward; test loaded-page controls offline; confirm results and report clipping or incorrect wording. Publication and those phone confirmations are still pending.
 
 ## Project documents
 
