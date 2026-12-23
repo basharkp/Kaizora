@@ -1,0 +1,316 @@
+# Kaizora Behavioural Insight Engine (KBIE)
+
+Status: proposed documentation draft, pending user review and remaining verification. R03 is not scientifically validated or fully complete. No executable implementation, questionnaires or personal data are included. Linked features: F16 Behavioural profile and F17 Contributing-factor and trigger analysis in [FEATURES.md](FEATURES.md).
+
+## Purpose and scope
+
+Support Assess -> Analyse -> Intervene -> Track -> Adapt through voluntary reflection on delay episodes and transparent descriptive summaries. Adults 18+, initially working professionals but compatible with other adults; English and Malayalam interfaces. Event analysis is separate from any validated questionnaire, custom reflection score or future intervention mapping.
+
+Eventually use plain local JavaScript and existing HTML/CSS PWA architecture, offline where applicable, without dependencies, paid services or external AI APIs. No diagnosis, personality types, addiction labels, clinical severity, objective attention estimates or proven individual causes. External phone-app monitoring is outside standard PWA scope (RESEARCH.md T01).
+
+## Scientific foundations versus engineering proposals
+
+All S references below resolve to scoped records and direct links in [RESEARCH.md](RESEARCH.md). Do not imply that accessing a source means a full methodological appraisal was performed.
+
+| Basis | What it contributes | Limit of application |
+| --- | --- | --- |
+| S01, S05, S13 | Correlate and task-appraisal research; caution about self-report versus observed delay | No validated person-specific predictor |
+| S11 | Theoretical mood-regulation account | Not a mechanism proven by a reported episode |
+| S12 | Perfectionism dimensions have different associations | No blanket perfectionist personality label |
+| S14 | Academic ambiguity association | Not proof that an unclear next step causes delay |
+| S15 | ABC functional-analysis perspective | KBIE is an adapted reflection layout, not an experimental functional analysis |
+| S16, S17 | Health/life-context associations | No causal health prediction or clinical interpretation |
+| S18 | Workplace-context association evidence | Not permission to implement PAWS or classify every non-work activity as procrastination |
+
+Scientifically supported concepts are identified with source scope. B01-B16, TG identifiers, event schema, classifications, R03-01 to R03-12, formulas and routing bands are **proposed Kaizora engineering rules**. They have not been scientifically validated as a factor model, assessment, diagnostic system or intervention. Source support is not category-level psychometric validation.
+
+## Adapted antecedent-behaviour-consequence framework
+
+- Antecedent: user-described immediate situation or cue before the episode, with optional emotion/energy context.
+- Behaviour: what the user reports doing or delaying, including alternative activity and their chosen classification.
+- Consequence: perceived immediate result and separately reported later effects; either can be positive, negative, mixed, none or unknown.
+
+This descriptive adaptation draws on S15; it does not establish behavioural function, reinforcement, temporal causality or treatment effectiveness. S11 is a theory lead, not permission to infer emotional avoidance automatically.
+
+A reported **barrier** is the user's interpretation of an obstacle. A **trigger** is an immediate situational cue or condition. Record these separately: selecting B06 does not prove a notification occurred, and selecting a notification trigger does not prove digital distraction caused delay. Do not derive one from the other or from free text.
+
+## Delay classifications
+
+Use stable language-independent identifiers; labels are localised. Classification remains user-correctable.
+
+| ID | Meaning | Required restraint |
+| --- | --- | --- |
+| DC_PROCRASTINATION | User identifies voluntary delay of an intended task despite expecting a disadvantage | Self-report only; time lateness alone is insufficient |
+| DC_RESCHEDULED | Deliberate rescheduling or reprioritisation | Distinct from procrastination even if the original start was missed; user may later correct it |
+| DC_EXTERNAL | External constraint prevented intended action | Separate descriptive class; do not blame or automatically relabel |
+| DC_UNCERTAIN | Not sure, mixed explanations, insufficient classification information or declined classification | Do not force a classification |
+
+An explicitly reported on-time action may be represented only in a separately approved comparison-record design; it is not inferred from silence or an unchecked task. Core KBIE event logging is not a comprehensive opportunity register. Classification is about an episode, not a permanent user trait. Optional context flags can describe mixed circumstances without counting the episode in multiple primary classes.
+
+## Proposed barrier library B01-B16
+
+Custom reflection categories only; not a validated psychological factor model. Support labels: association = related construct in observational/meta-analytic work; theory = explanatory proposal; indirect = narrower/different UI concept inferred from a source; exploratory = not verified as a distinct category. All Malayalam labels below are **provisional interface translations requiring linguistic review**, not validated questionnaire translations.
+
+| Stable ID | English label | Provisional Malayalam label | Individual source support and limits |
+| --- | --- | --- | --- |
+| B01 | Task aversion | ജോലിയോടുള്ള അനിഷ്ടം | S01 association; S13 task appraisal; not individual cause |
+| B02 | Low perceived value | പ്രാധാന്യം കുറവായി തോന്നൽ | S13 task-value association; no universal motivational explanation |
+| B03 | Delayed rewards | വൈകി ലഭിക്കുന്ന പ്രതിഫലം | S01 temporal-motivation theory lead; indirect, not a validated category |
+| B04 | Low self-confidence | ആത്മവിശ്വാസക്കുറവ് | S01 self-efficacy association; broader confidence wording is indirect |
+| B05 | Impulsiveness | ആവേശപ്രേരിതമായി പ്രവർത്തിക്കൽ | S01 association; never a personality diagnosis |
+| B06 | Digital distractions | ഡിജിറ്റൽ ശ്രദ്ധതിരിച്ചിലുകൾ | S18 work cyber-activity context; indirect/exploratory cause category |
+| B07 | Environmental distractions | ചുറ്റുപാടിലെ ശ്രദ്ധതിരിച്ചിലുകൾ | S15 contextual framework; indirect, distinct category unverified |
+| B08 | Poor organisation | ആസൂത്രണക്കുറവ് | S01 organisation-related association; self-report, not a deficit label |
+| B09 | Unclear next step | അടുത്ത പടി വ്യക്തമല്ല | S14 ambiguity association; indirect narrower category |
+| B10 | Fear of mistakes | തെറ്റുകൾ വരുമെന്ന ഭയം | S12 perfectionistic-concern lead; indirect, distinct mapping unverified |
+| B11 | Perfectionistic concerns | പൂർണതയെക്കുറിച്ചുള്ള ആശങ്കകൾ | S12 association; concerns differ from strivings |
+| B12 | Emotional avoidance | വികാരങ്ങൾ ഒഴിവാക്കാനുള്ള ശ്രമം | S11 theory, S15 conceptual lead; never inferred as proven mechanism |
+| B13 | Task overwhelm | ജോലി താങ്ങാനാവില്ലെന്ന തോന്നൽ | S13 effort/aversiveness context; indirect/exploratory mapping |
+| B14 | Fatigue and low energy | ക്ഷീണവും ഊർജക്കുറവും | S17 fatigue association; direction unknown, no medical inference |
+| B15 | Boredom | വിരസത | S18 workplace association; transfer to other contexts pending |
+| B16 | Competing immediate rewards | ഉടൻ ലഭിക്കുന്ന മറ്റു ആകർഷണങ്ങൾ | S15 competing consequences; theory/indirect reflection category |
+
+Additional stable response options: B_OTHER (Other / മറ്റുള്ളവ), B_UNSURE (Not sure / ഉറപ്പില്ല), and B_DECLINED (Prefer not to answer / ഉത്തരം നൽകാൻ താൽപര്യമില്ല). These labels are also provisional. B_NONE means explicitly no listed barrier; do not equate it with unanswered.
+
+Multi-select B01-B16/B_OTHER is allowed. B_NONE, B_UNSURE and B_DECLINED are mutually exclusive with substantive selections. B_OTHER may have an optional note; missing note does not invalidate its selection. Do not infer that all sixteen independent causes exist, sum them into a severity score, or describe category counts as clinical measurement. User-facing wording should invite reporting an obstacle without calling the user poorly organised or impulsive.
+
+## Situational triggers
+
+Proposed custom IDs, independent of barrier IDs. Examples are engineering taxonomy proposals, not validated causal factors. Each trigger label must receive English/Malayalam linguistic review before implementation.
+
+| ID | Immediate cue/condition example |
+| --- | --- |
+| TG01 | Notification arrived |
+| TG02 | Someone interrupted |
+| TG03 | Noise or change in surroundings |
+| TG04 | Ambiguous instruction encountered |
+| TG05 | Deadline reminder or deadline change |
+| TG06 | A competing activity became available |
+| TG07 | Unexpected demand or required resource unavailable |
+| TG08 | Immediate unpleasant feeling noticed |
+
+Also TG_OTHER, TG_NONE, TG_UNSURE and TG_DECLINED, with the same explicit response-state rules as barriers. Custom notes stay private. A trigger can coexist with an external constraint or rescheduling without being evidence of procrastination. No notification interception, app surveillance or automatic event generation is proposed.
+
+## Voluntary event logging
+
+Log one user-identified episode, optionally linked to a task. Choosing to record does not require a complete form. System identity/version metadata is necessary for persistence; occurrence time may be unknown; classification defaults to uncertain. Every content field, including barriers, triggers, emotions, energy, notes and consequences, is skippable. No mandatory scale or punitive streak.
+
+Missing records are **unknown observation coverage**, never successful or unsuccessful behaviour. A task not represented in the log provides no outcome evidence. Users may log retrospectively; display that distinction without blaming them. Explain what is stored locally, allow review/edit/delete and make saving/cancellation clear.
+
+## Proposed event record and behavioural data architecture
+
+Schema description only; no JSON sample or executable code. Use language-independent IDs, versioned reference dictionaries, private local records and derived views. Link a task by stable ID without copying its full contents. An event can outlive a deleted task as an orphaned link if the user chooses to retain it; deleting a task must not silently erase assessment records.
+
+| Field | Meaning and proposed handling |
+| --- | --- |
+| eventId | Unique opaque event identity; not a hash of sensitive text |
+| taskId | Optional stable link; absent is valid |
+| occurredAt | When the episode happened, separate from creation; optional time with timezone/offset and precision (exact, approximate, date-only, unknown) |
+| createdAt | When the record was saved; never substituted for occurrence time in time-of-day analysis |
+| updatedAt | Last correction time; changes do not move the occurrence into a new analysis period |
+| originalPlannedStart | Optional original intended start, time/zone/precision/source; preserve separately from later schedules |
+| currentPlannedStart | Optional latest plan; never silently replace originalPlannedStart |
+| rescheduleHistory | Optional schedule changes, prior/new intended instants and reason/classification; distinguish later rescheduling from correction of an incorrectly entered time |
+| actualStart | Optional reported start; unknown/not-yet-started is not zero delay |
+| delayClass | One DC identifier and user/uncertain provenance; optional context flags do not create duplicate events |
+| taskCategoryId | Optional versioned category ID, such as TC_WORK, TC_STUDY, TC_HOME, TC_PERSONAL or TC_OTHER; no automatic inference from notes |
+| barrierIds | Optional set of B identifiers and explicit response state |
+| triggerIds | Optional set of TG identifiers and explicit response state; never copied from barriers |
+| emotionBefore | Optional user-described feeling/category, response state and observation time; no clinical scoring |
+| alternativeActivity | Optional reported action or activity category; no inferred external-app identity |
+| immediateConsequence | Optional reported result and timing/response state; no automatic causal attribution |
+| laterConsequence | Optional later follow-up, reported time and response state; not yet asked is not none |
+| subjectiveEnergy | Optional subjective category/anchor, pending wording review; missing differs from lowest energy; no medical metric |
+| note | Optional private text; not mined for diagnoses or causes |
+| schemaVersion / recordVersion | Schema and correction revision respectively; preserve migration semantics |
+
+Record response states explicitly: answered, none, unknown, declined, notAsked and missing. Zero is a valid numeric value only for an actually answered measure that permits it. Empty imports must not be reinterpreted as none or zero. B_UNSURE/TG_UNSURE map to unknown; declined maps to declined; B_NONE/TG_NONE map to explicit none. A substantive multi-select maps to answered. Enforce state/value consistency.
+
+Store instants with offsets and the user's reported timezone; retain date-only/approximate precision. Normalise comparable instants for durations; do not invent a timezone or exact time. Preserve original intended starts through later rescheduling; an explicit correction to a mistaken baseline is allowed and versioned, clearly distinct from a schedule change. Future, contradictory or ambiguous times should request optional correction or be excluded from the affected metric with an explanation, not invalidate unrelated reflection.
+
+### Identity, revisions, import and derived data
+
+- Treat the latest accepted revision of one eventId as one episode; old revisions do not add observations. Repeated taskId alone is not a duplicate because separate episodes can concern the same task.
+- Duplicate import of identical eventId/version is idempotent. Conflicting same-version content is quarantined for user choice, excluded until resolved; do not silently choose by text or timestamp. Different IDs that may represent the same episode are flagged for voluntary merge/exclusion, never silently matched by sensitive text.
+- Merging keeps one canonical ID and prevents double counting; provenance can refer to removed aliases without preserving their sensitive contents. Imports cannot resurrect deleted records without explicit restore approval.
+- Derive summaries from current canonical, nondeleted records; do not treat derived insights as independent evidence. Store rule/dictionary versions if caching. Invalidate caches after any relevant edit, merge, deletion, schema/timezone correction or import conflict resolution.
+- Retention of revision content is a pending privacy decision; default proposal is no hidden recoverable content after deletion. Preserve timing intent only while the record is retained. Local opaque deletion markers, if later needed for sync, require separate privacy review and must contain no deleted note/response payload.
+
+## Analysis population, descriptive metrics and denominators
+
+Definitions are proposed engineering semantics, not scientific scoring. For a user-selected period, U is the set of canonical current nondeleted, nonconflicted events whose **occurrence** date is known to fall within the period. P is the subset explicitly classified DC_PROCRASTINATION. Display |U|, |P| and each other class count. Unknown occurrence dates are reported separately as unplaced records, never assigned by createdAt. Whole-log views may include them with time-specific exclusions shown.
+
+Every insight must display its scope, sample size, eligible-response denominator and missing-data coverage beside the result, with an inspectable calculation. Report observations as logged events, not all behaviour. For every field show substantive answered, explicit none, unknown, declined, notAsked, missing and invalid/conflicted counts. Invalid records excluded before U must also be counted in the quality panel so exclusion is not invisible.
+
+| Metric | Proposed calculation and eligible denominator | Required exclusions/qualification |
+| --- | --- | --- |
+| Barrier frequency | Count distinct events in P selecting Bx; once per event even if duplicate tag values imported | Use current revisions; no task-count substitution |
+| Barrier percentage | 100 x events selecting Bx / D_B; D_B = events in P with a valid substantive barrier selection (including Other) or explicit B_NONE | Exclude unknown, declined, notAsked, missing and invalid answers; display numerator/D_B and D_B/|P| coverage |
+| Barrier co-occurrence | Count distinct P events selecting both Bx and By, divided by D_B if a percentage is shown | A pair is unordered, no double counting; association within selected logs, not causal linkage |
+| Median valid positive starting delay | Median of (actualStart minus originalPlannedStart) in minutes for P events with exact, comparable, valid starts and a strictly positive difference | Show n_positive, n_valid_pairs, |P| and timing coverage; exclude missing/approximate/invalid pairs, not-yet-started, zero and early starts from the positive median; report these groups separately |
+| Trigger co-occurrence | Barrier-trigger pair count over D_BT, the P events with valid substantive/none responses to both questions | No missing/unknown imputation; display numerator/D_BT and D_BT/|P|; no probability-of-procrastination claim |
+| Time distribution | Count P events per documented time bin / D_T, the P events with occurrence time and timezone precise enough for that bin | Never use creation time as occurrence; date-only/unknown or bin-ambiguous times excluded; show D_T/|P| |
+| Task category distribution | Count P events per single known category / D_C, the P events with answered category including Other | Unspecified category is not Other; show D_C/|P|; category is not a psychological type |
+| Perceived impact frequency | For immediate and later consequences separately: count events selecting a user-reviewed effect tag / D_I or D_L with a valid substantive/explicit-none response at that horizon | Proposed tags/wording pending; never extract impact labels silently from text; different horizons have different denominators |
+| Data coverage | For each field, eligible answered/none events divided by the relevant scoped event count; also show every excluded response state | Coverage is completeness among retained logs, not proportion of real-life behaviour observed |
+
+Multi-select percentages can sum above 100%; explain this. Duplicate tags count once. None contributes to an answered denominator but not to a barrier/trigger/effect numerator. Unknown and declined remain visible as distinct excluded states. A zero numerator with positive denominator is 0%; a zero denominator is 'not available', never 0%. No observations is not evidence that an issue never happens.
+
+Default distributions describe P only; a separate all-class or class comparison view, if later approved, must label its population and recompute denominators. Do not mix populations on one percentage. Do not calculate procrastination probability, incidence, task success rate or causal risk from event-only logs: unlogged tasks are not non-procrastinated comparison observations. Such estimates would require an appropriately designed and separately approved opportunity/comparison-record collection with its own missingness review.
+
+### Timing and logging-frequency safeguards
+
+Preserve original intended starts and separately show later schedules; the default positive-delay metric is relative to the original intention, not a conveniently moved deadline. Rescheduled/external/uncertain classes are not P. Correcting classification can legitimately move an event into or out of P. Do not invent a clinically meaningful number of minutes or silently remove valid outliers. Mark questionable input and invite optional correction.
+
+For period comparisons show period lengths, |U|, |P|, valid per-field denominators, missing states, distinct occurrence dates represented, and distinct creation dates (logging frequency proxy), separately. Logging frequency proxies are not observation coverage of all life events. Retrospective batching, missed logging, changed prompts, edits, exclusions and altered willingness to report can change counts. A reduction in logged procrastination events is **not improvement evidence** without considering these changes; even stable logging counts do not establish causal improvement or unbiased capture. No logs means unknown behaviour, not a successful period.
+
+## Transparent rules R03-01 through R03-12
+
+All rules are proposed Kaizora rules, not validated psychological conclusions. Each result must carry the provenance contract below. User confirmation and response states outrank inferred labels. Do not auto-classify from elapsed time, task lateness, note keywords, phone/app activity, emotion or a selected barrier.
+
+### R03-01: Self-reported procrastination
+
+When the user explicitly identifies an episode as voluntary delay of intended action despite expected disadvantage, record DC_PROCRASTINATION. If optional context is absent, retain explicit self-report but disclose uncorroborated context. Do not generate a clinical score or claim objective confirmation.
+
+### R03-02: Deliberate rescheduling
+
+An explicit rescheduling/reprioritisation classification is DC_RESCHEDULED and excluded from default P metrics. Preserve original and later intended times; no automatic relabelling because a later start exists. Allow user correction to any class; revisions recalculate results rather than keeping a contradictory permanent label.
+
+### R03-03: External constraints
+
+Keep explicitly reported external prevention as DC_EXTERNAL, distinct from procrastination. Optional barriers/triggers can be recorded without changing the class. A hypothetical strategy cannot erase an external constraint or imply personal fault.
+
+### R03-04: Uncertain classification
+
+Use DC_UNCERTAIN for no classification, not sure, declined or unresolved contradictory classifications. Store whether the user chose uncertain or the system defaulted due to missing information. Do not resolve conflicts by ranking barriers, emotions or timer delay. An unresolved import conflict stays outside metrics until user review.
+
+### R03-05: Barrier frequencies
+
+Apply the barrier frequency/percentage formulas to P, using D_B. Show per-option counts, numerator/denominator and all missing states. An explicit B_NONE is an answer; B_UNSURE/B_DECLINED are not answers for percentage purposes. Multi-select does not create extra events or a severity score.
+
+### R03-06: Barrier co-occurrence
+
+Count each unordered pair of distinct substantive barrier IDs at most once per canonical event, using D_B for any displayed pair percentage. Explain that co-reporting does not demonstrate a mechanism, independence, correlation coefficient or cause. Do not compare pair counts across incompatible filters.
+
+### R03-07: Task category distribution
+
+Use a single user-selected task category per episode and denominator D_C. Do not infer category from notes or treat high counts as a poor ability in that area. Show |P|, D_C and excluded categories/missingness.
+
+### R03-08: Time-of-day distribution
+
+Use occurredAt with reported timezone/precision and documented bins. Proposed display bins are 00:00-05:59, 06:00-11:59, 12:00-17:59 and 18:00-23:59 in recorded local time, not science-based circadian categories. Approximate times spanning bin boundaries are unassigned. Display D_T, missingness, timezone basis and logging-frequency caution. Never infer chronotype, fatigue cause or working capacity.
+
+### R03-09: Possible emotional avoidance pattern
+
+Only if the user explicitly reports an unpleasant pre-event feeling, voluntarily identifies emotional avoidance or a relevant explanation, and reports immediate relief may an episode be summarised as a **user-reported possible mood-relief pattern**. Count such jointly answered events against all P events eligible for these questions with substantive/none responses to each; show each field's missingness and the joint denominator. Do not assume that other negative feelings imply avoidance, or that relief proves reinforcement. Ask whether the description fits and let the user reject it. S11/S15 are theory leads, not validation of this engineering rule.
+
+### R03-10: Reported consequences
+
+Keep immediate and later consequences separate, with distinct response/eligible denominators. Show reported perceived impacts and their horizons; later notAsked is not no impact. No inference that delay caused symptoms, diagnosis, impairment or future harm. Repeated reported relief/pressure remains self-report.
+
+### R03-11: Missing or insufficient information
+
+Withhold unsupported aggregates and offer optional reflection or factual record views. Show sample/denominator/coverage even when withholding. Zero denominators produce unavailable output; do not substitute zeros. Missing events are never classified as successful/unsuccessful, and missing classifications cannot enter P. Respect routing bands without treating them as reliability guarantees.
+
+### R03-12: Corrections, deletion and recalculation
+
+Recompute from current canonical records after corrections, reclassification, deletions, merges or imports. Remove invalidated cached insights, stale counts and dangling sensitive provenance snapshots. Preserve neither deleted note payloads nor misleading old totals as active insights. The same eventId is counted once; conflicting imports await resolution. A changed answer can change both numerator and denominator, not just the displayed label.
+
+## Traceability and user-correctable insights
+
+Every generated insight must expose, locally and on demand:
+
+- Rule ID/version, dictionary/schema version and generatedAt.
+- Period, timezone/bin basis, population/class filter and inclusion/exclusion criteria.
+- Exact canonical input event IDs and current record versions, including denominator contributors and exclusion/missingness reasons; do not store only numerator IDs.
+- Numerator, eligible denominator, sample size, response-state coverage and any statistic definition/units.
+- Source IDs for background concepts plus an explicit 'proposed Kaizora rule' label.
+- Clear uncertainty, self-selection/logging caveat and links to view/correct/delete the underlying records.
+
+Derived output cannot be used as proof of its own conclusion. Local provenance should minimise duplicated sensitive payloads. Deleted records must stop contributing and must not remain recoverable through a trace view. Users can mark a description as not fitting without being forced to change their original event; record optional feedback separately, withdraw the rejected phrasing and never silently train an external model. User correction is not a punishment or a score penalty.
+
+## Adaptive assessment routing and data sufficiency
+
+Count **distinct canonical eligible records for the question**, not revisions, tags, unrelated events or conflicting imports. Display total available and eligible counts separately. The following bands are proposed usability thresholds supplied for this design, **not scientifically validated sample-size, reliability, power or diagnostic thresholds**. Crossing a band never overrides missingness, privacy or eligibility rules.
+
+| Available eligible records | Proposed presentation | Mandatory qualification |
+| --- | --- | --- |
+| No records | Optional initial reflection and explanation of privacy | No inferred problem or successful behaviour |
+| 1-4 | Individual record summaries only | No recurring-pattern claim |
+| 5-9 | Preliminary descriptive frequencies | Small, self-selected logged sample |
+| 10 or more | Recurring co-reported-pattern summaries may be offered | No stable trait, confidence claim or proven cause; show coverage |
+| Multiple weeks | Descriptive period comparisons if timestamps/fields support them | State exact periods and per-period samples, missingness and logging-frequency changes; no fabricated minimum weeks or significance |
+| Intervention records available | Descriptive outcome comparisons, after R04 defines approved mapping/data | No intervention causality or effectiveness guarantee; R04/R07 gates retained |
+
+At 5-9 eligible records, offer preliminary frequencies only; medians and recurring-pattern summaries require the 10+ presentation tier as a conservative design choice pending review, not a reliability claim. For a positive-delay median the relevant count is n_positive. If per-field eligible counts are lower than total records, follow the lower information level for that metric; a large total log does not rescue a sparse denominator. Compare like periods/definitions and explain changes in prompt coverage, event capture or schema. No automatic all-area battery, compulsory retesting or escalation from a tag to a validated questionnaire. Module invitations are optional, explain why offered, and retain instrument permissions/English-Malayalam validation gates. Daily and weekly reviews remain usability proposals, not validated scale intervals.
+
+## English and Malayalam language architecture
+
+Use stable IDs for concepts, task categories, rules and response states. Keep English/Malayalam interface strings in separate versioned local dictionaries, including response choices, help, insight templates, limits and accessibility labels; no translated labels in calculation keys. This is a documentation architecture, not a library or code addition.
+
+Malayalam labels in the barrier table are provisional; require fluent-speaker review, cultural clarity and comprehension review before user-facing implementation. Trigger/classification labels and full insight templates still need bilingual drafting/review. If a translation is unavailable, show explicit language availability/fallback rather than pretending completeness. Switching language must preserve event identity, classification, timing, null states, provenance and calculations. User notes stay in their entered language; no automatic external translation. Interface translation does not authorise translated validated scales or imply cross-language measurement equivalence.
+
+## Privacy, editing and deletion
+
+All content is private local data, excluded from repository/sample fixtures and external services. Explain collection purpose, minimum fields, optional participation and browser/local-device limitations. Export/import backup must be available before relying on important records. Backups are sensitive, even when exported locally.
+
+Users can edit individual fields/classifications and delete a record after explicit confirmation; bulk deletion or clearing data requires explicit confirmation and a clear scope. Deletion removes active records, retained local content revisions, cached insights and sensitive trace payloads; future restore/sync semantics require approval. Existing exported backups cannot be remotely erased; explain that they may retain previously exported data. Edits preserve original scheduling intent unless the user explicitly corrects an erroneous original entry. Storage migrations must preserve valid records and response-state distinctions.
+
+No telemetry, external AI API, paid service, automatic phone-app monitoring or cloud processing is authorised. Future Firebase sync stays a separately approved stage with authentication/restrictive rules; it must not silently include new sensitive behavioural fields. Retention defaults, device access protection, shared-device handling and deletion-marker details remain pending decisions before implementation.
+
+## Integration with existing modules
+
+- F16 and F17 share KBIE; do not create a duplicate feature or independent clinical profile.
+- Tasks F04: optional task/category links, preserve original start intentions; ordinary task editing does not imply an episode.
+- Procrastination tools F05/F15: optional voluntary reflection after an episode; keep timers, validated assessment results and KBIE records distinct. Starting a timer does not validate an intervention.
+- F18 recommendations: consumes only user-approved input after R04 mapping review; source evidence and rule provenance remain visible.
+- F19/F20 check-ins/review and F21 reassessment: optional entry/review points, not mandatory logging or scale scheduling.
+- F22-F24: descriptive tracking/analytics/insights reuse defined denominators; scientific review gates in R07/R08 still apply.
+- F27 Personal Discovery Centre remains proposed optional navigation, not a new implementation approval.
+- Wishlist, bucket list, prayer and motivation retain their approved practical scope. No psychological scoring imposed; prayer requirements undecided and exercise optional.
+- F03 storage/backups are prerequisite to reliance on records; F12 sync remains separately gated. No implementation stage is marked complete by this specification.
+
+## Acceptance criteria for future implementation
+
+1. A user can skip nonessential input, record uncertain classification, distinguish barriers/triggers and correct/reschedule without blame.
+2. occurredAt, createdAt and original/later planned starts remain distinct, with time precision and timezone preserved across edits/imports.
+3. Every metric follows its declared population, denominator and missing-state rules; zero denominators are unavailable; duplicate events/tags/revisions never inflate counts.
+4. Every insight shows sample size, eligible denominator, coverage, source/concept versus engineering status and traceable input IDs/versions; withheld results explain why.
+5. Deletions and corrections update all derived results/provenance and do not resurrect content through imports or caches without explicit restore approval.
+6. No diagnosis, personality type, addiction, clinical severity, objective attention, causal/probability claim or improvement inference from reduced logging.
+7. Language switching leaves arithmetic/identities unchanged; provisional labels are reviewed; instrument translations remain gated.
+8. Local privacy, backup/export/import and migration behaviour are verified with non-personal fixtures; no external processing, dependencies or paid services.
+9. Relevant phone-width, console and offline checks pass; exact phone-testing steps are supplied and the user confirms them before future stage completion. No such runtime tests are claimed for this document.
+
+## Documentation review cases (not implementation tests)
+
+Synthetic arithmetic only; no personal records or app code. These cases define expected behaviour for later tests. Values below check underlying calculations, not permission to display aggregates: with 1-4 eligible observations the product must show individual summaries only, so a calculated small-sample percentage or median below is withheld under the routing rule.
+
+| Case | Expected calculation/decision |
+| --- | --- |
+| Six P episodes: barriers A+B, A, explicit none, unknown, declined, missing | D_B = 3; A = 2/3 (66.7%), B = 1/3 (33.3%), pair A+B = 1/3; coverage 3/6 (50%); display all three excluded states |
+| One answered event selects A+B+C | Each barrier 1/1; summed percentages 300% is allowed and explained; sample remains one event |
+| No eligible barrier answers | D_B = 0; percentage unavailable, never 0%; no absence claim |
+| Four P events: barrier/trigger answered, barrier none/trigger answered, barrier answered/trigger unknown, barrier missing/trigger answered | D_BT = 2; only first two can contribute to any pair denominator; no imputation |
+| Valid positive start delays 10, 20, 90 minutes plus zero, early, unknown actual and imprecise baseline | Arithmetic median 20 minutes, n_positive = 3, n_valid_pairs = 5, |P| = 7 and pair coverage 5/7; withhold aggregate under the small eligible-sample gate; no zero/early substitution |
+| Record created at 21:00 for an occurrence at 09:00 | Time distribution uses 09:00; creation time remains visible as logging context |
+| Explicit rescheduling corrected later to self-reported procrastination | Recompute P, field denominators and provenance; keep original and revised scheduling intent |
+| Same eventId/version imported twice; one older revision also present | One current episode; no duplicate contribution; same-version content conflict is withheld |
+| Delete one of A's two selecting events in the six-episode example | D_B becomes 2, A becomes 1/2, retained-log coverage 2/5; purge stale insight and sensitive trace payload |
+| Later consequence not yet asked | State is notAsked, excluded from D_L; never count as no impact |
+| Fewer logged P episodes in a later week with fewer log-creation dates | Show both logging context and field coverage; withhold improvement claim |
+| Language switched, no data edits | Same IDs, counts, denominator, missingness and rule provenance |
+| 12 total P records but only 3 answered a given field | Only individual summaries for that field under proposed bands; do not claim ten-record recurrence |
+| No records for a day, or task unchecked without a logged episode | No behavioural success/failure inference; unknown observation coverage |
+| Occurrence date unknown but creation date known | Record is unplaced for period/time metrics; creation cannot supply an occurrence denominator |
+| Actual start not yet reported versus explicit on-time start | Unknown actual is excluded, not zero; explicit zero stays a valid pair but not a positive delay |
+| Two same-ID/same-version records disagree | Quarantine conflict, show excluded count; no arbitrary winner or double contribution |
+| Barrier response switches from unknown to explicit none | Denominator increases without adding a barrier numerator; coverage and all dependent views recalculate |
+
+## Known limitations and pending decisions
+
+R03 literature and this proposed specification are drafted, pending user review and remaining verification, not scientifically validated or fully complete. Selected source scopes are not complete full-text appraisals. No study validates KBIE's exact barriers, rules, routing bands or effectiveness.
+
+Self-selection, retrospective recall, omitted events, changing logging habits and context limit generalisation. Event-only logs have no reliable real-life opportunity denominator. Positive-delay medians describe reported comparable starts, not all unstarted tasks. Reported consequences are perceptions; temporal sequence alone is not causation. Low energy, negative emotion or digital activity cannot identify a mental health condition.
+
+Pending: bilingual linguistic/comprehension review, final trigger/category/impact dictionaries, emotion/energy response formats, retention/revision/deletion semantics, representative sampling/comparison-record design if ever requested, and review of all selected source limitations and rights. Instrument redistribution/Malayalam validation gaps from R01/R02 remain unresolved. R04 intervention mapping is the next major research task; no intervention recommendation is implemented or approved here.

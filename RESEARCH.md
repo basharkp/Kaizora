@@ -1,6 +1,6 @@
 # Kaizora Research Register
 
-Status (2026-12-23): preliminary research only. R01 and R02 are partially researched, not complete. R03 and R04 contain preliminary findings and remain incomplete. R05-R10 remain pending. No questionnaire reproduction, implementation, clinical classification or Kaizora validation is authorised.
+Status (2026-12-23): preliminary research only. R01 and R02 are partially researched, not complete. R03 literature review and proposed specification are drafted, pending user review and remaining verification; R04 remains preliminary/incomplete. R05-R10 remain pending. No questionnaire reproduction, implementation, clinical classification or Kaizora validation is authorised.
 
 This public register contains evidence and design decisions only, never personal assessment responses or records.
 
@@ -13,7 +13,7 @@ This public register contains evidence and design decisions only, never personal
 - Unresolved permission: no sufficient permission for the specified application use has been established. Research-use permission is distinct from public redistribution and translation.
 - Pending scientific verification: population/language validity, interpretation or intervention mapping has not been established.
 
-A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S10 below supplement them.
+A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S18 below supplement them; S01-S10 records are preserved.
 
 ## Verification process
 
@@ -61,15 +61,15 @@ Every topic retains research topic; scientific framework or instrument; authors 
 ### R03: Behavioural profile and contributing-factor/trigger analysis
 
 - Research topic: Behavioural profile and contributing-factor/trigger analysis.
-- Scientific framework or instrument: temporal motivation theory as a research lead, not a validated Kaizora causal model; descriptive profiles remain proposed.
-- Authors and publication year: Steel (2007), S01; Vangsness et al. (2022), S05.
-- DOI or reliable source URL: S01 and S05 below.
-- Evidence quality: meta-analytic abstract and measurement-study findings inspected; source-specific limitations apply.
-- Relevant findings: S01 identifies associations worth exploring; S05 cautions against equating self-report and observed delay. Neither provides a complete causal explanation for an individual.
-- Limitations: possible factors and user-reported triggers are hypotheses, not diagnoses. App visibility or timer activity does not establish attention, intent or external phone-app use; see T01.
-- Licensing or reproduction permissions: no diagnostic questionnaire or new item reproduction authorised. Instrument rights remain separate.
-- Proposed application in Kaizora: transparent local JavaScript summaries with user-correctable observations; no paid services or external AI APIs.
-- Verification status: preliminary findings recorded; incomplete. Factor definitions, rules, population fit and interpretation need review.
+- Scientific framework or instrument: adapted antecedent-behaviour-consequence reflection; contextual task appraisal and mood-regulation research; no validated Kaizora factor model.
+- Authors and publication year: existing S01/S05 and new S11-S18 below; exact citations and inspected scopes recorded separately.
+- DOI or reliable source URL: S11-S18 source records; [proposed KBIE specification](BEHAVIOURAL_ENGINE.md).
+- Evidence quality: conceptual reviews, a correlational meta-analysis, experience-sampling studies, longitudinal/cross-sectional associations and workplace measurement research; no causal validation of KBIE.
+- Relevant findings: literature supports investigating context and separating reported reasons, immediate triggers and consequences. The sixteen barriers, twelve rules and sample-size routing are Kaizora proposals, not validated instruments.
+- Limitations: mostly student, online or selected national samples; workplace evidence does not establish Malayalam applicability. Self-reports and selected event logs cannot identify individual causes, diagnosis or probability of procrastination.
+- Licensing or reproduction permissions: article notices inspected where accessible; no questionnaire items reproduced. Instrument redistribution/translation and third-party material rights remain separately gated.
+- Proposed application in Kaizora: F16/F17 share local, transparent, bilingual, voluntary and user-correctable descriptive analysis. See BEHAVIOURAL_ENGINE.md for denominators, missingness, timestamp separation and provenance.
+- Verification status: literature review and proposed specification drafted, pending user review and remaining verification; not scientifically validated or fully complete. R04 intervention mapping is next major research task.
 
 ### R04: Interventions and personalised recommendation rules
 
@@ -308,6 +308,130 @@ All checks below were performed on 2026-12-23. Titles and supplied summaries wer
 - Proposed application in Kaizora: maintain candidate status and avoid invented classification thresholds.
 - Verification status: FAQ text on pages 1-2 inspected; broader rights and population-specific interpretation review pending.
 
+## R03 source additions S11-S18
+
+Checked 2026-12-23. No ID conflicts found. These are scoped source inspections, not full-text critical appraisals or a completed systematic review. Supplied titles/DOIs were research leads; independently checked versions are identified below. All applications to Kaizora remain proposals. Article licensing does not resolve rights to embedded instruments or third-party material. No questionnaire items copied.
+
+### S11: Sirois and Pychyl (2013)
+
+- Research topic: R03; emotion and delay.
+- Scientific framework or instrument: short-term mood regulation; conceptual review.
+- Authors and publication year: Fuschia M. Sirois and Timothy A. Pychyl (2013).
+- Title: Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self.
+- Publication: Social and Personality Psychology Compass, 7(2), 115-127.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1111/spc3.12011); [inspected accepted manuscript](https://eprints.whiterose.ac.uk/id/eprint/91793/1/Compass%20Paper%20revisionFINAL.pdf).
+- Evidence quality: theoretical synthesis, not an individual causal test.
+- Relevant findings: proposes short-term mood repair as an explanation for some delay.
+- Limitations: not a universal mechanism or validated KBIE rule.
+- Licensing or reproduction permissions: manuscript notice refers to non-commercial use under Wiley self-archiving terms; no blanket redistribution inferred.
+- Proposed application in Kaizora: optional emotion/consequence reflection, B12 research lead.
+- Verification status: citation, cover notice and abstract checked in PDF pages 1-4; DOI endpoint inaccessible. Full appraisal pending.
+
+### S12: Sirois, Molnar and Hirsch (2017)
+
+- Research topic: R03; perfectionism.
+- Scientific framework or instrument: multidimensional perfectionism; correlational meta-analysis.
+- Authors and publication year: Fuschia M. Sirois, Danielle S. Molnar and Jameson K. Hirsch (2017).
+- Title: A Meta-Analytic and Conceptual Update on the Associations between Procrastination and Multidimensional Perfectionism.
+- Publication: European Journal of Personality, 31(2), 137-159.
+- DOI or reliable source URL: [supplied DOI / inspected publisher](https://doi.org/10.1002/per.2098).
+- Evidence quality: meta-analysis of associations; no causal inference.
+- Relevant findings: concerns and strivings had differently directed associations with procrastination.
+- Limitations: neither perfectionism generally nor an individual's cause can be inferred.
+- Licensing or reproduction permissions: restricted-access copyright/reuse notice; no instrument permission established.
+- Proposed application in Kaizora: B11 association; B10 is an indirect extension.
+- Verification status: publisher metadata, abstract and rights notice inspected; full methods not reviewed.
+
+### S13: Wieland et al. (2021)
+
+- Research topic: R03; task context.
+- Scientific framework or instrument: event-based experience sampling, observational.
+- Authors and publication year: Lena M. Wieland, Ulrich W. Ebner-Priemer, Matthias F. Limberger and Ulrike E. Nett (2021).
+- Title: Predicting Delay in Goal-Directed Action: An Experience Sampling Approach Uncovering Within-Person Determinants Involved in the Onset of Academic Procrastination Behavior.
+- Publication: Frontiers in Psychology, 12, 695927.
+- DOI or reliable source URL: [supplied PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8356899/); [inspected publisher](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.695927/full); DOI 10.3389/fpsyg.2021.695927.
+- Evidence quality: student repeated-observation study; not randomised.
+- Relevant findings: within-person task-appraisal changes related to delay.
+- Limitations: does not validate an event-only probability estimate or professional-user model.
+- Licensing or reproduction permissions: article CC BY notice inspected; instrument rights separate.
+- Proposed application in Kaizora: task-specific context, not trait labels.
+- Verification status: metadata, abstract, selected study/conclusion passages and licence inspected; PMC access challenge. Supplied abbreviated title expanded; full appraisal pending.
+
+### S14: Wieland et al. (2022)
+
+- Research topic: R03; ambiguity.
+- Scientific framework or instrument: academic experience sampling, observational.
+- Authors and publication year: L. M. Wieland, J. D. Hoppe, A. Wolgast and U. W. Ebner-Priemer (2022).
+- Title: Task Ambiguity and Academic Procrastination: An Experience Sampling Approach.
+- Publication: Learning and Instruction, 81, 101595.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1016/j.learninstruc.2022.101595); [publisher preview](https://www.sciencedirect.com/science/article/pii/S0959475222000160); [author metadata](https://publikationen.bibliothek.kit.edu/1000143789).
+- Evidence quality: repeated observations during exam preparation, not a causal trial.
+- Relevant findings: task-specific ambiguity was associated with delay.
+- Limitations: academic setting; unclear next step is a proposed narrower UI category.
+- Licensing or reproduction permissions: publisher rights-request route; no reuse/translation permission established.
+- Proposed application in Kaizora: indirect support for B09.
+- Verification status: publisher abstract/preview and KIT metadata inspected after DOI access failed; full text not appraised.
+
+### S15: Svartdal and Løkke (2022)
+
+- Research topic: R03; functional analysis.
+- Scientific framework or instrument: antecedent-behaviour-consequence (ABC); conceptual review.
+- Authors and publication year: Frode Svartdal and Jon Arne Løkke (2022).
+- Title: The ABC of Academic Procrastination: Functional Analysis of a Detrimental Habit.
+- Publication: Frontiers in Psychology, 13, 1019261.
+- DOI or reliable source URL: [supplied DOI / inspected publisher](https://doi.org/10.3389/fpsyg.2022.1019261).
+- Evidence quality: conceptual synthesis, not a KBIE validation trial.
+- Relevant findings: proposes examining individual contexts, behaviours and immediate consequences.
+- Limitations: an explanatory framework does not establish the function of a particular logged event.
+- Licensing or reproduction permissions: article CC BY notice inspected; no questionnaire items copied.
+- Proposed application in Kaizora: inspiration for an adapted, descriptive ABC layout.
+- Verification status: metadata, abstract, selected ABC/antecedent/consequence passages and licence inspected; not full-text appraisal.
+
+### S16: Johansson et al. (2023)
+
+- Research topic: R03; perceived effects.
+- Scientific framework or instrument: longitudinal cohort associations.
+- Authors and publication year: Fred Johansson, Alexander Rozental, Klara Edlund, Pierre Côté, Tobias Sundberg, Clara Onell, Ann Rudman and Eva Skillgate (2023).
+- Title: Associations Between Procrastination and Subsequent Health Outcomes Among University Students in Sweden.
+- Publication: JAMA Network Open, 6(1), e2249346; published 4 January 2023, despite 2022 in DOI.
+- DOI or reliable source URL: [supplied DOI / inspected publisher](https://doi.org/10.1001/jamanetworkopen.2022.49346).
+- Evidence quality: prospective observational cohort; not causal proof.
+- Relevant findings: procrastination was associated with several later health-related outcomes.
+- Limitations: residual confounding and student setting; no diagnosis or prediction for an individual.
+- Licensing or reproduction permissions: article CC-BY notice inspected; third-party instruments separate.
+- Proposed application in Kaizora: voluntary perceived-effect records without clinical inference.
+- Verification status: metadata, key points, abstract, selected limitations and licence inspected; full analysis not appraised.
+
+### S17: Beutel et al. (2016)
+
+- Research topic: R03; distress and life context.
+- Scientific framework or instrument: German community cross-sectional survey.
+- Authors and publication year: Manfred E. Beutel et al. (2016); author list verified on publisher page.
+- Title: Procrastination, Distress and Life Satisfaction across the Age Range - A German Representative Community Study.
+- Publication: PLOS ONE, 11(2), e0148054.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1371/journal.pone.0148054); [inspected publisher](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148054).
+- Evidence quality: population-based associations; self-reported, cross-sectional.
+- Relevant findings: procrastination related to distress, fatigue and lower life satisfaction.
+- Limitations: includes adolescents; direction cannot be inferred; not specific to adult professionals or Malayalam.
+- Licensing or reproduction permissions: article CC BY notice inspected; questionnaire rights not established.
+- Proposed application in Kaizora: exploratory energy/perceived-impact reflection.
+- Verification status: metadata, abstract, limitations and licence inspected after DOI failure; exact subtitle added; full appraisal pending.
+
+### S18: Metin, Taris and Peeters (2016)
+
+- Research topic: R03; workplace context.
+- Scientific framework or instrument: workplace scale development and observational correlates.
+- Authors and publication year: U. Baran Metin, Toon W. Taris and Maria C. W. Peeters (2016).
+- Title: Measuring Procrastination at Work and Its Associated Workplace Aspects.
+- Publication: Personality and Individual Differences, 101, 254-263.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1016/j.paid.2016.06.006); [inspected publisher preview](https://www.sciencedirect.com/science/article/pii/S0191886916307474).
+- Evidence quality: measurement/association studies, not intervention evidence.
+- Relevant findings: boredom and workplace characteristics were associated with workplace procrastination.
+- Limitations: selected Dutch/Turkish samples; does not classify all off-task activity as procrastination.
+- Licensing or reproduction permissions: publisher rights-request route; PAWS reproduction/translation not authorised here.
+- Proposed application in Kaizora: workplace relevance and boredom/context leads, not PAWS implementation.
+- Verification status: metadata, highlights and abstract/preview inspected after DOI failure; full text not appraised.
+
 ## T01: PWA external-app monitoring limitations (technical, not psychological evidence)
 
 - Source: MDN contributors, [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API) and [Idle Detection API](https://developer.mozilla.org/en-US/docs/Web/API/Idle_Detection_API), inspected 2026-12-23.
@@ -316,8 +440,8 @@ All checks below were performed on 2026-12-23. Titles and supplied summaries wer
 - Proposed approach: optional manual reports and clearly labelled in-app observations only. User-supplied phone screen-time summaries could be considered later with separate approval; no native integration, monitoring or data collection implemented.
 - Verification status: documented API boundaries checked; device/browser tests remain pending during implementation.
 
-## Research sequencing recommendation (not yet approved)
+## Approved essential-first research sequencing
 
-Complete essential requirements, instrument/translation rights, suitable English/Malayalam interpretation, privacy boundaries and a small transparent recommendation specification before relying on assessments. If permissions or language evidence cannot be resolved, explicitly defer the affected validated module rather than presenting a custom translation as validated.
+Approved by the user for this R03 task: prioritise essential research. Remaining module-specific literature may be deferred to its relevant implementation stage; scientific evidence, permissions, privacy and implementation approvals remain mandatory before use. R05-R10 stay scientifically pending, not complete; scheduling deferral does not validate them.
 
-Recommend deferring module-specific literature work until the relevant implementation stage, subject to user approval, while retaining each evidence/permission gate. R05-R10 are still pending, not completed or silently deferred. Daily/weekly cadences are proposed usability choices, not validated instrument intervals. No paid services or external AI APIs.
+Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 literature/specification are drafted for review with open verification; R04 intervention mapping is the next major research task. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.

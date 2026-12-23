@@ -1,6 +1,6 @@
 # Kaizora Assessment Planning
 
-Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03/R04 preliminary and incomplete. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
+Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03 literature/specification drafted pending review and remaining verification; R04 preliminary/incomplete. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
 
 ## Approved user requirements
 
@@ -55,7 +55,7 @@ Validated instruments must not be silently shortened, reworded or translated. Mo
 
 ## Scientific validity
 
-See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03/R04 incomplete. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
+See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03 literature/specification is drafted pending review and remaining verification; R04 is incomplete. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
 
 Still pending: target-population/language suitability, detailed validity/reliability appraisal, missing-response rules, interpretation of change and independent replication. Clearly distinguish source findings from product hypotheses and user requirements.
 
@@ -75,9 +75,17 @@ Present validated scale results, custom reflection and behavioural measures dist
 
 ## Potential contributing factors
 
-R03 records preliminary research leads, not an exhaustive factor taxonomy or causal model. Source-associated factors, user-reported reasons and observed triggers are different evidence types. Let the user correct or reject a hypothesis.
+R03 now links S11-S18 and the proposed [KBIE specification](BEHAVIOURAL_ENGINE.md), shared by F16/F17. Its B01-B16 categories are custom reflection proposals with individual association/theory/indirect/exploratory support labels, not a validated factor taxonomy or causal model. Reported barriers and immediate situational triggers remain separate. Let the user correct or reject an insight.
 
 Proposed reflection about reasons, contexts and effects needs user-approved wording. Do not infer mental health conditions or impairment from the approved stress, focus, sleep or confidence areas. Unassessed causes remain unknown.
+
+## Proposed behavioural analysis specification
+
+[BEHAVIOURAL_ENGINE.md](BEHAVIOURAL_ENGINE.md) describes adapted ABC reflection, four delay classes, voluntary event logging, descriptive metrics and rules R03-01 through R03-12. This is a specification draft, not implemented or scientifically validated analysis. S11-S18 source records distinguish theoretical explanations from observational and meta-analytic associations; none validates the exact KBIE engine.
+
+Additional safeguards: occurrence and creation timestamps are distinct; original intended starts survive rescheduling; deliberate rescheduling is not procrastination and classification is correctable. Missing events are not successes/failures. Results display sample sizes, eligible-response denominators and missing coverage, with local traces to current source records and versions. Corrections/deletions update metrics and remove stale sensitive output. Fewer logged delay episodes do not establish improvement without considering logging changes.
+
+The proposed 0 / 1-4 / 5-9 / 10+ routing bands, multi-week views and intervention-record comparisons are usability rules, not validated reliability or assessment intervals. Per-field eligibility and missingness can withhold summaries regardless of total record count. Adaptive module invitations remain voluntary and cannot alter validated instrument wording/scoring. Provisional Malayalam labels require linguistic review; instrument translation rights/validation remain separately unresolved.
 
 ## Intervention mapping
 
@@ -121,6 +129,6 @@ Preliminary research is not a completed scientific review. IPS-9/PPS shortlistin
 
 ## Approval gate and next decisions
 
-Recommend completing essential instrument/translation permissions, population/language applicability, privacy and a minimal transparent rule specification first. Recommend deferring remaining module-specific research to the relevant implementation stage, subject to user approval; evidence gates still apply before any scientific claim or questionnaire implementation.
+Essential-first sequencing is approved by the user: prioritise essential instrument/translation permissions, population/language applicability and privacy. Remaining module-specific research may be deferred until its implementation stage, while evidence, permissions, privacy and implementation approval gates remain mandatory. R03 literature and proposed KBIE specification are drafted for review with remaining verification; R04 intervention mapping is the next major research task.
 
 The research phase remains incomplete. Explicitly defer unsupported modules if approved, without relabelling custom reflection as validated. Separate implementation approval remains necessary. Keep [PLAN.md](PLAN.md), RESEARCH.md and FEATURES.md aligned.

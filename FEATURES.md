@@ -238,11 +238,11 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; research and user approval required.
 - Purpose: Summarise patterns.
 - User problem addressed: Records may be difficult to interpret together.
-- Proposed functionality: Transparent descriptive summary the user can correct.
-- Scientific basis, where applicable: R03 preliminary/incomplete; no personality, diagnostic or causal profile model selected.
-- Required data: Approved records, context and provenance.
-- Dependencies: R03; approved inputs and rules.
-- Acceptance criteria: Summary traces to inputs; gaps/uncertainty visible; no fixed personality or diagnostic labels. Shared criteria also apply.
+- Proposed functionality: Shared proposed [KBIE specification](BEHAVIOURAL_ENGINE.md): user-correctable descriptive summaries from voluntary events, with input provenance, sample sizes, denominators and missing coverage.
+- Scientific basis, where applicable: R03 literature and proposed specification drafted pending user review and remaining verification; S11-S18 add scoped sources. KBIE rules/categories are not validated; no personality, diagnostic or causal profile model.
+- Required data: Approved voluntary event/context records with distinct occurredAt/createdAt, current version and local provenance; original/later plans retained.
+- Dependencies: R03 review; BEHAVIOURAL_ENGINE.md; approved local data/rules, bilingual review, privacy and F03 backups.
+- Acceptance criteria: Every insight traces to current records/calculation; shows eligible sample, denominator and missing coverage; edits/deletions recompute; no logging-reduction improvement claim, personality or diagnosis; provisional language/routing labels disclosed. Shared criteria also apply.
 - Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
 
 ### F17: Contributing-factor and trigger analysis
@@ -251,11 +251,11 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; research and user approval required.
 - Purpose: Explore possible barriers.
 - User problem addressed: Recurring situations may be unclear.
-- Proposed functionality: User-confirmed associations/hypotheses and user-described effects across life areas.
-- Scientific basis, where applicable: R03 preliminary/incomplete; association leads do not establish individual causes.
-- Required data: Voluntary context/trigger notes and relevant events.
-- Dependencies: R03; minimum data agreement and storage/backups.
-- Acceptance criteria: User can correct/reject hypotheses; separate reports, associations and causes; do not infer clinical impairment. Shared criteria also apply.
+- Proposed functionality: KBIE barrier/trigger/ABC reflection, four correctable delay classes and transparent rules R03-01 to R03-12; perceived effects stay self-reported. Rescheduling/external constraints remain distinct from procrastination.
+- Scientific basis, where applicable: R03 literature/specification drafted pending user review and remaining verification; S11-S18 scoped evidence. Barrier categories are custom and rules are proposed engineering semantics, not established causes.
+- Required data: Voluntary event records with separate barrier/trigger responses, timing precision, emotion/energy/consequence states and versions; no personal records in repository.
+- Dependencies: R03 and BEHAVIOURAL_ENGINE.md review; minimum data agreement, bilingual linguistic review, local storage/backups and privacy.
+- Acceptance criteria: User can correct/reject classifications/insights; denominators exclude missing/unknown responses; distinguish observation from cause and engineering from science; no event-only probability, diagnosis or objective attention; deletion removes stale outputs. Shared criteria also apply.
 - Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
 
 ### F18: Personalised intervention recommendations
@@ -386,8 +386,12 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Offer independent entry points to personal assessment areas.
 - User problem addressed: An all-area mandatory assessment could be burdensome or irrelevant.
 - Proposed functionality: Optional centre for the twelve approved areas, allowing users to choose, skip or revisit modules with transparent local suggestions; no mandatory full battery or global clinical score.
-- Scientific basis, where applicable: R01/R02 partially researched; R03/R04 preliminary/incomplete. The centre is a product proposal, not a validated assessment framework.
+- Scientific basis, where applicable: R01/R02 partial; R03 literature/specification drafted for review, R04 incomplete. The centre remains a product proposal, not a validated assessment framework.
 - Required data: Minimum module preferences and approved local records; precise fields and retention pending. No personal records in the repository.
 - Dependencies: User approval of centre scope/navigation; F14/F15 and relevant later modules; per-instrument rights, population/language review, privacy and storage/backups. General Self-Efficacy Scale remains a candidate only.
 - Acceptance criteria: Centre is optional; independent modules can be skipped; English/Malayalam UI availability does not imply questionnaire validation; validated/custom/behavioural types and limitations visible; adaptive rules explained; no changes to validated item/scoring requirements; no external app monitoring, paid services or external AI APIs. Shared criteria apply.
 - Development status: Not started; proposed scope and implementation require approval. No implementation stage allocated.
+
+## R03 documentation status and sequencing
+
+Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. Their documentation is drafted; application development remains not started. R04 intervention mapping remains the next major research task. No feature IDs or implementation stages are added by the engine specification.
