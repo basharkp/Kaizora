@@ -42,9 +42,19 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 
 Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. No application features, questionnaires or scientific scoring have been implemented.
 
-A scientific research and requirements phase now precedes Stage 1. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched; R03/R04 documentation reviews are approved with scientific verification open; R05-R08 research and proposed KPAE specification are drafted pending user review and remaining verification; R09/R10 are deferred to relevant stages. Scientific details and instrument permissions remain unresolved; this does not complete the research phase or establish app validity.
+The essential-research exit review and feature-to-stage allocation are documented; preliminary planning is sufficient to prepare the basic Stage 1 implementation plan. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched; R03/R04 documentation reviews are approved with scientific verification open; R05-R08 documentation review is approved with remaining scientific verification and permission gaps retained; R09/R10 are deferred to relevant stages. Scientific details and instrument permissions remain unresolved; closing preliminary planning does not establish scientific completion or app validity. Affected instruments remain blocked independently of the basic shell.
 
-After the essential-research exit review, feature-to-stage allocation and separate implementation approval, Stage 1 covers the basic structure, responsive mobile/tablet/desktop website layout and navigation, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
+After separate implementation-plan approval, Stage 1 covers the basic structure, responsive mobile/tablet/desktop layout, reusable interface patterns/design tokens, shared bilingual text architecture and navigation with every unfinished module labelled not yet implemented, followed by initial GitHub Pages deployment for phone testing after separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes are included in this documentation task.
+
+## Local Version 1 and progressive integration
+
+The Version 1 target retains every original module: Tasks, procrastination tools, manual Wishlist, Bucket list, Prayer after requirements confirmation, Motivation and Home. Include local backup, supported PWA installation/offline use, English/Malayalam and release checks. Prayer cannot be called complete while its requirements are undecided; a placeholder is not an implemented module. All application modules are currently not yet implemented.
+
+Optional original non-scored reflection, user-selected support choices, simple strategy feedback and weekly/manual reviews can be added progressively through existing stages; no compulsory daily logging, assessment or scientific score. KBIE, KPIE and KPAE share one modular application and local records. Future modules should extend the shared shell, interface patterns and text keys without rebuilding the whole application.
+
+TMDB (Stage 7) and Firebase (Stage 12) remain planned, separately gated extensions; they need not block independent local modules or Stage 13 release checks. Validated assessments/reassessment, task-opportunity metrics, detailed delay analytics, advanced experiments, predictive analytics, unnecessary gamification and the optional Discovery Centre remain deferred or independently blocked. Exercise remains optional. No original requirement is removed.
+
+Next: a concrete Stage 1 implementation plan for separate approval. No application development, dependency installation, commit, push or deployment has started in this documentation task.
 
 ## Project documents
 

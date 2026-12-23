@@ -1,6 +1,6 @@
 # Kaizora Progress and Adaptation Engine (KPAE)
 
-Status: proposed R05-R08 documentation draft, pending user review and remaining scientific verification. No application code, validated instrument, personal data or completed scientific validation. Existing F19-F24 are specified here; no duplicate features or separate software system. R04 documentation review is approved; its scientific verification remains open.
+Status: R05-R08 documentation review approved by the user; remaining scientific verification and permission gaps retained. Essential-research exit review and stage allocation recorded; implementation has not started. No application code, validated instrument, personal data or completed scientific validation. Existing F19-F24 are specified here; no duplicate features or separate software system. R04 documentation review is approved; its scientific verification remains open.
 
 ## Purpose, scope and essential principles
 
@@ -9,6 +9,20 @@ Support Assess -> Analyse -> Intervene -> Track -> Adapt with the minimum volunt
 KPAE is a logical component of the same plain HTML/CSS/local JavaScript application as [KBIE](BEHAVIOURAL_ENGINE.md) and [KPIE](INTERVENTION_ENGINE.md). Reuse their current canonical records, IDs, response states, versions, denominators and safety/preferences. Calculate each shared metric once; link records rather than copying notes, outcomes or strategy histories. Specifications and schedules are proposed engineering rules, not validated psychological assessments.
 
 Keep the architecture completely free and local-first: no paid services, new libraries, external AI APIs, telemetry or sensitive external processing. Optional future Firebase sync remains separately gated. No unsupported Life Score, Discipline Score, universal Productivity Score, psychological type, diagnosis, clinical classification or causal claim.
+
+## Approved exit-review scope and progressive integration
+
+Preliminary planning is sufficient to prepare the Stage 1 implementation plan; scientific verification is incomplete and feature-specific. Unresolved instrument rights continue to block instruments, not the basic shell or optional original non-scored personal reflection. No new broad research phase is required before shell development, which still needs separate approval.
+
+KPAE uses the reusable semantic interface patterns, design tokens and bilingual text keys planned for Stage 1, and the active-module data/backup architecture of Stage 3. Stage 5 may collect simple voluntary KPIE feedback; Stage 11 may introduce optional F19/F20 check-ins/weekly-manual review and basic F23/F24 factual views. Components remain logical parts of one modular application, not separate applications. New modules reuse these boundaries and extend schemas safely; do not build every future record type or analytics system upfront. Unfinished modules/portions explicitly state not yet implemented.
+
+Version 1 reflection is original, optional and non-scored: an optional note/experience/energy description and a task link if useful, not a mandatory battery or disguised instrument. Detailed context stays expandable/skippable; automatic IDs/timestamps/version metadata do not become extra questions. Existing tasks, notes and sessions are reused. Reminders stay off until opted in; no daily logging or catch-up quota is necessary. Manual weekly review works without daily entries. Do not infer progress/failure from missing data.
+
+M01-M03 task-opportunity collection/rates and M04 detailed starting-delay analytics are deferred beyond Version 1; ordinary task checkboxes/edits are not silently converted into opportunities or failure observations. M11 remains independently instrument-gated. Version 1 may show M05 valid recorded duration, M06 explicit barrier counts, M07-M09 where their genuine source records exist, M10 only under an opted-in schedule and M12 only where an approved personal outcome definition exists. Basic task/bucket-list status need not be renamed an advanced metric or acquire extra logging. No display is invented when the required source capability is absent.
+
+Use one user-confirmed tracking timezone for activated scheduled reviews, preserve offsets/local dates and retrospective distinctions, and derive eligible days from schedule intervals/exceptions when needed rather than storing an empty daily form for every missing day. No schedule means unavailable M10, not zero or 100% coverage. Complex travel/transition interfaces, guided monthly workflows, advanced comparisons and personal trials are deferred; preserve historical assignments and label/exclude ambiguous transitions rather than fabricating observations. Review any changed timezone semantics before the affected capability is implemented; this is not a Stage 1 prerequisite.
+
+Prefer on-demand derived views and minimal version/input references over duplicate private payloads, hidden audit histories or unnecessary cached summaries. Canonical identity/revision, record ownership, safe backups/import/migrations, deletion, persistent exclusions, rejected insights, safety and provenance remain mandatory when relevant. Any schema additions come with the owning feature, not a rebuild of the whole application.
 
 ## Scientific foundations and their limits
 
@@ -45,11 +59,11 @@ Timezone changes are explicit, prospective schedule changes, effective on a sele
 
 For all period metrics, show inclusive start/exclusive end instants or inclusive calendar-date ranges, zone, asOf cutoff and outcome horizon. Period boundaries clip durations. Late-created records are attributed by the relevant known observation/opportunity time, not createdAt. Keep logging dates separately as a capture proxy, not real-life behaviour coverage. Date-only/approximate observations that span boundaries remain unassigned for that metric rather than guessed.
 
-## Shared minimal records and task opportunities
+## Shared records and optional future extensions
 
 One local data architecture, not three databases. Reuse taskId, KBIE eventId and KPIE recordId/strategyVersion; keep each fact in its owning record. Shared canonical revision/import/deletion handling applies across all views. All personal content fields remain voluntary; metadata needed to save a chosen record is explained. No personal sample records in the repository.
 
-| Record/extension | Proposed minimum semantics, not permission to collect |
+| Record/extension | Minimum semantics for an activated capability, not a mandatory Version 1 form or collection permission |
 | --- | --- |
 | Schedule/day | dayId, localDate/zone, scheduleVersion, effective intervals, eligibility/reason, linked responses; no assumed entry |
 | Check-in/review | opaque identity/revision, reviewType and dates, observedAt/precision/zone, createdAt/updatedAt, response states, optional energy/experience/note and existing record links; custom reflection only |
@@ -97,7 +111,7 @@ All definitions below are proposed engineering semantics, version proposed-v1, n
 
 Use current canonical nondeleted/nonconflicted records only. Shared missing states: answered (including valid numeric zero), explicit none/notApplicable where meaningful, unknown, declined, notAsked, missing, skipped where relevant and invalid/conflicted. An explicit incomplete/not-started/not-met answer is known data, not missing. An unmarked checkbox or absence of records is unknown. Never impute missing values as zero, interpolate chart gaps, infer success from silence or interpret missing data as failure/lack of progress. Expose all state counts and time-unplaced observations; notApplicable exclusions differ from missing eligible responses. A zero numerator with positive denominator is 0% for that known sample; a zero denominator is unavailable, never 0%.
 
-Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives no inferred behaviour; 1-4 gives individual records only; 5-9 permits preliminary frequencies/rates; 10+ permits medians and recurring descriptive summaries. For non-frequency aggregates such as M05's period duration use the conservative 10+ tier; individual valid durations remain viewable. Counts/coverage are disclosed even when aggregates are withheld. M04 uses n_positive, not all logs. These bands are usability rules, not statistical reliability, sample-size requirements or reasons to demand more tracking. A comparable individual M11 pair or individual M12 status remains an individual observation, not a recurring aggregate requiring ten reassessments. Safety reports remain visible/actionable at any count. Data conflicts may withhold a metric, never delay respecting a user's report of distress, refusal or need for assistance.
+Display policy version exit-review-1 replaces the former general 0 / 1-4 / 5-9 / 10+ display gates. From one valid observation, factual record lists, counts, eligible-answer ratios and valid recorded-time totals may be shown with their sample, denominator, coverage and small-sample limits. No generic minimum session count is required to sum recorded time; no record count establishes statistical reliability, a recurring pattern or efficacy. Earlier bands were unvalidated usability proposals, retained as history rather than collection quotas. Withhold calculations with missing/invalid required inputs, not valid facts merely because the log is small. M01-M04 and advanced pattern/comparison functions remain deferred; M11 is independently gated. Safety reports remain visible/actionable at any count, and data conflicts never delay respecting distress, refusal or assistance needs.
 
 ### M01: Task completion rate
 
@@ -149,7 +163,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Missing states: Shared states; not-yet-started/unknown actual is not zero; disclose excluded timing states.
 - Exclusions: Rescheduled/external/uncertain classes, approximate/date-only/missing/invalid pairs; valid zero/early pairs counted separately, outside positive median.
 - Version: proposed-v1 reference to KBIE metric/rule version; no baseline reset on schedule edit.
-- Interpretation limits: Positive delays among logged P events only; median withheld below ten positive eligible pairs under existing bands. No duration severity threshold or real-life incidence.
+- Interpretation limits: Positive delays among logged P events only; detailed M04 timing analytics deferred beyond Version 1. If later approved, show eligible sample/coverage and limits without a count-based validity claim. No duration severity threshold or real-life incidence.
 
 ### M05: Recorded focus time
 
@@ -160,7 +174,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Units: Recorded minutes (seconds / 60), round after union/sum; individual segment duration remains inspectable. No double rounding.
 - Data source: F05 recorded sessions; de-duplicate same sessionId/revision before union across sessions/tabs/devices represented in approved imports.
 - Missing states: Unknown ends/pauses or unresolved conflicts mean uncertain duration, not zero; open sessions shown separately, no invented background time.
-- Exclusions: Invalid, imprecise, unbounded or conflicting intervals; unanchored manual minute totals reported separately, never added to the union because overlap cannot be checked. Use per-field display bands above.
+- Exclusions: Invalid, imprecise, unbounded or conflicting intervals; unanchored manual minute totals reported separately, never added to the union because overlap cannot be checked. Apply input validity and display policy exit-review-1; one valid recorded duration can be shown, no ten-session quota.
 - Version: proposed-v1; retain interval/record revisions and calculation version.
 - Interpretation limits: Recorded duration, not objective focus, active work or productivity; page visibility/timer end proves none of these. No PWA-wide monitoring or reliable background-running promise.
 
@@ -173,7 +187,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Units: Event count and eligible-answer percent; multi-select percentages may exceed 100% in sum.
 - Data source: KBIE canonical barrier records and existing single shared calculation.
 - Missing states: Unknown/declined/notAsked/missing/invalid barriers excluded from D_B, visible separately; explicit none is answered.
-- Exclusions: Non-P, unresolved imports, duplicates and deleted revisions; apply KBIE field-sufficiency bands.
+- Exclusions: Non-P, unresolved imports, duplicates and deleted revisions; apply input eligibility and factual-display limits, not generic count quotas.
 - Version: proposed-v1 reference to KBIE barrier/dictionary/rule versions.
 - Interpretation limits: Reported obstacle frequency in selected logs, not causes, trait severity or all-life prevalence. Fewer logs do not demonstrate improvement.
 
@@ -186,7 +200,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Units: Percent and counts.
 - Data source: Existing KPIE offerDecision/attemptState, versions and provenance; no duplicated strategy record.
 - Missing states: Unknown attempts excluded from D_att but visible in coverage; acceptance is not an attempt.
-- Exclusions: Manual choices and unaccepted offers from this denominator; conflicted/deleted/duplicate records; apply eligible field bands.
+- Exclusions: Manual choices and unaccepted offers from this denominator; conflicted/deleted/duplicate records; apply eligible-input and small-sample interpretation safeguards.
 - Version: proposed-v1 referencing KPIE D_att/rule versions.
 - Interpretation limits: Attempt among answered accepted offers, not helpfulness, completion or efficacy. Unequal follow-up and changed invitation frequency limit comparison.
 
@@ -199,7 +213,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Units: Eligible-answer percent and counts; no composite effectiveness score.
 - Data source: Existing KPIE perceivedUsefulness response, not inferred task outcomes or notes.
 - Missing states: Unknown/declined/notAsked/missing excluded from D_use; missing is not neutral or unhelpful.
-- Exclusions: Pre-attempt opinions, unattempted records, conflicts/duplicates/deleted revisions; apply per-field bands.
+- Exclusions: Pre-attempt opinions, unattempted records, conflicts/duplicates/deleted revisions; apply valid-input/small-sample interpretation safeguards.
 - Version: proposed-v1 reference to KPIE D_use and feedback-format version.
 - Interpretation limits: User perception/preference, not causal efficacy. Unmet goals may coexist with helpful feedback; context and logging changes matter.
 
@@ -225,7 +239,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Units: Day counts and percent; no streak or personal score.
 - Data source: Shared schedule/day and linked check-in records, current canonical revisions.
 - Missing states: Eligible skipped/missing/declined/empty submissions do not count as answered; no behavioural conclusion. Within-day field coverage remains separate.
-- Exclusions: Noneligible days with explicit reason, duplicate submissions, conflicts/deleted answers; publish all counts and apply descriptive display bands.
+- Exclusions: Noneligible days with explicit reason, duplicate submissions, conflicts/deleted answers; publish all counts and apply valid-input and small-sample interpretation safeguards.
 - Version: proposed-v1; calendar, schedule and response-policy versions retained.
 - Interpretation limits: Response coverage within a chosen schedule, not real-life behaviour coverage, effort or progress. Pausing can change the denominator without changing behaviour.
 
@@ -248,7 +262,7 @@ Reuse KBIE's proposed per-field sufficiency bands: 0 eligible observations gives
 - Denominator: Individual view not a ratio. Any permitted aggregate D_goal = eligible goals with explicit met/partly/not-met at their closed horizon; coverage D_goal / all eligible goals, with all status counts.
 - Eligible population: User-defined goal instances with criteria/version and closed agreed review horizon; compare only compatible criteria, not different life areas as a score.
 - Time basis: Cohort by goal review horizon, with actual observation date/retrospective flag; later criteria do not rewrite earlier outcomes.
-- Units: Categorical personal status; optional comparable descriptive counts/percent under data bands, never a global goal/Life Score.
+- Units: Categorical personal status; optional comparable descriptive counts/percent with sample/coverage and limits, never a global goal/Life Score.
 - Data source: Existing goal/task/KPIE plannedOutcome and explicit linked outcome where available; no duplicate contradictory attainment field.
 - Missing states: Unknown/unreviewed/declined/missing remains unknown, not unmet; partly met distinct from met/not met.
 - Exclusions: Open/future/withdrawn/inapplicable goals, incompatible criteria, conflicts/duplicate revisions; reasons/counts visible.
@@ -309,7 +323,7 @@ Apply M01-M12 only when their definitions and approved data exist. Reuse KBIE/KP
 
 ### R08-02: Handle missing or insufficient data
 
-Expose field counts, eligible denominators and coverage; withhold unsupported aggregates under existing KBIE bands. Zero denominators are unavailable and chart gaps remain gaps. Do not demand extra logging to fill them or treat missing data as no progress.
+Expose field counts, eligible denominators and coverage; withhold unsupported calculations under valid-input/comparability rules. Factual counts, valid totals and eligible-answer ratios are not hidden behind generic count quotas; do not enable recurring-pattern claims from a count threshold alone. Zero denominators are unavailable and chart gaps remain gaps. Do not demand extra logging to fill them or treat missing data as no progress.
 
 ### R08-03: Offer descriptive, user-reviewable reflections
 
@@ -339,17 +353,17 @@ Local-first does not mean cross-device sync. Different devices, browsers or stor
 
 ## Essential Version 1 and deferred capabilities
 
-All priorities are proposals; documentation approval is not application implementation approval or feature-to-stage allocation.
+The exit-review stage/version allocation is approved for planning in FEATURES.md and PLAN.md. No application implementation is authorised; each task retains its separate scope/approval gate.
 
 | Scope | Proposed capability and gates |
 | --- | --- |
 | Essential KPAE Version 1 | Optional low-burden check-ins; pause/resume/disable; user-controlled weekly/manual review; basic descriptive views with coverage and gaps; existing strategy feedback; traceable rules and correction/deletion handling. Reuse available approved records only. No mandatory daily logging or assessment. |
-| Version 1 prerequisites | Approved storage/backups/privacy and original bilingual content; reviewed record/metric definitions and future mobile/tablet/desktop, console, offline, import/update tests. M01-M03 remain blocked until opportunity design/collection is approved; do not replace absent data with event logs. M04-M10 only when owning modules provide valid approved records; M12 only for approved goal criteria. |
+| Version 1 prerequisites | Approved storage/backups/privacy and original bilingual content; reviewed record/metric definitions and future mobile/tablet/desktop, console, offline, import/update tests. M01-M04 are deferred beyond Version 1, with opportunity/timing design gates intact; do not replace absent data with event logs. M05-M10 only when owning modules provide valid approved records; M12 only for approved goal criteria. |
 | Gated independently | M11 validated reassessment only after instrument-specific permissions, language/comparability, scoring, reliability/responsiveness, interval and implementation approval. Version numbering does not waive these gates. |
 | Deferred Version 2 | Guided monthly workflow, advanced personal strategy trials and richer context comparisons/analytics, only after requirements, remaining scientific review, outcome/collection and implementation approval. Existing manual reflection remains possible without a new workflow. |
 | Outside essential scope | Formal randomisation/crossover, significance testing, RCI/clinical thresholds, clinical N-of-1 trials, predictive/AI optimisation, external sensing/phone monitoring or cross-device sync. No additional research topics opened beyond R05-R08; R09/R10 remain deferred to relevant stages. |
 
-F19-F24 retain their IDs. Stage 0 remains complete; Stage 1-14 numbering, original modules and history remain unchanged. Prayer requirements undecided; exercise optional. Next task: essential-research exit review and feature-to-stage allocation, including unresolved rights/evidence/privacy and explicit deferrals; do not automatically begin Stage 1.
+F19-F24 retain their IDs. Stage 0 remains complete; Stage 1-14 numbering, original modules and history remain unchanged. Prayer requirements undecided; exercise optional. Exit review/allocation is recorded with unresolved rights/evidence/privacy and explicit deferrals. Next task: a concrete Stage 1 implementation plan for separate approval; do not automatically begin development.
 
 ## Acceptance criteria for future implementation
 
@@ -366,7 +380,7 @@ F19-F24 retain their IDs. Stage 0 remains complete; Stage 1-14 numbering, origin
 
 ## Synthetic specification cases
 
-Documentation review only: these define expected future behaviour, not executed app tests or personal records. Small-number arithmetic below does not override display bands: individual observations/coverage remain visible while an unsupported aggregate is withheld. No scientific efficacy or statistical reliability is tested.
+Documentation review only: these define expected future behaviour, not executed app tests or personal records. Small-number arithmetic below supports factual displays under policy exit-review-1, with sample/coverage and no recurrence/reliability claim; deferred metrics remain deferred regardless of sample count. No scientific efficacy or statistical reliability is tested.
 
 | Case | Expected calculation/decision |
 | --- | --- |
@@ -377,8 +391,8 @@ Documentation review only: these define expected future behaviour, not executed 
 | 05. Planned starts tomorrow; check-in day still open | Exclude from matured opportunity/closed-day denominators; no failure or missing-day label |
 | 06. Task explicitly incomplete at horizon, then cancelled later | Later cancellation does not erase earlier eligible incomplete outcome; true prior-entry error can be corrected with provenance |
 | 07. Original intended start 09:00, later schedule 11:00, actual start 10:00 | M04 uses original 60-minute delay only if P and valid; explicit rescheduling class is not P; preserve both intentions |
-| 08. Positive delays 10, 20, 90 plus zero, early, unknown actual, imprecise baseline | Arithmetic median 20 minutes; n_positive 3, valid pairs 5, scoped P 7; withhold median under existing band |
-| 09. Active sessions 10:00-10:20 and 10:10-10:30, first imported twice | M05 union 30 minutes, not 40/60; count canonical records once; display gate still applies |
+| 08. Positive delays 10, 20, 90 plus zero, early, unknown actual, imprecise baseline | Arithmetic median 20 minutes; n_positive 3, valid pairs 5, scoped P 7; M04 remains deferred beyond Version 1; no count-based validity or recurrence claim |
+| 09. Active sessions 10:00-10:20 and 10:10-10:30, first imported twice | M05 union 30 minutes, not 40/60; count canonical records once; valid recorded 30-minute total can be shown with counts/limits, without a ten-session quota |
 | 10. Session 23:50-00:10 across adjacent normal days | 20 recorded minutes, clipped as 10 per day; no day-boundary duplication |
 | 11. Session missing end, or unanchored manual duration alongside timed sessions | Unknown duration not zero; unanchored manual amount stays separate from union to avoid unknown overlap |
 | 12. Seven closed scheduled days: 2 paused, 1 notApplicable; 2 of remaining 4 answered with 3 total submissions | M10 2/4 = 50%; one day once, excluded reasons shown; 50% describes only scheduled-response coverage, not a behavioural pattern or progress |
@@ -395,7 +409,7 @@ Documentation review only: these define expected future behaviour, not executed 
 | 23. Trial strategy period has easier tasks, lighter workload or changing logging versus baseline | Expose context, missingness, time trends/regression/carryover; no causal/best-strategy conclusion |
 | 24. Seven-day trial default, excluded strategy or request for less rest | Duration is optional; exclusions and safety/rest override trial; no launch or unsafe change |
 | 25. Later month has fewer delay logs and fewer creation dates | No improvement/lack-of-progress claim; show recording frequency and field coverage |
-| 26. Twelve total records but three eligible answers for one field | Individual records only for that field; no median/recurring-pattern claim or request to fill a quota |
+| 26. Twelve total records but three eligible answers for one field | Show the three eligible records/factual counts and coverage with small-sample limits; no recurring-pattern claim or request to fill a quota |
 | 27. One unknown M01 outcome in case 01 corrected to incomplete | Same ten eligible; known 9; 5/9 = 55.6%, coverage 9/10 = 90%; recalculate traces |
 | 28. One completed opportunity deleted from case 01 | Nine retained eligible, known 7, completed 4: 4/7 = 57.1%, coverage 7/9 = 77.8%; purge stale private traces |
 | 29. Same ID/version imported twice or conflicting payloads imported | Identical import idempotent; conflict withheld with quality counts and user resolution; no arbitrary winner or deleted-data restore |
@@ -409,6 +423,8 @@ Documentation review result (2026-12-23): all 34 synthetic cases desk-reviewed a
 
 ## Unresolved limitations and next task
 
-R05-R08 research/specification are drafted pending user review and remaining verification, not scientifically complete. Exact KPAE content, schedules, categories, metrics and matching rules are unvalidated engineering proposals. Source inspections include abstracts/indexed passages, not a full systematic appraisal. Adult-professional/Malayalam applicability, questionnaire rights/translation/validity, instrument-specific measurement error/responsiveness/intervals and suitable personal comparisons remain open. S38 DOI-format resolution and S42 online chronology are limited as recorded; S39's formula correction is acknowledged, not implemented.
+R05-R08 documentation review is approved with remaining verification retained, not scientifically complete. Exact KPAE content, schedules, categories, metrics and matching rules remain unvalidated engineering designs; approved documentation does not validate them. Source inspections include abstracts/indexed passages, not a full systematic appraisal. Adult-professional/Malayalam applicability, questionnaire rights/translation/validity, instrument-specific measurement error/responsiveness/intervals and suitable personal comparisons remain open. S38 DOI-format resolution and S42 online chronology are limited as recorded; S39's formula correction is acknowledged, not implemented.
 
-Before development: approve original bilingual prompt/safety copy, task-opportunity boundaries/exclusions, schedule/timezone-transition UI, review settings, focus interval capture, retention/version/deletion/import/restore rules, rejected-insight suppression scope and supported device/browser tests. No assessment burden or fabricated data is justified to fill these gaps. Essential-research exit review and feature-to-stage allocation is next, with explicit deferrals and evidence/privacy/permission/implementation gates intact. R09/R10 remain deferred; Stage 1 does not start automatically.
+Before implementing the affected scientific/data capability, approve original bilingual prompt/safety copy, task-opportunity boundaries/exclusions, schedule/timezone-transition UI, review settings, focus interval capture, retention/version/deletion/import/restore rules, rejected-insight suppression scope and supported device/browser tests. No assessment burden or fabricated data is justified to fill these gaps. Exit review and feature-to-stage allocation are recorded; next is a Stage 1 implementation plan for separate approval. These feature-specific gaps do not block the basic shell; evidence/privacy/permission/implementation gates remain intact for affected capabilities. R09/R10 remain deferred; Stage 1 does not start automatically.
+
+Exit-review documentation validation (2026-12-23): thirty-four existing cases retained; affected factual-total/small-sample/deferred-M04 cases aligned with exit-review-1. M01-M12 IDs/ten fields/core arithmetic, all R06 instrument gates and shared safety/privacy semantics preserved. Ten cross-document exit cases and affected arithmetic reviewed in PLAN.md; no runtime application tests or scientific completion.

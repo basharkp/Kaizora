@@ -8,6 +8,16 @@ Support Assess -> Analyse -> Intervene -> Track -> Adapt through voluntary refle
 
 Eventually use plain local JavaScript and existing HTML/CSS PWA architecture, offline where applicable, without dependencies, paid services or external AI APIs. No diagnosis, personality types, addiction labels, clinical severity, objective attention estimates or proven individual causes. External phone-app monitoring is outside standard PWA scope (RESEARCH.md T01).
 
+## Progressive Version 1 and proportionate records
+
+Approved exit-review allocation: KBIE is part of the same modular application, not a separate app. Stages 1-3 establish the shared shell/interface tokens/bilingual text keys and active-module storage/backups; Stage 5 adds optional original non-scored reflection with F05/F16/F17; Stage 11 may show factual record/count views alongside KPAE. Every unfinished feature/portion remains labelled not yet implemented. No application code is authorised here.
+
+The schema below is a capability catalogue, not a required daily form. Save only the chosen reflection fields with automatic stable identity/version/save metadata; an optional task link and user-supplied occurrence date can support later views. Missing occurrence time stays unknown. Barriers, triggers, classification, emotion, consequences, energy and notes remain independently optional, with detail expandable rather than compulsory. Preserve barriers versus triggers and uncertain/rescheduled/external classes when recorded; never derive them from text or elapsed time. No assessment, exact-start logging, mandatory ABC interview or all-area battery is required.
+
+Do not build unused data stores, hidden longitudinal snapshots, duplicate private payloads or precomputed caches just to satisfy future proposals. Current views can calculate from canonical records on demand; retain rule/dictionary/schema versions needed to interpret saved data. Corrections, backups, safe migrations, explicit deletion scope, permanent exclusions and removal of sensitive stale traces remain mandatory for the relevant data capability. Future modules extend the shared architecture without rebuilding the whole application.
+
+Advanced co-occurrence/time-distribution interpretation, mood-relief hypotheses and recurring profiles are deferred beyond Version 1; their IDs/definitions remain for later scoped approval. M01-M03 task-opportunity rates and M04 detailed positive-delay analytics are not prerequisites to reflection or task use. No missing-data failure, clinical score, diagnosis or causal claim is introduced by simplification.
+
 ## Scientific foundations versus engineering proposals
 
 All S references below resolve to scoped records and direct links in [RESEARCH.md](RESEARCH.md). Do not imply that accessing a source means a full methodological appraisal was performed.
@@ -210,7 +220,7 @@ Keep immediate and later consequences separate, with distinct response/eligible 
 
 ### R03-11: Missing or insufficient information
 
-Withhold unsupported aggregates and offer optional reflection or factual record views. Show sample/denominator/coverage even when withholding. Zero denominators produce unavailable output; do not substitute zeros. Missing events are never classified as successful/unsuccessful, and missing classifications cannot enter P. Respect routing bands without treating them as reliability guarantees.
+Withhold a calculation whose required inputs or interpretation are unsupported; allow optional reflection and valid factual record/count views from available data. Show sample/denominator/coverage even when withholding. Zero denominators produce unavailable output; do not substitute zeros. Missing events are never classified as successful/unsuccessful, and missing classifications cannot enter P. Use display policy exit-review-1; old bands are not general factual-display gates or reliability guarantees. No automatic recurring-pattern inference or extra logging quota.
 
 ### R03-12: Corrections, deletion and recalculation
 
@@ -231,18 +241,13 @@ Derived output cannot be used as proof of its own conclusion. Local provenance s
 
 ## Adaptive assessment routing and data sufficiency
 
-Count **distinct canonical eligible records for the question**, not revisions, tags, unrelated events or conflicting imports. Display total available and eligible counts separately. The following bands are proposed usability thresholds supplied for this design, **not scientifically validated sample-size, reliability, power or diagnostic thresholds**. Crossing a band never overrides missingness, privacy or eligibility rules.
+Display policy version: exit-review-1, an approved engineering/usability revision, not new scientific evidence. Earlier 0 / 1-4 / 5-9 / 10+ bands are retained here as historical proposals, not general prerequisites for displaying factual data. Ten records do not establish reliability, a stable trait or a causal explanation.
 
-| Available eligible records | Proposed presentation | Mandatory qualification |
-| --- | --- | --- |
-| No records | Optional initial reflection and explanation of privacy | No inferred problem or successful behaviour |
-| 1-4 | Individual record summaries only | No recurring-pattern claim |
-| 5-9 | Preliminary descriptive frequencies | Small, self-selected logged sample |
-| 10 or more | Recurring co-reported-pattern summaries may be offered | No stable trait, confidence claim or proven cause; show coverage |
-| Multiple weeks | Descriptive period comparisons if timestamps/fields support them | State exact periods and per-period samples, missingness and logging-frequency changes; no fabricated minimum weeks or significance |
-| Intervention records available | Descriptive outcome comparisons, after R04 defines approved mapping/data | No intervention causality or effectiveness guarantee; R04/R07 gates retained |
+From one valid observation, users may inspect their record and factual counts/totals; eligible-answer ratios may be shown with numerator, denominator, coverage and explicit small-sample limits. Zero denominators stay unavailable; do not impute missing values. Use distinct canonical eligible records for each field, not revisions/tags/conflicted imports, and disclose every excluded response state. Missing/invalid required inputs can withhold that calculation regardless of the total log count; unknown observation coverage never becomes behavioural success/failure.
 
-At 5-9 eligible records, offer preliminary frequencies only; medians and recurring-pattern summaries require the 10+ presentation tier as a conservative design choice pending review, not a reliability claim. For a positive-delay median the relevant count is n_positive. If per-field eligible counts are lower than total records, follow the lower information level for that metric; a large total log does not rescue a sparse denominator. Compare like periods/definitions and explain changes in prompt coverage, event capture or schema. No automatic all-area battery, compulsory retesting or escalation from a tag to a validated questionnaire. Module invitations are optional, explain why offered, and retain instrument permissions/English-Malayalam validation gates. Daily and weekly reviews remain usability proposals, not validated scale intervals.
+No record quota, request to catch up or automatic reassessment is justified by a display threshold. Advanced pattern/hypothesis routing is deferred to Version 2+ and requires separate scoped review; crossing an old band must not silently enable it. Version 1 factual counts are not incidence, probability, clinical scores or evidence of progress/efficacy. Detailed M04 timing analytics are deferred; if later approved, retain its valid-positive-pair definition and transparent sample/coverage without presenting a count band as scientific validity.
+
+Compare only compatible periods/definitions and explain changes in prompts, capture and schema. Adaptive module invitations remain optional, cannot change validated item wording/scoring, and retain instrument/English-Malayalam permission/validity gates. Daily/weekly reviews are usability choices. A pending instrument must not block the basic shell or original non-scored reflection.
 
 ## English and Malayalam language architecture
 
@@ -265,7 +270,7 @@ No telemetry, external AI API, paid service, automatic phone-app monitoring or c
 - Procrastination tools F05/F15: optional voluntary reflection after an episode; keep timers, validated assessment results and KBIE records distinct. Starting a timer does not validate an intervention.
 - F18 recommendations: the proposed [KPIE specification](INTERVENTION_ENGINE.md) consumes only user-approved KBIE input, preserves source/rule versions and applies safety/preferences/rest/exclusions before mappings. R04 documentation review is approved with scientific verification open; no implementation or causal effectiveness is established.
 - F19-F24 share [KPAE](PROGRESS_ENGINE.md), the proposed R05-R08 progress/review/adaptation specification. Reuse canonical KBIE/KPIE records and calculations; optional low-burden check-ins/review, instrument-gated reassessment, explicit denominators and supportive user control, not mandatory logging.
-- M04/M06 in KPAE reuse KBIE delay/barrier definitions and per-field sufficiency bands; M01-M03 require separately approved task opportunities, not event-only logs. R05-R08 are drafted pending review/remaining verification; no scientific or implementation gate waived.
+- M04/M06 in KPAE reuse KBIE delay/barrier definitions and per-field sufficiency bands; M01-M03 require separately approved task opportunities, not event-only logs. R05-R08 documentation review is approved with remaining scientific verification retained; no scientific or implementation gate waived.
 - F27 Personal Discovery Centre remains proposed optional navigation, not a new implementation approval.
 - Wishlist, bucket list, prayer and motivation retain their approved practical scope. No psychological scoring imposed; prayer requirements undecided and exercise optional.
 - F03 storage/backups are prerequisite to reliance on records; F12 sync remains separately gated. No implementation stage is marked complete by this specification.
@@ -284,7 +289,7 @@ No telemetry, external AI API, paid service, automatic phone-app monitoring or c
 
 ## Documentation review cases (not implementation tests)
 
-Synthetic arithmetic only; no personal records or app code. These cases define expected behaviour for later tests. Values below check underlying calculations, not permission to display aggregates: with 1-4 eligible observations the product must show individual summaries only, so a calculated small-sample percentage or median below is withheld under the routing rule.
+Synthetic arithmetic only; no personal records or app code. These cases define expected behaviour for later tests. Values below check underlying calculations under display policy exit-review-1. Factual counts/eligible-answer ratios can be shown with samples/coverage and small-sample limits; they are not recurring-pattern evidence. M04 advanced timing analytics remain deferred in Version 1.
 
 | Case | Expected calculation/decision |
 | --- | --- |
@@ -292,7 +297,7 @@ Synthetic arithmetic only; no personal records or app code. These cases define e
 | One answered event selects A+B+C | Each barrier 1/1; summed percentages 300% is allowed and explained; sample remains one event |
 | No eligible barrier answers | D_B = 0; percentage unavailable, never 0%; no absence claim |
 | Four P events: barrier/trigger answered, barrier none/trigger answered, barrier answered/trigger unknown, barrier missing/trigger answered | D_BT = 2; only first two can contribute to any pair denominator; no imputation |
-| Valid positive start delays 10, 20, 90 minutes plus zero, early, unknown actual and imprecise baseline | Arithmetic median 20 minutes, n_positive = 3, n_valid_pairs = 5, |P| = 7 and pair coverage 5/7; withhold aggregate under the small eligible-sample gate; no zero/early substitution |
+| Valid positive start delays 10, 20, 90 minutes plus zero, early, unknown actual and imprecise baseline | Arithmetic median 20 minutes, n_positive = 3, n_valid_pairs = 5, |P| = 7 and pair coverage 5/7; M04 remains deferred in Version 1; no arbitrary sample-validity claim; no zero/early substitution |
 | Record created at 21:00 for an occurrence at 09:00 | Time distribution uses 09:00; creation time remains visible as logging context |
 | Explicit rescheduling corrected later to self-reported procrastination | Recompute P, field denominators and provenance; keep original and revised scheduling intent |
 | Same eventId/version imported twice; one older revision also present | One current episode; no duplicate contribution; same-version content conflict is withheld |
@@ -300,7 +305,7 @@ Synthetic arithmetic only; no personal records or app code. These cases define e
 | Later consequence not yet asked | State is notAsked, excluded from D_L; never count as no impact |
 | Fewer logged P episodes in a later week with fewer log-creation dates | Show both logging context and field coverage; withhold improvement claim |
 | Language switched, no data edits | Same IDs, counts, denominator, missingness and rule provenance |
-| 12 total P records but only 3 answered a given field | Only individual summaries for that field under proposed bands; do not claim ten-record recurrence |
+| 12 total P records but only 3 answered a given field | Show the three eligible answers/factual counts and missing coverage with small-sample limits; total twelve does not establish recurrence |
 | No records for a day, or task unchecked without a logged episode | No behavioural success/failure inference; unknown observation coverage |
 | Occurrence date unknown but creation date known | Record is unplaced for period/time metrics; creation cannot supply an occurrence denominator |
 | Actual start not yet reported versus explicit on-time start | Unknown actual is excluded, not zero; explicit zero stays a valid pair but not a positive delay |
@@ -313,4 +318,6 @@ R03 documentation review is approved by the user; this remains a proposed specif
 
 Self-selection, retrospective recall, omitted events, changing logging habits and context limit generalisation. Event-only logs have no reliable real-life opportunity denominator. Positive-delay medians describe reported comparable starts, not all unstarted tasks. Reported consequences are perceptions; temporal sequence alone is not causation. Low energy, negative emotion or digital activity cannot identify a mental health condition.
 
-Pending: bilingual linguistic/comprehension review, final trigger/category/impact dictionaries, emotion/energy response formats, retention/revision/deletion semantics, representative sampling/comparison-record design if ever requested, and review of all selected source limitations and rights. Instrument redistribution/Malayalam validation gaps from R01/R02 remain unresolved. R04 documentation review is approved with scientific verification open; R05-R08/KPAE are drafted pending review and remaining verification. Essential-research exit review and feature-to-stage allocation is next; no intervention or application implementation is authorised here.
+Pending: bilingual linguistic/comprehension review, final trigger/category/impact dictionaries, emotion/energy response formats, retention/revision/deletion semantics, representative sampling/comparison-record design if ever requested, and review of all selected source limitations and rights. Instrument redistribution/Malayalam validation gaps from R01/R02 remain unresolved. R04 documentation review is approved with scientific verification open; R05-R08/KPAE documentation review is approved with remaining verification. Exit review/allocation is recorded; next is a concrete Stage 1 implementation plan for separate approval; no intervention or application implementation is authorised here.
+
+Exit-review documentation validation (2026-12-23): eighteen existing cases retained; factual-display/median-availability wording aligned with exit-review-1 and deferred M04. Stable IDs, scientific limitations and private-data safeguards retained; no runtime tests or scientific validity inferred.

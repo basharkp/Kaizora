@@ -25,14 +25,52 @@ Status: planning only; no application feature is implemented. Original scope is 
 
 Evidence findings and unresolved rights are recorded separately in [RESEARCH.md](RESEARCH.md); approved requirements do not establish instrument validity. The optional Personal Discovery Centre (F27) remains proposed.
 
-Approved delivery requirement: one plain HTML/CSS/JavaScript codebase and one deployment serving a responsive website and installable PWA in supporting browsers. Mobile-first with useful tablet/desktop layouts; installation and assessment are not prerequisites to website use. Preserve English/Malayalam support and the completely free, local-first architecture. No cross-device data-sync promise before separately approved Stage 12 Firebase. Browser/standalone storage continuity needs platform testing, not assumption. Existing numbered stage scopes and gates remain unchanged.
+Approved delivery requirement: one plain HTML/CSS/JavaScript codebase and one deployment serving a responsive website and installable PWA in supporting browsers. Mobile-first with useful tablet/desktop layouts; installation and assessment are not prerequisites to website use. Preserve English/Malayalam support and the completely free, local-first architecture. No cross-device data-sync promise before separately approved Stage 12 Firebase. Browser/standalone storage continuity needs platform testing, not assumption. Existing stage numbers and original requirements/publication gates are retained; the exit review clarifies Stage 1 foundation scope and progressive allocation.
+## Approved feature-to-stage allocation
+
+Planning allocation approved through the essential-research exit review. Every application feature is still Not started / not yet implemented; allocation is not permission to build. Lightweight Version 1 portions do not mark a whole scientific feature complete. Existing stage numbers and all original requirements remain; follow dependencies rather than requiring unrelated integrations to finish in numerical order.
+
+| Feature ID | Existing stage / future version | Scope and dependency gate |
+| --- | --- | --- |
+| F01 | Stage 1; Version 1 foundation | Responsive bilingual shell, reusable interface patterns/design tokens/text architecture, truthful placeholders; separate implementation-plan approval, then separate end-stage Pages approval |
+| F02 | Stage 2; Version 1 | One website/PWA codebase, supported installation/offline/safe updates after Stage 1; no separate application |
+| F03 | Stage 3; Version 1 | Active-module local schemas, safe migration/export/import and deletion before important records; extend schemas when later modules activate |
+| F04 | Stage 4; Version 1 | Tasks/matrix/Today after F03; no task-opportunity or start-time logging required for ordinary use |
+| F05 | Stage 5; Version 1 | Timers and optional What's stopping me note after storage; not dependent on an assessment or daily log |
+| F06 | Stage 6; Version 1 | Manual movie/game wishlist after storage |
+| F07 | Stage 7; future integration, Version 2+ candidate | TMDB retained; separate security/free-tier/credential approval, not a local Version 1 release prerequisite |
+| F08 | Stage 8; Version 1 | Bucket-list categories/year/completion after storage; no new psychological scoring |
+| F09 | Stage 9; Version 1 module target | Prayer requirements must be confirmed before implementation; a placeholder cannot satisfy this feature |
+| F10 | Stage 10; Version 1 | Daily quote/favourites after approved free/local content and storage |
+| F11 | Stage 11; Version 1 | Home top 3/prayer checklist/quote after constituent modules; optional progress additions must not block core Home |
+| F12 | Stage 12; later separately approved sync | Spark-only Firebase/authentication/restrictive rules/conflicts after local backup architecture; not needed for local Version 1 |
+| F13 | Stage 13; Version 1 release checks and ongoing basics | Accessibility begins in Stage 1; review implemented local scope even if independent Stages 7/12 remain pending; later additions retain their own tests |
+| F14 | Future Version 2+ after Stage 3; optional later integration | Validated initial-assessment instruments independently blocked by rights/suitability/language/scoring gates; Version 1 original reflection is delivered separately, not a substitute instrument |
+| F15 | Future Version 2+ Stage 5 extension | Questionnaire portion blocked pending exact IPS/PPS rights/validation/scoring; independent non-scored reflection remains in F05/F17 |
+| F16 | Stages 5/11; lightweight Version 1, richer views Version 2+ | KBIE voluntary capture then factual record/count views after F03/F05; no trait or recurring-pattern model |
+| F17 | Stage 5; lightweight Version 1, richer hypotheses Version 2+ | Optional user-confirmed barriers/triggers/classification, clearly separate from scores; data/copy/privacy review first |
+| F18 | Stage 5; user-selected Version 1 support, richer matching Version 2+ | Small original strategy catalogue and safety/preferences/exclusions after scoped bilingual/content approval; automated personalised matching not a Version 1 prerequisite |
+| F19 | Stage 11; optional Version 1 | Original non-scored check-ins after local data/copy/calendar review; no daily requirement; scheduling/coverage only if opted in |
+| F20 | Stage 11; optional Version 1 | User-controlled weekly/manual review of available records; guided monthly workflow deferred to Version 2 |
+| F21 | Future Version 2+ after authorised assessment observations | Reassessment independently gated by exact instrument/version/language/permission/scoring/error/responsiveness/interval evidence; not an ungated Version 1 feature |
+| F22 | Stages 5/11; simple Version 1 feedback, trials Version 2+ | Reuse KPIE explicit attempts/helpfulness/unwanted experiences; advanced comparisons/trials require additional approval |
+| F23 | Stage 11; basic Version 1, advanced Version 2+ | Available approved records/counts/recorded-time totals/coverage; M01-M04 deferred, M11 instrument-gated; no predictive or composite score |
+| F24 | Stage 11; basic Version 1, richer adaptation Version 2+ | Supportive explainable factual observations, correction/rejection/disable; safety and exclusions override feedback |
+| F25 | Optional future Version 2+ only if wanted | Gamification unnecessary for Version 1; R09 evidence/harm/design review and opt-out required; no punitive mechanics |
+| F26 | Stage 14; optional future scope | Exercise only if requested with separately agreed requirements; not required for Version 1 |
+| F27 | Optional future Version 2+ Stage 11 extension | Discovery Centre only after separate navigation/scope approval and relevant modules; each validated instrument keeps its own gate, no mandatory onboarding battery |
+
+All original modules remain in the local Version 1 target. Prayer stays undecided until confirmed; do not call Version 1's full module target complete while prayer is only a placeholder. TMDB/Firebase are retained future extensions, not removed requirements. Independent local modules and Stage 13 local release checks may proceed while those integrations remain gated. No stage is marked complete by this table.
+
+Version 1 allows optional original, non-scored personal reflection, user-selected support, simple feedback and weekly/manual review. Validated questionnaires/reassessment, task-opportunity rates, detailed delay analytics, advanced experiments/comparisons, predictive analytics, unnecessary gamification and Discovery Centre remain deferred or independently blocked. Unsupported scoring/diagnostic/causal claims remain prohibited, not promised for a later release.
+
 ## Shared acceptance criteria
 
-All features must preserve privacy, existing data and scope; use approved free technology; pass relevant mobile-width, console and offline checks; and receive user confirmation before stage completion. Data features require safe export/import and migration checks. Existing stage criteria in [PLAN.md](PLAN.md) also apply.
+Every unfinished module or unfinished portion must visibly state not yet implemented, in both interface languages; a shell placeholder or allocation is never a completed feature. Future modules reuse the shared shell, semantic interface patterns, design tokens and bilingual text keys, with small boundaries for rendering, record ownership and storage migrations, avoiding a framework or rebuilding the whole application. All features must preserve privacy, existing data and scope; use approved free technology; pass relevant mobile-width, console and offline checks; and receive user confirmation before stage completion. Data features require safe export/import and migration checks. Existing stage criteria in [PLAN.md](PLAN.md) also apply.
 
 Scientific features additionally require verified evidence/limitations in [RESEARCH.md](RESEARCH.md), approved assessment purpose/population/permissions/interpretation where relevant in [ASSESSMENTS.md](ASSESSMENTS.md), and user approval. No diagnosis, unsupported causal claims, fabricated thresholds, guilt or punitive mechanics. Distinguish validated assessments, custom reflection and behavioural metrics. Use transparent local JavaScript rules; no paid services or external AI APIs; sensitive external data transmission is not approved.
 
-Required data below is a proposed minimum, not permission to collect it. Never place personal records in this register. Each entry includes all required fields; shared criteria supplement its specific acceptance criteria.
+Required data below describes the relevant activated capability, not a universal mandatory form or permission to collect it. Reuse existing records and automatic identity/version metadata; collect only chosen fields needed for the current feature, keep detailed context optional and defer unused schemas/analytics. Stage 1 needs no personal record collection. Never place personal records in this register. Each entry includes all required fields; shared criteria supplement its specific acceptance criteria.
 
 ## Essential original scope
 
@@ -42,11 +80,11 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Essential original roadmap; separate integration gates retained.
 - Purpose: Make the app usable on a phone.
 - User problem addressed: No interface exists.
-- Proposed functionality: Responsive plain HTML/CSS/JS structure and navigation; initial Pages deployment at end of Stage 1.
+- Proposed functionality: Responsive plain HTML/CSS/JS shell/navigation plus reusable semantic interface patterns, shared design tokens and English/Malayalam text dictionaries. Modular view boundaries let future modules extend the same shell. All unfinished modules explicitly not yet implemented. Initial Pages deployment stays at end of Stage 1 after separate approval; see PLAN.md for exact foundation scope.
 - Scientific basis, where applicable: Engineering scope; no psychological measurement.
-- Required data: Navigation state; final design pending.
-- Dependencies: Stage 1 plan approval; separate Pages publication approval.
-- Acceptance criteria: No horizontal overflow; usable navigation; repository-relative assets load on deployment; user confirms deployed phone tests. Shared criteria also apply.
+- Required data: In-memory view/language state and static module/text/status definitions only; no personal records, assessment or persistent user-data architecture in Stage 1. Concrete layout/token values and file plan belong to its separately approved implementation plan.
+- Dependencies: Stage 0 complete; essential-research exit/allocation documented; separate Stage 1 implementation-plan approval and separate end-stage Pages publication approval. Instrument permissions are not a shell dependency.
+- Acceptance criteria: PLAN.md Stage 1 foundation/navigation/language/component/token/placeholder checks pass; no horizontal overflow; keyboard/focus and browser history/reload work; repository-relative assets load on deployment; user confirms deployed phone tests and reviews Malayalam shell copy. Shared criteria also apply.
 - Development status: Not started.
 
 ### F02: PWA installation, offline use and safe updates
@@ -55,7 +93,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Essential original roadmap; separate integration gates retained.
 - Purpose: Enable resilient access.
 - User problem addressed: Offline access and updates must preserve usability and data.
-- Proposed functionality: Manifest, installation support, caching and update handling.
+- Proposed functionality: Manifest, supported installation, caching and safe updates for the same responsive website codebase/deployment; no duplicate app or cross-device sync promise.
 - Scientific basis, where applicable: Engineering scope; no psychological measurement.
 - Required data: Cache metadata; never expose private records as public assets.
 - Dependencies: Stage 2; basic deployment and agreed update approach.
@@ -95,7 +133,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Support starting and focusing.
 - User problem addressed: The user may struggle to start or describe a barrier.
 - Proposed functionality: Just 5 minutes timer, focus timer and What is stopping me note.
-- Scientific basis, where applicable: Original tools retained; R02 is partial and R04 documentation review approved with scientific verification open; R05-R08 specification drafted pending review/verification. No effectiveness claim for these app tools is established.
+- Scientific basis, where applicable: Original tools retained; optional non-scored reflection requires no validated instrument; R02 is partial and R04 documentation review approved with scientific verification open; R05-R08 documentation review approved with remaining scientific verification retained. No effectiveness claim for these app tools is established.
 - Required data: Timer settings/state and voluntary barrier note.
 - Dependencies: Stage 5; storage/backups; research for scientific claims.
 - Acceptance criteria: Timer controls work; background/reload limits documented; private notes persist and round-trip through backups. Shared criteria also apply.
@@ -218,7 +256,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Minimum voluntary responses/context; fields pending.
 - Dependencies: Research phase; assessment approval; storage/backups before real records.
 - Acceptance criteria: Approved adult/context/language constraints honoured; permissions and language suitability resolved before instrument use; type/limits clear; optional participation; no diagnosis or all-area clinical score. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Development status: Not started; remaining feature-specific scientific/permission/requirements gates retained; allocation is in the approved table above; scientific/permission gates remain independent.
 
 ### F15: Procrastination assessment
 
@@ -231,7 +269,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Approved responses and instrument/version metadata if selected.
 - Dependencies: R02; exact instrument/version and intended-use permissions; English/Malayalam applicability review; ASSESSMENTS.md; storage/backups.
 - Acceptance criteria: No items reproduced until authorised; preserve approved wording/scoring; no severity thresholds or clinical labels; separate level, reflection, observations and solutions; never call custom reflection validated. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Development status: Not started; remaining feature-specific scientific/permission/requirements gates retained; allocation is in the approved table above; scientific/permission gates remain independent.
 
 ### F16: Behavioural profile
 
@@ -244,7 +282,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Approved voluntary event/context records with distinct occurredAt/createdAt, current version and local provenance; original/later plans retained.
 - Dependencies: R03 review; BEHAVIOURAL_ENGINE.md; approved local data/rules, bilingual review, privacy and F03 backups.
 - Acceptance criteria: Every insight traces to current records/calculation; shows eligible sample, denominator and missing coverage; edits/deletions recompute; no logging-reduction improvement claim, personality or diagnosis; provisional language/routing labels disclosed. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Development status: Not started; remaining feature-specific scientific/permission/requirements gates retained; allocation is in the approved table above; scientific/permission gates remain independent.
 
 ### F17: Contributing-factor and trigger analysis
 
@@ -257,7 +295,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Voluntary event records with separate barrier/trigger responses, timing precision, emotion/energy/consequence states and versions; no personal records in repository.
 - Dependencies: R03 and BEHAVIOURAL_ENGINE.md review; minimum data agreement, bilingual linguistic review, local storage/backups and privacy.
 - Acceptance criteria: User can correct/reject classifications/insights; denominators exclude missing/unknown responses; distinguish observation from cause and engineering from science; no event-only probability, diagnosis or objective attention; deletion removes stale outputs. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Development status: Not started; remaining feature-specific scientific/permission/requirements gates retained; allocation is in the approved table above; scientific/permission gates remain independent.
 
 ### F18: Personalised intervention recommendations
 
@@ -266,7 +304,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Suggest relevant strategies with transparent explanations and user control.
 - User problem addressed: Choosing an appropriate approach requires context, safety and preference awareness.
 - Proposed functionality: [KPIE specification](INTERVENTION_ENGINE.md), integrated with KBIE; I01-I18 candidate strategies, proposed B01-B16 mappings and R04-01 to R04-12; local JavaScript, no paid services, external AI APIs or unapproved dependencies. No duplicate feature.
-- Scientific basis, where applicable: R04 documentation review approved with outstanding scientific verification; R05-R08/KPAE drafted pending user review and remaining verification; S04/S06/S07 reused and S19-S32 scoped. Programme, technique and exact adaptation evidence separate. E1-E4 are not numerical ranks/certainty grades. Null/conflicting findings and unresolved rights remain visible.
+- Scientific basis, where applicable: R04 documentation review approved with outstanding scientific verification; R05-R08/KPAE documentation review approved with remaining scientific verification retained; S04/S06/S07 reused and S19-S32 scoped. Programme, technique and exact adaptation evidence separate. E1-E4 are not numerical ranks/certainty grades. Null/conflicting findings and unresolved rights remain visible.
 - Required data: Voluntary confirmed context, preferences/exclusions and versioned intervention records; suggestion/acceptance/attempt/rejection/stop/review states, explicit outcomes/usefulness/burden/unwanted effects and missingness. Minimum fields and final retention details pending; no personal records in repository.
 - Dependencies: R04 review; original bilingual content, permissions/privacy, KBIE and F03 backups; R05-R08 approval before advanced history/analytics; R07 for personal experiment methodology.
 - Acceptance criteria: Safety/preferences/rest/assistance override mappings; reject/stop/disable/permanent exclusion and manual restore work across versions; no automatic productivity response to fatigue/constraints. Trace input/strategy/rule versions; missing feedback is not efficacy; timers do not imply completion. Correct/delete/recalculate without resurrecting deleted data or restoring excluded strategies. Show denominators/coverage and context limits; no causal/clinical claims. Shared criteria apply.
@@ -283,7 +321,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Minimum voluntary reflection and observation/creation times, local date/zone, schedule/record versions, eligibility/reason and response states; no personal records in repository.
 - Dependencies: R05/KPAE review, original bilingual content, local calendar/eligibility design, burden/privacy and F03 backups.
 - Acceptance criteria: Ordinary use without tracking; no guilt/catch-up; one eligible closed day once; paused/notApplicable days excluded; skipped/missing not behavioural failure; retrospective entries labelled; M10 coverage not all-life observation. Shared criteria apply.
-- Development status: Not started; R05-R08 research/specification drafted pending user review and remaining verification; Version 1 proposal, no stage allocated.
+- Development status: Not started; R05-R08 documentation review approved with remaining verification; Version 1 planning allocation, stage allocation is recorded above; separate implementation approval required.
 
 ### F20: Weekly self-review
 
@@ -296,7 +334,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: References to existing approved observations, review range/zone, optional reflection and choices; avoid duplicated outcomes.
 - Dependencies: KPAE/R05 review, original bilingual wording, shared calculations, approved privacy/storage/backups.
 - Acceptance criteria: Review possible without daily check-ins; actual periods/coverage/missingness visible; user can correct/reject interpretations or choose rest/no action; no causal claim or punishment. Shared criteria apply.
-- Development status: Not started; R05-R08 drafted pending review/remaining verification; essential Version 1 proposal, guided monthly improvements deferred; no stage allocated.
+- Development status: Not started; R05-R08 documentation review approved with remaining verification; essential Version 1 planning allocation, guided monthly improvements deferred; stage allocation is recorded above; separate implementation approval required.
 
 ### F21: Periodic reassessment
 
@@ -309,7 +347,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Authorised scores/units, instrument/language/scoring/recall versions, observation dates, completeness and evidence/permission references; no items here.
 - Dependencies: ASSESSMENTS.md, R01/R02 permissions/language gaps, R06 review, reliability/error/responsiveness and suitability evidence; explicit implementation approval.
 - Acceptance criteria: Separate incompatible versions/formats/languages; no subtraction without comparability; distinguish observed, personally meaningful, reliable and causal change; no invented cutoffs or mandatory extra assessments. Shared criteria apply.
-- Development status: Not started; R06 drafted pending review/remaining verification; independently gated, not an ungated Version 1 feature; no stage allocated.
+- Development status: Not started; R06 documentation review approved with remaining verification; independently gated, not an ungated Version 1 feature; stage allocation is recorded above; separate implementation approval required.
 
 ### F22: Intervention effectiveness tracking
 
@@ -322,7 +360,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Required data: Existing KPIE records/versioned outcome references; optional trial definition and deviations/missingness in deferred scope, not a second attempt log.
 - Dependencies: KPIE/KPAE/R07 review, approved local outcome formats, privacy/backups; additional trial scope/methodology and implementation approval.
 - Acceptance criteria: Keep rejected, unattempted, unmet and unreviewed distinct; show denominators/coverage/context and alternative explanations; safety/rest/support/exclusions override trials; no medication changes, reduced rest, significance or causal guarantees. Shared criteria apply.
-- Development status: Not started; R07 drafted pending review/remaining verification; feedback Version 1 proposed, advanced trials deferred; no stage allocated.
+- Development status: Not started; R07 documentation review approved with remaining verification; feedback Version 1 proposed, advanced trials deferred; stage allocation is recorded above; separate implementation approval required.
 
 ### F23: Progress analytics
 
@@ -330,12 +368,12 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; requirements/specification review and implementation approval required.
 - Purpose: Explain recorded observations and coverage over time.
 - User problem addressed: Raw data and missing observations can yield misleading trends.
-- Proposed functionality: KPAE versioned M01-M12, single shared KBIE/KPIE calculations, known-outcome rates/coverage and chart gaps; basic views Version 1, advanced comparisons deferred to Version 2.
+- Proposed functionality: KPAE stable M01-M12 catalogue with single shared KBIE/KPIE calculations. Version 1 uses available approved factual records/counts, valid recorded-time totals and eligible-answer feedback/coverage with chart gaps; M01-M04 and advanced comparisons are deferred, M11 instrument-gated.
 - Scientific basis, where applicable: R08/S33-S42 and reused S05/S13/S25/S27/S30; exact metrics/routing are proposed engineering definitions, not validated scores.
 - Required data: Approved canonical observations, units, eligible opportunity/day cohorts, periods/zone/cutoff and calculation/provenance versions; missing states remain explicit.
 - Dependencies: KPAE/R08 review; M01-M03 require approved task-opportunity design rather than event-only logs; M11 instrument-gated; owning modules, local storage/backups and privacy.
 - Acceptance criteria: Stable M IDs; precise numerator/denominator/time basis; zero denominator unavailable; known non-starts retained in M03; no overlapping focus double counts, missing zeros, incompatible pooling, composite Life/Discipline/Productivity Score or causal trend claim. Shared criteria apply.
-- Development status: Not started; R08 drafted pending review/remaining verification; Version 1 basics proposed, improved comparisons deferred; no stage allocated.
+- Development status: Not started; R08 documentation review approved with remaining verification; Version 1 basics proposed, improved comparisons deferred; stage allocation is recorded above; separate implementation approval required.
 
 ### F24: Personal development insights
 
@@ -343,12 +381,12 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Scope: Proposed; requirements/specification review and implementation approval required.
 - Purpose: Offer supportive, explainable reflections and user-chosen adaptation.
 - User problem addressed: Summaries can feel judgemental or suggest unjustified conclusions.
-- Proposed functionality: KPAE R05/R06/R07/R08 rules with local traceable input/metric versions; users can view, correct, reject or disable feedback, and choose no action/rest/assistance.
+- Proposed functionality: KPAE rules with local traceable input/metric versions, enabled only for the allocated capability; assessment/trial/predictive rules remain gated or deferred; users can view, correct, reject or disable feedback, and choose no action/rest/assistance.
 - Scientific basis, where applicable: R08/R04 and S42 design context; rules are unvalidated engineering proposals, not psychological or diagnostic conclusions.
 - Required data: Existing approved summaries, context/preferences/exclusions and optional insight feedback; no silent note analysis or duplicate behavioural profile.
 - Dependencies: KBIE/KPIE/KPAE review, approved original bilingual feedback/safety copy, privacy and data/version/restore rules.
 - Acceptance criteria: Supportive/non-judgemental wording, visible rationale/uncertainty/coverage; missing data not failure/lack of progress; refusal, safety/rest, permanent exclusions and rejected insights override adaptation. Correct/delete/recalculate safely without automatic restoration. Shared criteria apply.
-- Development status: Not started; R05-R08 drafted pending review/remaining verification; simple descriptive feedback Version 1 proposed, advanced adaptation deferred; no stage allocated.
+- Development status: Not started; R05-R08 documentation review approved with remaining verification; basic supportive factual feedback allocated to Version 1, advanced adaptation deferred; stage allocation is recorded above; separate implementation approval required.
 
 ### F25: Evidence-informed gamification
 
@@ -357,11 +395,11 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Support voluntary engagement.
 - User problem addressed: Engagement tools could create pressure.
 - Proposed functionality: Supportive mechanics only after evidence and harm review.
-- Scientific basis, where applicable: Pending R09; no reward model or efficacy claim selected.
+- Scientific basis, where applicable: Pending R09; unnecessary for Version 1, optional future scope only; no reward model or efficacy claim selected.
 - Required data: Only approved engagement/progress records and preferences.
 - Dependencies: R09; user-approved design and opt-out.
 - Acceptance criteria: No guilt, punitive mechanics or misleading scores; opting out preserves core functionality and records. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Development status: Not started; remaining feature-specific scientific/permission/requirements gates retained; allocation is in the approved table above; scientific/permission gates remain independent.
 
 ## Optional scope
 
@@ -387,12 +425,12 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Offer independent entry points to personal assessment areas.
 - User problem addressed: An all-area mandatory assessment could be burdensome or irrelevant.
 - Proposed functionality: Optional centre for the twelve approved areas, allowing users to choose, skip or revisit modules with transparent local suggestions; no mandatory full battery or global clinical score.
-- Scientific basis, where applicable: R01/R02 partial; R03 documentation review approved with verification open; R04 documentation review approved with scientific verification open; R05-R08 specification drafted pending review/verification. The centre remains a product proposal, not a validated assessment framework.
+- Scientific basis, where applicable: R01/R02 partial; R03 documentation review approved with verification open; R04 documentation review approved with scientific verification open; R05-R08 documentation review approved with remaining scientific verification retained. The centre remains a product proposal, not a validated assessment framework.
 - Required data: Minimum module preferences and approved local records; precise fields and retention pending. No personal records in the repository.
 - Dependencies: User approval of centre scope/navigation; F14/F15 and relevant later modules; per-instrument rights, population/language review, privacy and storage/backups. General Self-Efficacy Scale remains a candidate only.
 - Acceptance criteria: Centre is optional; independent modules can be skipped; English/Malayalam UI availability does not imply questionnaire validation; validated/custom/behavioural types and limitations visible; adaptive rules explained; no changes to validated item/scoring requirements; no external app monitoring, paid services or external AI APIs. Shared criteria apply.
-- Development status: Not started; proposed scope and implementation require approval. No implementation stage allocated.
+- Development status: Not started; proposed scope and implementation require approval. Allocation is in the approved table above; separate implementation approval required.
 
 ## Documentation status and sequencing
 
-Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. R03 documentation review is approved, with scientific verification open; application development remains not started. R04 documentation review is approved with scientific verification open. The combined R05-R08 research phase is approved; literature/KPAE specification drafted pending user review and remaining verification. Next task is essential-research exit review and feature-to-stage allocation, not automatic Stage 1; R09/R10 remain deferred with gates intact. No feature IDs or implementation stages are added by the engine specification.
+Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. R03 documentation review is approved, with scientific verification open; application development remains not started. R04 documentation review is approved with scientific verification open. The combined R05-R08 research phase is approved; R05-R08 documentation review approved with scientific verification open. Exit review/allocation is recorded; next task is a concrete Stage 1 implementation plan for separate approval, not automatic development; R09/R10 remain deferred with gates intact. No feature IDs or stage numbers are added; allocation is recorded above and does not authorise implementation.

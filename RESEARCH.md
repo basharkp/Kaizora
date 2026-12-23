@@ -1,6 +1,6 @@
 # Kaizora Research Register
 
-Status (2026-12-23): preliminary research only. R01/R02 partially researched; R03/R04 documentation review approved with outstanding scientific verification. R05-R08 literature and KPAE specification drafted pending user review and remaining verification; combined research scope approved, scientific completion not claimed. R09/R10 remain scientifically pending and deferred to relevant stages. No questionnaire reproduction, implementation, clinical classification or Kaizora validation authorised.
+Status (2026-12-23): essential-research exit review recorded under the approved plan; preliminary planning is sufficient to prepare the Stage 1 implementation plan. R01/R02 remain partial; R03-R08 documentation reviews are approved with outstanding scientific verification and permission gaps retained. R09/R10 are deferred to relevant uses. No topic is scientifically complete and no application implementation, questionnaire reproduction, clinical classification or deployment is authorised.
 
 This public register contains evidence and design decisions only, never personal assessment responses or records.
 
@@ -29,6 +29,31 @@ Topic statuses: pending; partially researched; preliminary findings, incomplete;
 ## Entry fields
 
 Every topic retains research topic; scientific framework or instrument; authors and publication year; DOI or reliable source URL; evidence quality; relevant findings; limitations; licensing or reproduction permissions; proposed application; and verification status. Source records document provenance separately.
+
+## Essential-research exit review (2026-12-23)
+
+Approved planning decision: finish the broad preliminary planning phase for the basic application path; do not require another broad research phase before Stage 1. This closes a design-planning milestone, not scientific verification. The next task is a concrete Stage 1 implementation plan and separate approval; Stage 1 has not begun.
+
+Readiness is tracked independently: (1) sufficiently specified design, (2) scientific verification, (3) permission/content/language clearance, and (4) implementation approval. A documentation review or stage allocation cannot substitute for the other gates. No blocked instrument is needed to build the basic shell or ordinary recordkeeping modules.
+
+| Topic | Sufficiently specified for planning | Incomplete verification / blockers | Exit decision and dependency |
+| --- | --- | --- | --- |
+| R01 | Adult population, bilingual/modular scope and voluntary reflection | Instrument selection, applicability, GSE public-app/translation rights and Malayalam validity unresolved | Original non-scored reflection may enter Version 1; validated F14 instruments deferred to Version 2+ after exact clearance; not a shell blocker |
+| R02 | IPS-9 shortlist/PPS alternative and separate reflection/behaviour layers | Redistribution, translation, scoring interpretation, population/language evidence unresolved | Questionnaire portion of F15 blocked; no substitute custom severity score; voluntary F05/F17 reflection is independent |
+| R03 | KBIE voluntary records, barriers versus triggers, correctable classification, provenance and missingness | No validation of barrier taxonomy, individual causes or pattern rules; bilingual content review open | Lightweight F16/F17 capture/factual views introduced progressively in Stages 5/11 after storage; richer hypotheses/patterns deferred |
+| R04 | KPIE consent, safety/exclusion guards, evidence layers and feedback semantics | Exact strategy content/translation/material permissions, matching validity, full appraisal and S31 reporting unresolved | Small user-selected original strategy choices/F22 feedback in Stage 5, scoped review first; no automated treatment matching required for Version 1 |
+| R05 | Optional original check-ins, weekly/manual review and neutral handling of gaps | No validated cadence or exact prompt efficacy; Malayalam wording needs review | F19/F20 optional Stage 11 integration; no compulsory daily logging; guided monthly workflow deferred |
+| R06 | Instrument-specific comparability and observed/reliable/meaningful/causal distinctions | Exact instrument rights, language equivalence, scoring/error/reliability/responsiveness and interval evidence remain open | F21/M11 independently blocked until cleared; no RCI, clinical cutoff or mandatory retesting |
+| R07 | Separate attempts, feedback and outcomes; descriptive trial boundaries | Individual causal effectiveness not established; advanced comparison design incomplete | F22 simple feedback can proceed after scoped approval; advanced trials/experiments deferred to Version 2+ |
+| R08 | Metric definitions, denominators, missingness, versions, corrections and supportive feedback | Exact analytics/rules unvalidated; task-opportunity design and advanced timing/comparisons unresolved | Basic F23/F24 views at Stage 11 from approved existing data; M01-M04 and predictive/advanced analytics deferred; no generic sample quota |
+| R09 | Non-punitive constraints only | Scientific/harm appraisal and desired mechanics not established | F25 unnecessary for Version 1; optional future scope only after separate evidence/design approval |
+| R10 | Do not force assessments into simple modules; preserve original modules | Any added scientific claims/health interpretation require relevant review | Module-specific research only when needed; ordinary wishlist/bucket-list/quote recordkeeping does not await broad validation; prayer requirements still undecided, exercise optional |
+
+All findings, rights limitations and source records S01-S42 remain intact. R05-R08 documentation approval does not validate KPAE or establish a scientific reassessment interval. Optional non-scored reflection is original custom reflection, never a validated assessment, shortened questionnaire, diagnosis or clinical score.
+
+[FEATURES.md](FEATURES.md) contains the authoritative F01-F27 stage/version allocation; [PLAN.md](PLAN.md) defines the local Version 1 and exact Stage 1 gate. KBIE/KPIE/KPAE are logical components of one modular, free, local-first bilingual website/PWA, not separate applications. Complete only the review needed for a particular feature/claim before its implementation; blocked instruments and unresolved scientific claims remain blocked while independent basic development can proceed after approval.
+
+Engineering proportionality decision: preserve metric arithmetic and safeguards, but remove generic record-count gates for factual record lists, counts, eligible-answer ratios and valid recorded-duration totals. Show samples/denominators/coverage and small-sample limits; no recurrence, reliability, diagnosis or causal inference. Earlier 0/1-4/5-9/10+ bands were usability proposals, not scientific evidence; advanced pattern routing remains deferred. No new studies, scientific thresholds or research topics are introduced by this exit review.
 
 ## Research topics
 
@@ -69,7 +94,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: mostly student, online or selected national samples; workplace evidence does not establish Malayalam applicability. Self-reports and selected event logs cannot identify individual causes, diagnosis or probability of procrastination.
 - Licensing or reproduction permissions: article notices inspected where accessible; no questionnaire items reproduced. Instrument redistribution/translation and third-party material rights remain separately gated.
 - Proposed application in Kaizora: F16/F17 share local, transparent, bilingual, voluntary and user-correctable descriptive analysis. See BEHAVIOURAL_ENGINE.md for denominators, missingness, timestamp separation and provenance.
-- Verification status: R03 documentation review approved by the user; outstanding scientific verification retained, not scientifically validated or fully complete. R04 documentation review approved with scientific verification open; R05-R08 research/specification drafted pending user review and remaining verification.
+- Verification status: R03 documentation review approved by the user; outstanding scientific verification retained, not scientifically validated or fully complete. R04 documentation review approved with scientific verification open; R05-R08 documentation review approved; remaining scientific verification retained.
 
 ### R04: Interventions and personalised recommendation rules
 
@@ -82,7 +107,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: full appraisals, population/Malayalam applicability and several effect/permission questions remain open; S31 reporting issue unresolved; comparisons cannot ignore design differences.
 - Licensing or reproduction permissions: no therapy materials or questionnaire items reproduced or cleared. New original content and bilingual review required; instrument gates remain.
 - Proposed application in Kaizora: F18 shares local KPIE/KBIE integration, I01-I18 and R04-01 to R04-12. Safety, rest, assistance, refusal and persistent exclusions override mappings; preferences do not prove effectiveness.
-- Verification status: R04 documentation review approved by the user; outstanding scientific verification retained, not validated or scientifically complete. R05-R08 combined research phase approved; literature/KPAE specification drafted pending user review and remaining verification. R09/R10 remain deferred to relevant stages with gates intact.
+- Verification status: R04 documentation review approved by the user; outstanding scientific verification retained, not validated or scientifically complete. R05-R08 documentation review approved; scientific verification and permission gaps retained. R09/R10 remain deferred to relevant stages with gates intact.
 
 ### R05: Daily check-ins and weekly self-review
 
@@ -95,7 +120,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: daily/weekly/monthly cadences are proposed usability schedules; subjective energy/experience are not clinical measurements. Adult-professional/Malayalam applicability and final prompt design remain unverified.
 - Licensing or reproduction permissions: article notices scoped below; no instrument/checklist/proprietary reproduction; original English prompts proposed, Malayalam linguistic review pending.
 - Proposed application in Kaizora: F19/F20 optional low-burden check-ins/reviews; local-day eligibility, pause/resume and transparent missingness, without guilt or inferred failure.
-- Verification status: literature and specification drafted pending user review and remaining verification; not scientifically complete. Combined R05-R08 research phase approved, implementation not authorised.
+- Verification status: R05 documentation review approved; scientific verification/content/language gaps remain open, not scientifically complete. Basic optional reflection/review planning is sufficient; implementation requires scoped approval, not completion of unrelated research.
 
 ### R06: Periodic reassessment and measurement of change
 
@@ -108,7 +133,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: exact-version rights/language/scoring, recall, reliability/error, responsiveness and interval review remain mandatory. No generic cadence, reliable-change index or clinical threshold selected.
 - Licensing or reproduction permissions: no questionnaire items, formula or clinical norms reproduced; intended instrument/translation rights unresolved in R01/R02.
 - Proposed application in Kaizora: F21/M11 only after per-instrument gates; separate incompatible versions/formats/languages without subtraction or pooling; no unnecessary retesting.
-- Verification status: literature/specification drafted pending user review and remaining verification; not scientifically complete or implementation approval. S38 DOI-format difference and S39 correction recorded.
+- Verification status: R06 documentation review approved; remaining verification and instrument-specific gates retained, not scientifically complete or implementation approval. S38 DOI-format difference and S39 correction remain recorded; validated reassessment stays blocked.
 
 ### R07: Intervention effectiveness tracking
 
@@ -121,7 +146,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: simple baseline-versus-strategy observations cannot establish causation; task difficulty/workload, logging changes, time trends, carryover, simultaneous changes and regression to the mean can distort comparison. Seven days is a product default only.
 - Licensing or reproduction permissions: no trial checklist/proprietary material copied; permissions unresolved where not explicitly established.
 - Proposed application in Kaizora: F22 reuses KPIE feedback; advanced voluntary descriptive trials deferred to Version 2 with stop/safety/exclusion gates. No medication changes, reduced rest or necessary-support withdrawal.
-- Verification status: literature and descriptive specification drafted pending user review and remaining verification; not scientifically complete. Advanced design and any implementation require separate approval.
+- Verification status: R07 documentation review approved; remaining scientific verification retained, not scientifically complete. Simple feedback is separately scoped; advanced design/experiments and any implementation require separate approval.
 
 ### R08: Progress analytics and personal development insights
 
@@ -134,7 +159,7 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: local self-selected records are not all-life behaviour coverage; simple timing/activity is not attention, missing data is neither success nor failure, and reduced logging is not progress. Data bands are usability rules.
 - Licensing or reproduction permissions: original local bilingual dictionaries/rules planned; no instrument/material reproduction authorised.
 - Proposed application in Kaizora: existing F23/F24 reuse canonical records, versioned metrics/denominators/coverage and user-correctable, non-judgemental insights; safety/preferences/refusal/exclusions override adaptation. No composite Life/Discipline/Productivity Score.
-- Verification status: literature/specification drafted pending user review and remaining verification; not scientifically complete. Essential Version 1 versus deferred improvements explicit; next task essential-research exit review and feature-to-stage allocation, not automatic Stage 1.
+- Verification status: R08 documentation review approved; scientific verification remains incomplete. Exit review/stage allocation recorded; next task a Stage 1 implementation plan for separate approval. Task-opportunity/advanced metrics remain deferred; no automatic development.
 
 ### R09: Evidence-informed gamification
 
@@ -841,7 +866,7 @@ Reuse S05 (self-report/behaviour distinction), S13 (task context), S25 (monitori
 
 Clarifications: S36 is a conference paper, not a journal trial. S37 is COSMIN version 2.0, not instrument-specific validation. S38's indexed DOI formatting differs from the supplied form; citation identity is corroborated, registry-format resolution remains open. S39 issue/online dates differ and its 2015 correction affects a formula; no original or corrected formula is used. S40 h1793 is Explanation and elaboration, distinct from the h1738 Statement; no new source ID assigned to that companion. S41 uses the 2018 issue year despite 2017 online date. S42 retains the 2018 issue year, with online chronology explicitly limited above. These are bibliographic/methodological clarifications, not invented new findings.
 
-No pooled compliance proportion is a wellbeing/progress target. No scientific reassessment interval, seven-day treatment dose, reliable-change cutoff or personal causal effect is established. R05-R08 literature and specification are drafted pending user review and remaining verification, not scientifically complete. Remaining gaps include full appraisal, population/Malayalam applicability, instrument permissions and exact outcome/retention/restore decisions. Research scope remains R05-R08; R09/R10 stay deferred with their approval gates intact.
+No pooled compliance proportion is a wellbeing/progress target. No scientific reassessment interval, seven-day treatment dose, reliable-change cutoff or personal causal effect is established. R05-R08 literature/specification documentation reviews are approved with remaining scientific verification retained; not scientifically complete. Remaining gaps include full appraisal, population/Malayalam applicability, instrument permissions and exact outcome/retention/restore decisions. Research scope remains R05-R08; R09/R10 stay deferred with their approval gates intact.
 
 ## T01: PWA external-app monitoring limitations (technical, not psychological evidence)
 
@@ -853,6 +878,6 @@ No pooled compliance proportion is a wellbeing/progress target. No scientific re
 
 ## Approved essential-first research sequencing
 
-Approved by the user: prioritise essential research; the combined R05-R08 research phase is approved. Remaining module-specific literature may be deferred to its relevant implementation stage; scientific evidence, permissions, privacy and implementation approvals remain mandatory before use. R05-R08 are drafted pending review/remaining verification and R09/R10 stay scientifically pending, not complete; scheduling deferral does not validate them.
+Approved by the user: prioritise essential research; the combined R05-R08 research phase is approved. Remaining module-specific literature may be deferred to its relevant implementation stage; scientific evidence, permissions, privacy and implementation approvals remain mandatory before use. R05-R08 documentation reviews are approved with remaining verification and R09/R10 stay scientifically pending, not complete; scheduling deferral does not validate them.
 
-Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 documentation review is approved with open scientific verification; R04 documentation review is approved with scientific verification open. R05-R08 literature/specification are drafted pending user review and remaining verification; next is the essential-research exit review and feature-to-stage allocation, without automatically starting Stage 1; R09/R10 remain deferred to relevant stages with evidence/permission/privacy/implementation gates intact. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.
+Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 documentation review is approved with open scientific verification; R04 documentation review is approved with scientific verification open. R05-R08 documentation reviews are approved with scientific verification open; the exit review and feature-to-stage allocation are recorded. Next is the separately approved Stage 1 implementation plan, without automatically starting development; R09/R10 remain deferred to relevant stages with evidence/permission/privacy/implementation gates intact. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.
