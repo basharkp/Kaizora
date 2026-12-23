@@ -1,6 +1,6 @@
 # Kaizora Behavioural Insight Engine (KBIE)
 
-Status: proposed documentation draft, pending user review and remaining verification. R03 is not scientifically validated or fully complete. No executable implementation, questionnaires or personal data are included. Linked features: F16 Behavioural profile and F17 Contributing-factor and trigger analysis in [FEATURES.md](FEATURES.md).
+Status: proposed specification; documentation review approved by the user, with outstanding scientific verification. R03 is not scientifically validated or fully complete. No executable implementation, questionnaires or personal data are included. Linked features: F16 Behavioural profile and F17 Contributing-factor and trigger analysis in [FEATURES.md](FEATURES.md).
 
 ## Purpose and scope
 
@@ -263,7 +263,7 @@ No telemetry, external AI API, paid service, automatic phone-app monitoring or c
 - F16 and F17 share KBIE; do not create a duplicate feature or independent clinical profile.
 - Tasks F04: optional task/category links, preserve original start intentions; ordinary task editing does not imply an episode.
 - Procrastination tools F05/F15: optional voluntary reflection after an episode; keep timers, validated assessment results and KBIE records distinct. Starting a timer does not validate an intervention.
-- F18 recommendations: consumes only user-approved input after R04 mapping review; source evidence and rule provenance remain visible.
+- F18 recommendations: the proposed [KPIE specification](INTERVENTION_ENGINE.md) consumes only user-approved KBIE input, preserves source/rule versions and applies safety/preferences/rest/exclusions before mappings. R04 remains drafted pending review and verification; no implementation or causal effectiveness is established.
 - F19/F20 check-ins/review and F21 reassessment: optional entry/review points, not mandatory logging or scale scheduling.
 - F22-F24: descriptive tracking/analytics/insights reuse defined denominators; scientific review gates in R07/R08 still apply.
 - F27 Personal Discovery Centre remains proposed optional navigation, not a new implementation approval.
@@ -309,7 +309,7 @@ Synthetic arithmetic only; no personal records or app code. These cases define e
 
 ## Known limitations and pending decisions
 
-R03 literature and this proposed specification are drafted, pending user review and remaining verification, not scientifically validated or fully complete. Selected source scopes are not complete full-text appraisals. No study validates KBIE's exact barriers, rules, routing bands or effectiveness.
+R03 documentation review is approved by the user; this remains a proposed specification with outstanding scientific verification, not validated or fully complete. Selected source scopes are not complete full-text appraisals. No study validates KBIE's exact barriers, rules, routing bands or effectiveness.
 
 Self-selection, retrospective recall, omitted events, changing logging habits and context limit generalisation. Event-only logs have no reliable real-life opportunity denominator. Positive-delay medians describe reported comparable starts, not all unstarted tasks. Reported consequences are perceptions; temporal sequence alone is not causation. Low energy, negative emotion or digital activity cannot identify a mental health condition.
 

@@ -94,7 +94,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Support starting and focusing.
 - User problem addressed: The user may struggle to start or describe a barrier.
 - Proposed functionality: Just 5 minutes timer, focus timer and What is stopping me note.
-- Scientific basis, where applicable: Original tools retained; R02 is partial and R04 preliminary/incomplete. No effectiveness claim for these app tools is established.
+- Scientific basis, where applicable: Original tools retained; R02 is partial and R04 specification drafted pending review/verification. No effectiveness claim for these app tools is established.
 - Required data: Timer settings/state and voluntary barrier note.
 - Dependencies: Stage 5; storage/backups; research for scientific claims.
 - Acceptance criteria: Timer controls work; background/reload limits documented; private notes persist and round-trip through backups. Shared criteria also apply.
@@ -239,7 +239,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Summarise patterns.
 - User problem addressed: Records may be difficult to interpret together.
 - Proposed functionality: Shared proposed [KBIE specification](BEHAVIOURAL_ENGINE.md): user-correctable descriptive summaries from voluntary events, with input provenance, sample sizes, denominators and missing coverage.
-- Scientific basis, where applicable: R03 literature and proposed specification drafted pending user review and remaining verification; S11-S18 add scoped sources. KBIE rules/categories are not validated; no personality, diagnostic or causal profile model.
+- Scientific basis, where applicable: R03 documentation review approved with scientific verification open; S11-S18 add scoped sources. KBIE rules/categories are not validated; no personality, diagnostic or causal profile model.
 - Required data: Approved voluntary event/context records with distinct occurredAt/createdAt, current version and local provenance; original/later plans retained.
 - Dependencies: R03 review; BEHAVIOURAL_ENGINE.md; approved local data/rules, bilingual review, privacy and F03 backups.
 - Acceptance criteria: Every insight traces to current records/calculation; shows eligible sample, denominator and missing coverage; edits/deletions recompute; no logging-reduction improvement claim, personality or diagnosis; provisional language/routing labels disclosed. Shared criteria also apply.
@@ -252,7 +252,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Explore possible barriers.
 - User problem addressed: Recurring situations may be unclear.
 - Proposed functionality: KBIE barrier/trigger/ABC reflection, four correctable delay classes and transparent rules R03-01 to R03-12; perceived effects stay self-reported. Rescheduling/external constraints remain distinct from procrastination.
-- Scientific basis, where applicable: R03 literature/specification drafted pending user review and remaining verification; S11-S18 scoped evidence. Barrier categories are custom and rules are proposed engineering semantics, not established causes.
+- Scientific basis, where applicable: R03 documentation review approved with scientific verification open; S11-S18 scoped evidence. Barrier categories are custom and rules are proposed engineering semantics, not established causes.
 - Required data: Voluntary event records with separate barrier/trigger responses, timing precision, emotion/energy/consequence states and versions; no personal records in repository.
 - Dependencies: R03 and BEHAVIOURAL_ENGINE.md review; minimum data agreement, bilingual linguistic review, local storage/backups and privacy.
 - Acceptance criteria: User can correct/reject classifications/insights; denominators exclude missing/unknown responses; distinguish observation from cause and engineering from science; no event-only probability, diagnosis or objective attention; deletion removes stale outputs. Shared criteria also apply.
@@ -262,14 +262,14 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 
 - Feature name: Personalised intervention recommendations.
 - Scope: Proposed; research and user approval required.
-- Purpose: Suggest relevant strategies with explanations.
-- User problem addressed: The user needs help choosing an approach.
-- Proposed functionality: Transparent local JavaScript suggestions with rationale, evidence limits and user choice; no paid services or external AI APIs.
-- Scientific basis, where applicable: R04 preliminary/incomplete; treatment, time-management and planning research does not validate a Kaizora recommendation mapping.
-- Required data: Approved barriers/context, preferences and selected approach.
-- Dependencies: Verified evidence; approved rules; assessment decisions if relevant.
-- Acceptance criteria: Trace suggestions to rules/sources; allow skip/stop; show limits; no guarantee, diagnosis or unapproved transmission. Shared criteria also apply.
-- Development status: Not started; pending scientific research and requirements approval; no implementation stage allocated.
+- Purpose: Suggest relevant strategies with transparent explanations and user control.
+- User problem addressed: Choosing an appropriate approach requires context, safety and preference awareness.
+- Proposed functionality: [KPIE specification](INTERVENTION_ENGINE.md), integrated with KBIE; I01-I18 candidate strategies, proposed B01-B16 mappings and R04-01 to R04-12; local JavaScript, no paid services, external AI APIs or unapproved dependencies. No duplicate feature.
+- Scientific basis, where applicable: R04 literature/specification drafted pending user review and remaining verification; S04/S06/S07 reused and S19-S32 scoped. Programme, technique and exact adaptation evidence separate. E1-E4 are not numerical ranks/certainty grades. Null/conflicting findings and unresolved rights remain visible.
+- Required data: Voluntary confirmed context, preferences/exclusions and versioned intervention records; suggestion/acceptance/attempt/rejection/stop/review states, explicit outcomes/usefulness/burden/unwanted effects and missingness. Minimum fields and final retention details pending; no personal records in repository.
+- Dependencies: R04 review; original bilingual content, permissions/privacy, KBIE and F03 backups; R05-R08 approval before advanced history/analytics; R07 for personal experiment methodology.
+- Acceptance criteria: Safety/preferences/rest/assistance override mappings; reject/stop/disable/permanent exclusion and manual restore work across versions; no automatic productivity response to fatigue/constraints. Trace input/strategy/rule versions; missing feedback is not efficacy; timers do not imply completion. Correct/delete/recalculate without resurrecting data or exclusions. Show denominators/coverage and context limits; no causal/clinical claims. Shared criteria apply.
+- Development status: Not started; specification drafted pending user review and remaining verification. Version 1 alongside Stage 5 remains a proposal, not implementation authority; stage numbering unchanged.
 
 ### F19: Daily check-ins
 
@@ -386,7 +386,7 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 - Purpose: Offer independent entry points to personal assessment areas.
 - User problem addressed: An all-area mandatory assessment could be burdensome or irrelevant.
 - Proposed functionality: Optional centre for the twelve approved areas, allowing users to choose, skip or revisit modules with transparent local suggestions; no mandatory full battery or global clinical score.
-- Scientific basis, where applicable: R01/R02 partial; R03 literature/specification drafted for review, R04 incomplete. The centre remains a product proposal, not a validated assessment framework.
+- Scientific basis, where applicable: R01/R02 partial; R03 documentation review approved with verification open; R04 specification drafted pending review/verification. The centre remains a product proposal, not a validated assessment framework.
 - Required data: Minimum module preferences and approved local records; precise fields and retention pending. No personal records in the repository.
 - Dependencies: User approval of centre scope/navigation; F14/F15 and relevant later modules; per-instrument rights, population/language review, privacy and storage/backups. General Self-Efficacy Scale remains a candidate only.
 - Acceptance criteria: Centre is optional; independent modules can be skipped; English/Malayalam UI availability does not imply questionnaire validation; validated/custom/behavioural types and limitations visible; adaptive rules explained; no changes to validated item/scoring requirements; no external app monitoring, paid services or external AI APIs. Shared criteria apply.
@@ -394,4 +394,4 @@ Required data below is a proposed minimum, not permission to collect it. Never p
 
 ## R03 documentation status and sequencing
 
-Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. Their documentation is drafted; application development remains not started. R04 intervention mapping remains the next major research task. No feature IDs or implementation stages are added by the engine specification.
+Essential-first research sequencing is approved. Remaining module-specific research may be scheduled at its relevant implementation stage; no evidence, permission, privacy or implementation gate is waived. F16/F17 share one proposed KBIE specification rather than duplicate features. R03 documentation review is approved, with scientific verification open; application development remains not started. R04 literature/KPIE specification is drafted pending review and remaining verification. R05-R08 are the next proposed essential measurement research group subject to approval; R09/R10 remain deferred with gates intact. No feature IDs or implementation stages are added by the engine specification.

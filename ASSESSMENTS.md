@@ -1,6 +1,6 @@
 # Kaizora Assessment Planning
 
-Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03 literature/specification drafted pending review and remaining verification; R04 preliminary/incomplete. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
+Status (2026-12-23): approved user requirements recorded; R01/R02 partially researched, R03 documentation review approved with scientific verification open; R04 literature/specification drafted pending user review and remaining verification. IPS-9 is the preferred shortlist, PPS an alternative, and GSE a candidate only. No instrument is approved for implementation; no questionnaire items or personal responses appear here.
 
 ## Approved user requirements
 
@@ -55,7 +55,7 @@ Validated instruments must not be silently shortened, reworded or translated. Mo
 
 ## Scientific validity
 
-See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03 literature/specification is drafted pending review and remaining verification; R04 is incomplete. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
+See [RESEARCH.md](RESEARCH.md) for inspected sources and access scopes. R01/R02 remain partial; R03 documentation review is approved with scientific verification open; R04 literature/specification is drafted pending user review and remaining verification. Citations and preliminary psychometric findings do not validate Kaizora, individual inference rules, Malayalam adaptations or all approved assessment areas.
 
 Still pending: target-population/language suitability, detailed validity/reliability appraisal, missing-response rules, interpretation of change and independent replication. Clearly distinguish source findings from product hypotheses and user requirements.
 
@@ -81,19 +81,25 @@ Proposed reflection about reasons, contexts and effects needs user-approved word
 
 ## Proposed behavioural analysis specification
 
-[BEHAVIOURAL_ENGINE.md](BEHAVIOURAL_ENGINE.md) describes adapted ABC reflection, four delay classes, voluntary event logging, descriptive metrics and rules R03-01 through R03-12. This is a specification draft, not implemented or scientifically validated analysis. S11-S18 source records distinguish theoretical explanations from observational and meta-analytic associations; none validates the exact KBIE engine.
+[BEHAVIOURAL_ENGINE.md](BEHAVIOURAL_ENGINE.md) describes adapted ABC reflection, four delay classes, voluntary event logging, descriptive metrics and rules R03-01 through R03-12. Its documentation review is approved; it remains a proposed specification with outstanding scientific verification, not implemented or validated analysis. S11-S18 source records distinguish theoretical explanations from observational and meta-analytic associations; none validates the exact KBIE engine.
 
 Additional safeguards: occurrence and creation timestamps are distinct; original intended starts survive rescheduling; deliberate rescheduling is not procrastination and classification is correctable. Missing events are not successes/failures. Results display sample sizes, eligible-response denominators and missing coverage, with local traces to current source records and versions. Corrections/deletions update metrics and remove stale sensitive output. Fewer logged delay episodes do not establish improvement without considering logging changes.
 
 The proposed 0 / 1-4 / 5-9 / 10+ routing bands, multi-week views and intervention-record comparisons are usability rules, not validated reliability or assessment intervals. Per-field eligibility and missingness can withhold summaries regardless of total record count. Adaptive module invitations remain voluntary and cannot alter validated instrument wording/scoring. Provisional Malayalam labels require linguistic review; instrument translation rights/validation remain separately unresolved.
 
-## Intervention mapping
+## Intervention mapping and proposed KPIE specification
 
-R04 records preliminary evidence about treatments, time management and planning strategies. Detailed recommendation rules are unapproved. A study of treatment packages or goal attainment does not validate a five-minute timer, a personalised app rule or clinical care.
+R04 literature and [INTERVENTION_ENGINE.md](INTERVENTION_ENGINE.md) are drafted pending user review and remaining verification. Existing F18 uses KPIE with KBIE; no duplicate feature or development approval is created. S19-S32 add scoped research, reusing S04/S06/S07. Exact content, Malayalam adaptation and barrier-to-strategy matching remain unvalidated proposals; original content is required, without therapy-programme/worksheet or questionnaire reproduction.
 
-Approved analysis approach: transparent local JavaScript rules; no paid services or external AI APIs. Future rules must explain inputs, rationale, evidence and uncertainty; recommendations remain voluntary and non-diagnostic, with options to skip, correct or stop.
+Keep programme/package evidence, individual-technique evidence and exact Kaizora adaptation evidence separate. Proposed E1-E4 categories are not numerical effectiveness ranks or formal certainty grades. Preserve the Focus single-session null result, mixed break/recovery findings, active-comparator limitations and unresolved S31 reporting. No effect size is a personalised recommendation score.
 
-Still pending: rule conditions, source-specific limits, appropriate outcomes, population fit and user-approved implementation scope. Do not present an observed improvement as causal proof of an intervention's effect.
+KPIE specifies I01-I18, B01-B16 candidate mappings and R04-01 to R04-12. Safety, user refusal/preferences, persistent exclusions, rest/recovery, constraints and assistance take precedence over mappings and previously helpful feedback. Local JavaScript only; no paid services, external AI APIs or unapproved dependencies. User can choose alternatives, reject, skip, stop, disable, permanently exclude and manually restore; no diagnosis, treatment claims, medication advice or compulsory disclosure. Safety support is accessible without assessment completion.
+
+Separate suggestion, acceptance, attempt, skip/rejection, stop and review. Explicit nonattempt, unmet planned outcome and unreviewed/missing feedback are distinct. Timer completion is not task completion; missing feedback or no complaints is not evidence of benefit or harm absence. Preserve strategy/content/evidence/rule versions for retained history, and recompute current descriptive views after correction/deletion without restoring exclusions or deleted sensitive content.
+
+Outcome views require explicit comparable observations, sample sizes, eligible-response denominators and response-state coverage. Comparisons acknowledge task difficulty, circumstances, logging frequency, missing observations and version/definition changes. Personal feedback can guide preferences, not establish causal efficacy. Detailed personal experiment methodology remains pending R07; R05-R08 are the next proposed essential measurement group subject to approval. R09/R10 remain deferred with gates intact.
+
+Version priorities alongside Stage 5 are proposals only; existing stages/criteria remain unchanged. Wider source appraisal, rights, original bilingual content, retention/restore rules and outcome formats need review before implementation.
 
 ## Reassessment frequency
 
@@ -129,6 +135,6 @@ Preliminary research is not a completed scientific review. IPS-9/PPS shortlistin
 
 ## Approval gate and next decisions
 
-Essential-first sequencing is approved by the user: prioritise essential instrument/translation permissions, population/language applicability and privacy. Remaining module-specific research may be deferred until its implementation stage, while evidence, permissions, privacy and implementation approval gates remain mandatory. R03 literature and proposed KBIE specification are drafted for review with remaining verification; R04 intervention mapping is the next major research task.
+Essential-first sequencing is approved by the user: prioritise essential instrument/translation permissions, population/language applicability and privacy. Remaining module-specific research may be deferred until its implementation stage, while evidence, permissions, privacy and implementation approval gates remain mandatory. R03 documentation review is approved with scientific verification still open; R04 literature and proposed KPIE specification are drafted pending user review and remaining verification. R05-R08 are the next proposed essential progress-measurement group, subject to approval; R09/R10 remain deferred to relevant stages with gates intact.
 
 The research phase remains incomplete. Explicitly defer unsupported modules if approved, without relabelling custom reflection as validated. Separate implementation approval remains necessary. Keep [PLAN.md](PLAN.md), RESEARCH.md and FEATURES.md aligned.

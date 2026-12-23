@@ -1,6 +1,6 @@
 # Kaizora Research Register
 
-Status (2026-12-23): preliminary research only. R01 and R02 are partially researched, not complete. R03 literature review and proposed specification are drafted, pending user review and remaining verification; R04 remains preliminary/incomplete. R05-R10 remain pending. No questionnaire reproduction, implementation, clinical classification or Kaizora validation is authorised.
+Status (2026-12-23): preliminary research only. R01 and R02 are partially researched, not complete. R03 documentation review is approved, with scientific verification still open. R04 literature review and proposed specification are drafted, pending user review and remaining verification. R05-R10 remain pending. No questionnaire reproduction, implementation, clinical classification or Kaizora validation is authorised.
 
 This public register contains evidence and design decisions only, never personal assessment responses or records.
 
@@ -13,7 +13,7 @@ This public register contains evidence and design decisions only, never personal
 - Unresolved permission: no sufficient permission for the specified application use has been established. Research-use permission is distinct from public redistribution and translation.
 - Pending scientific verification: population/language validity, interpretation or intervention mapping has not been established.
 
-A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S18 below supplement them; S01-S10 records are preserved.
+A verified citation does not establish licensing, clinical validity, causal inference or fitness for Kaizora. Retain IDs R01-R10; source IDs S01-S32 below supplement them; S01-S18 records are preserved.
 
 ## Verification process
 
@@ -69,20 +69,20 @@ Every topic retains research topic; scientific framework or instrument; authors 
 - Limitations: mostly student, online or selected national samples; workplace evidence does not establish Malayalam applicability. Self-reports and selected event logs cannot identify individual causes, diagnosis or probability of procrastination.
 - Licensing or reproduction permissions: article notices inspected where accessible; no questionnaire items reproduced. Instrument redistribution/translation and third-party material rights remain separately gated.
 - Proposed application in Kaizora: F16/F17 share local, transparent, bilingual, voluntary and user-correctable descriptive analysis. See BEHAVIOURAL_ENGINE.md for denominators, missingness, timestamp separation and provenance.
-- Verification status: literature review and proposed specification drafted, pending user review and remaining verification; not scientifically validated or fully complete. R04 intervention mapping is next major research task.
+- Verification status: R03 documentation review approved by the user; outstanding scientific verification retained, not scientifically validated or fully complete. R04 literature/specification now drafted pending review and verification; R05-R08 are next proposed essential measurement work, subject to approval.
 
 ### R04: Interventions and personalised recommendation rules
 
 - Research topic: Interventions and personalised recommendation rules.
-- Scientific framework or instrument: psychological treatment research, time management and implementation intentions are research leads, not selected app treatments.
-- Authors and publication year: Rozental et al. (2018), S04; Aeon, Faber and Panaccio (2021), S06; Gollwitzer and Sheeran (2006), S07.
-- DOI or reliable source URL: S04, S06 and S07 below.
-- Evidence quality: treatment systematic review/meta-analysis, time-management meta-analysis and goal-attainment meta-analysis preview; no completed appraisal of a Kaizora intervention library.
-- Relevant findings: these sources justify further investigation of possible strategies; they do not establish effectiveness of the existing five-minute timer or any specific app recommendation rule.
-- Limitations: distinguish goal attainment from procrastination treatment, associations from causation, and clinical treatment packages from app tools. No guaranteed benefits.
-- Licensing or reproduction permissions: no therapy materials or instruments approved for reproduction; article access does not resolve those rights.
-- Proposed application in Kaizora: voluntary, explainable local rules connecting user-confirmed barriers to researched options; user can skip, correct or stop. Detailed mappings remain proposed.
-- Verification status: preliminary findings recorded; incomplete. Essential mapping, safety/limits and outcome definitions remain pending.
+- Scientific framework or instrument: proposed KPIE, with programme/technique/adaptation evidence separated and E1-E4 descriptive categories; not a clinical treatment or validated matching model.
+- Authors and publication year: reused S04/S06/S07 and verified-at-scope S19-S32 below.
+- DOI or reliable source URL: source records and [proposed KPIE specification](INTERVENTION_ENGINE.md).
+- Evidence quality: reviews, controlled programmes, related-outcome experiments and indirect associations; scope/limitations/null results explicit. No formal certainty grade or causal validation of an app technique.
+- Relevant findings: whole-programme benefits coexist with Focus null findings and mixed related-outcome results. Exact Kaizora exercises and barrier mappings remain proposals, not tested personalised treatments.
+- Limitations: full appraisals, population/Malayalam applicability and several effect/permission questions remain open; S31 reporting issue unresolved; comparisons cannot ignore design differences.
+- Licensing or reproduction permissions: no therapy materials or questionnaire items reproduced or cleared. New original content and bilingual review required; instrument gates remain.
+- Proposed application in Kaizora: F18 shares local KPIE/KBIE integration, I01-I18 and R04-01 to R04-12. Safety, rest, assistance, refusal and persistent exclusions override mappings; preferences do not prove effectiveness.
+- Verification status: literature review and proposed specification drafted, pending user review and remaining verification; not scientifically validated or fully complete. R03 documentation review approved, outstanding verification retained. R05-R08 proposed as next essential progress-measurement research group, subject to approval; R09/R10 remain deferred to relevant stages with gates intact.
 
 ### R05: Daily check-ins and weekly self-review
 
@@ -432,6 +432,249 @@ Checked 2026-12-23. No ID conflicts found. These are scoped source inspections, 
 - Proposed application in Kaizora: workplace relevance and boredom/context leads, not PAWS implementation.
 - Verification status: metadata, highlights and abstract/preview inspected after DOI failure; full text not appraised.
 
+## R04 source additions S19-S32
+
+Verified at the stated scopes on 2026-12-23. No ID conflicts; S32 is the distinct GetStarted study (DOI 10.1016/j.invent.2025.100878), not S29 or S30. Sources were checked against publishers, author-institution repositories or NLM metadata/indexed abstracts. Access failures and unextracted estimates are explicit. No complete full-text critical appraisal or formal certainty grading is claimed. Article access/licensing is separate from reuse of programmes, worksheets, instruments and translations. No such materials reproduced or cleared for Kaizora.
+
+### S19: van Eerde and Klingsieck (2018)
+
+- Research topic: R04; procrastination interventions.
+- Scientific framework or instrument: intervention meta-analysis; programme-level E1 evidence category, not an effectiveness rank.
+- Authors and publication year: Wendelien van Eerde and Katrin B. Klingsieck (2018).
+- Title: Overcoming Procrastination? A Meta-Analysis of Intervention Studies.
+- Publication: Educational Research Review, 25, 73-85.
+- DOI or reliable source URL: [supplied DOI / inspected publisher preview](https://doi.org/10.1016/j.edurev.2018.09.002).
+- Evidence quality: heterogeneous intervention synthesis; not an isolated-technique trial.
+- Relevant findings: reported reduced procrastination across 24 studies; CBT comparisons appeared stronger.
+- Effect sizes: abstract describes a large reduction; exact pooled number/contrast not independently extracted. Do not invent or compare a number to S04/S20.
+- Limitations: study-design/comparator differences and academic emphasis; transfer to adult professionals/Malayalam and Kaizora uncertain.
+- Licensing or reproduction permissions: publisher rights-request route; programme/worksheet reuse unresolved.
+- Proposed application in Kaizora: background for possible strategies, not proof of an exact exercise.
+- Verification status: metadata, abstract/highlights and selected introduction inspected; full methods/estimates pending.
+
+### S20: Malouff and Schutte (2019)
+
+- Research topic: R04; procrastination intervention synthesis.
+- Scientific framework or instrument: meta-analysis of randomised controlled trials; E1 programme evidence.
+- Authors and publication year: John M. Malouff and Nicola S. Schutte (2019).
+- Title: The Efficacy of Interventions Aimed at Reducing Procrastination: A Meta-Analysis of Randomized Controlled Trials.
+- Publication: Journal of Counseling & Development, 97(2), 117-127.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1002/jcad.12243); [inspected author-institution record](https://researchers.une.edu.au/en/publications/the-efficacy-of-interventions-aimed-at-reducing-procrastination-a-6/).
+- Evidence quality: 12 trials, N = 646; synthesis, not a dismantling study.
+- Relevant findings: programme effects varied with delivery, sample and comparator.
+- Effect sizes: Hedges g = 1.18 reported in institutional abstract; CI not verified. Not interchangeable with S04's pooled estimate.
+- Limitations: higher effects for in-person/student/no-treatment comparisons; no Kaizora technique-specific estimate.
+- Licensing or reproduction permissions: intended content/material reuse unresolved.
+- Proposed application in Kaizora: programme context, not recommendation weights.
+- Verification status: metadata/abstract independently checked at author institution after DOI failure; full appraisal pending.
+
+### S21: Eckert et al. (2016)
+
+- Research topic: R04; emotion regulation.
+- Scientific framework or instrument: cross-sectional, longitudinal and randomised training studies; E1 for training, associations kept separate.
+- Authors and publication year: Marcus Eckert, David D. Ebert, Dirk Lehr, Bernhard Sieland and Matthias Berking (2016).
+- Title: Overcome Procrastination: Enhancing Emotion Regulation Skills Reduce Procrastination.
+- Publication: Learning and Individual Differences, 52, 10-18.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1016/j.lindif.2016.10.001); [inspected institutional record](https://fis.leuphana.de/en/publications/overcome-procrastination-enhancing-emotion-regulation-skills-redu/).
+- Evidence quality: mixed designs; abstract distinguishes its three studies.
+- Relevant findings: structured emotion-regulation training reduced procrastination in the trial.
+- Effect sizes: no numerical estimate independently extracted from inspected abstract.
+- Limitations: full population/method appraisal pending; generic Kaizora emotion prompts are not the tested training.
+- Licensing or reproduction permissions: repository lists published article CC BY; no automatic clearance of training/manual/instrument content.
+- Proposed application in Kaizora: I05 concept lead, not copied training.
+- Verification status: metadata, abstract and repository licence inspected after DOI failure; full text not appraised.
+
+### S22: Sirois (2014)
+
+- Research topic: R04; self-compassion.
+- Scientific framework or instrument: associations/mediation across four samples; E3, not an intervention test.
+- Authors and publication year: Fuschia M. Sirois (2014 issue; online publication 2013).
+- Title: Procrastination and Stress: Exploring the Role of Self-compassion.
+- Publication: Self and Identity, 13(2), 128-145.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1080/15298868.2013.763404); [inspected author repository](https://eprints.whiterose.ac.uk/id/eprint/91791/).
+- Evidence quality: observational associations; statistical mediation is not causal mediation established experimentally.
+- Relevant findings: procrastination associated with lower self-compassion and higher stress.
+- Effect sizes: no numerical causal/intervention effect verified; none assigned.
+- Limitations: mixed student/community samples; no direct test of I06 or Malayalam adaptation.
+- Licensing or reproduction permissions: repository self-archiving/copyright notice, not blanket public reuse permission.
+- Proposed application in Kaizora: voluntary supportive language, not a treatment claim.
+- Verification status: repository citation/abstract/notice checked; DOI inaccessible. Online/issue year distinction recorded; full appraisal pending.
+
+### S23: Biwer et al. (2023)
+
+- Research topic: R04; structured breaks.
+- Scientific framework or instrument: one-day student break-condition experiment; E2 for related outcomes.
+- Authors and publication year: Felicitas Biwer, Wisnu Wiradhany, Mirjam G. A. oude Egbrink and Anique B. H. de Bruin (2023).
+- Title: Understanding Effort Regulation: Comparing 'Pomodoro' Breaks and Self-Regulated Breaks.
+- Publication: British Journal of Educational Psychology, 93(S2), 353-367.
+- DOI or reliable source URL: [supplied DOI / inspected publisher](https://doi.org/10.1111/bjep.12593).
+- Evidence quality: small student sample, one-day context; not procrastination treatment.
+- Relevant findings: some experience differences; no group difference in invested effort or overall task completion.
+- Effect sizes: task-completion F(2,86) = 1.85, p = .164 is a null test, not a standardised effect. No single overall efficacy d assigned.
+- Limitations: no optimal universal interval or objective-attention claim; exact I09 adaptation untested.
+- Licensing or reproduction permissions: page marked open access; exact reuse terms/material rights not fully verified.
+- Proposed application in Kaizora: optional adjustable intervals, including stop/skip.
+- Verification status: publisher metadata, abstract and selected results inspected; full appraisal pending.
+
+### S24: Epton, Currie and Armitage (2017)
+
+- Research topic: R04; goal setting.
+- Scientific framework or instrument: systematic review/meta-analysis of randomised behaviour-change tests; E2.
+- Authors and publication year: Tracy Epton, Sinead Currie and Christopher J. Armitage (2017).
+- Title: Unique Effects of Setting Goals on Behavior Change: Systematic Review and Meta-Analysis.
+- Publication: Journal of Consulting and Clinical Psychology, 85(12), 1182-1198.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1037/ccp0000260); [NLM record](https://pubmed.ncbi.nlm.nih.gov/29189034/).
+- Evidence quality: randomised evidence for related outcomes, not every goal-related app exercise.
+- Relevant findings: small unique goal-setting effect across behaviours.
+- Effect sizes: d = .34, CI [.28,.41] in NLM indexed abstract; no personalised prediction.
+- Limitations: diverse behaviours/contexts; no permission to require public goals or disclosure.
+- Licensing or reproduction permissions: no reproduction/translation rights established for instruments or materials.
+- Proposed application in Kaizora: background for optional goal-related choices; value-linking adaptation indirect.
+- Verification status: NLM indexed citation/abstract inspected via search; direct DOI/HTML access failed/challenged. Full appraisal pending.
+
+### S25: Harkin et al. (2016)
+
+- Research topic: R04; progress monitoring.
+- Scientific framework or instrument: experimental meta-analysis; E2.
+- Authors and publication year: Benjamin Harkin, Thomas L. Webb, Betty P. I. Chang, Andrew Prestwich, Mark Conner, Ian Kellar, Yael Benn and Paschal Sheeran (2016 issue; online 2015).
+- Title: Does Monitoring Goal Progress Promote Goal Attainment? A Meta-Analysis of the Experimental Evidence.
+- Publication: Psychological Bulletin, 142(2), 198-229.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1037/bul0000025); [inspected APA PDF](https://www.apa.org/pubs/journals/releases/bul-bul0000025.pdf).
+- Evidence quality: experimental synthesis with heterogeneity; not a Kaizora logging trial.
+- Relevant findings: progress-monitoring interventions supported goal attainment on average.
+- Effect sizes: abstract goal-attainment d+ = .40, 95% CI [.32,.48]; distinct from the larger effect on monitoring frequency itself.
+- Limitations: public-reporting moderators do not override privacy; no guarantee for I18.
+- Licensing or reproduction permissions: APA copyright; no material reproduction authorised.
+- Proposed application in Kaizora: voluntary private reflection only.
+- Verification status: PDF metadata/abstract and selected result text inspected; DOI/HTML access failures recorded; full appraisal pending.
+
+### S26: Albulescu et al. (2022)
+
+- Research topic: R04; rest/recovery.
+- Scientific framework or instrument: experimental/quasi-experimental micro-break meta-analysis; E2.
+- Authors and publication year: Patricia Albulescu, Irina Macsinga, Andrei Rusu, Coralia Sulea, Alexandra Bodnaru and Bogdan Tudor Tulbure (2022).
+- Title: "Give Me a Break!" A Systematic Review and Meta-Analysis on the Efficacy of Micro-Breaks for Increasing Well-Being and Performance.
+- Publication: PLOS ONE, 17(8), e0272460.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1371/journal.pone.0272460); [inspected publisher](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272460).
+- Evidence quality: 22 samples, N = 2335; wellbeing/performance, not procrastination therapy.
+- Relevant findings: wellbeing benefits; overall performance result not significant.
+- Effect sizes: abstract reports vigor d = .36, fatigue reduction d = .35; performance d = .16, p = .116. Different outcomes, not one effectiveness score.
+- Limitations: tasks/settings heterogeneous; necessary rest need not improve measured performance to be legitimate.
+- Licensing or reproduction permissions: article CC BY; third-party materials separate.
+- Proposed application in Kaizora: optional recovery; no performance promise.
+- Verification status: publisher metadata, abstract and selected design context inspected after DOI failure; full appraisal pending.
+
+### S27: Lally et al. (2010)
+
+- Research topic: R04; contextual cues.
+- Scientific framework or instrument: repeated real-world habit observations/modelling; E3.
+- Authors and publication year: Phillippa Lally, Cornelia H. M. van Jaarsveld, Henry W. W. Potts and Jane Wardle (2010 issue; online 16 July 2009).
+- Title: How Are Habits Formed: Modelling Habit Formation in the Real World.
+- Publication: European Journal of Social Psychology, 40(6), 998-1009.
+- DOI or reliable source URL: [supplied DOI / inspected publisher](https://doi.org/10.1002/ejsp.674).
+- Evidence quality: naturalistic repetition/automaticity study, not a procrastination intervention RCT.
+- Relevant findings: consistency and automaticity related, with substantial individual variation.
+- Effect sizes: no standardised intervention effect verified; modelled times are not a scientific completion deadline.
+- Limitations: no universal 21-day/66-day promise; not proof of I16 procrastination efficacy.
+- Licensing or reproduction permissions: publisher copyright; questionnaire/material reuse unresolved.
+- Proposed application in Kaizora: user-chosen stable cue, no punitive streak.
+- Verification status: publisher metadata/abstract inspected; issue/online year distinction recorded; full appraisal pending.
+
+### S28: Rozental et al. (2015)
+
+- Research topic: R04; internet CBT package.
+- Scientific framework or instrument: guided/unguided treatment versus waitlist RCT; E1 programme evidence.
+- Authors and publication year: Alexander Rozental, Erik Forsell, Andreas Svensson, Gerhard Andersson and Per Carlbring (2015).
+- Title: Internet-Based Cognitive-Behavior Therapy for Procrastination: A Randomized Controlled Trial.
+- Publication: Journal of Consulting and Clinical Psychology, 83(4), 808-824.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1037/ccp0000023); [NLM indexed abstract](https://pubmed.ncbi.nlm.nih.gov/25939016/); [inspected institutional record](https://research.ulusofona.pt/pt/publications/internet-based-cognitive-behavior-therapy-for-procrastination-a-r/).
+- Evidence quality: N = 150, randomised; whole programme.
+- Relevant findings: guided and unguided packages outperformed waitlist; neither treatment condition shown superior.
+- Effect sizes: IPS between-group Cohen d = .81 [.40,1.22] guided and .69 [.29,1.09] unguided versus waitlist, as reported in abstract; not component estimates.
+- Limitations: package effects cannot establish I02/I03/I04 efficacy independently; population transfer unresolved.
+- Licensing or reproduction permissions: APA copyright; no manual/worksheet rights granted.
+- Proposed application in Kaizora: background only; original content required.
+- Verification status: institutional/NLM indexed metadata and abstract checked; direct DOI/HTML failed/challenged; full appraisal pending.
+
+### S29: Mutter et al. (2023), StudiCare
+
+- Research topic: R04; guided digital programme.
+- Scientific framework or instrument: digital-coach versus human-eCoach non-inferiority RCT; E1 programme comparison.
+- Authors and publication year: Agnes Mutter, A.-M. Küchler, A. R. Idrees, F. Kählke, Y. Terhorst and H. Baumeister (2023); full names/diacritics retained by publisher.
+- Title: StudiCare Procrastination - Randomized Controlled Non-Inferiority Trial of a Persuasive Design-Optimized Internet- and Mobile-Based Intervention with Digital Coach Targeting Procrastination in College Students.
+- Publication: BMC Psychology, 11, 273.
+- DOI or reliable source URL: [supplied DOI / inspected publisher](https://doi.org/10.1186/s40359-023-01312-1).
+- Evidence quality: active-comparator college-student trial, N = 233; not a no-treatment comparison.
+- Relevant findings: both groups improved; no significant primary group difference.
+- Effect sizes: abstract within-group d = -.43 to -.89; primary between-group d = -.03 to .08. Do not interchange these or infer non-inferiority solely from nonsignificance.
+- Limitations: completion and anxiety findings complicate blanket equivalence; no evidence for external AI APIs or exact Kaizora exercises.
+- Licensing or reproduction permissions: article CC BY 4.0, third-party exclusions apply; programme materials not cleared.
+- Proposed application in Kaizora: context for voluntary guidance, not a chatbot integration.
+- Verification status: metadata, abstract, selected results and licence checked; full margin/CI appraisal pending.
+
+### S30: Åsberg et al. (2024), Focus
+
+- Research topic: R04; null/conflicting intervention evidence.
+- Scientific framework or instrument: single-session screening/feedback/advice RCT; E1 includes null findings.
+- Authors and publication year: Katarina Åsberg, Marie Löf and Marcus Bendtsen (2024); corrects the corrupted supplied author label.
+- Title: Effects of a Single Session Low-Threshold Digital Intervention for Procrastination Behaviors among University Students (Focus): Findings from a Randomized Controlled Trial.
+- Publication: Internet Interventions, 36, 100741.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1016/j.invent.2024.100741); [inspected PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11016779/); [repository PDF](https://liu.diva-portal.org/smash/get/diva2%3A1864312/FULLTEXT01.pdf).
+- Evidence quality: Swedish-student RCT, N = 2209, substantial missing follow-up.
+- Relevant findings: a single-session digital intervention did not produce differential self-reported procrastination.
+- Effect sizes: no standardised estimate independently extracted; null conclusion is not an effect fixed at zero.
+- Limitations: baseline screening/reactivity and attrition; no generic claim that brief advice works or never works.
+- Licensing or reproduction permissions: CC BY article; no programme replication authorised here.
+- Proposed application in Kaizora: retain contrary evidence and uncertainty.
+- Verification status: metadata, abstract, selected limitations and licence inspected; no full-text critical appraisal.
+
+### S31: Zhou et al. (2026)
+
+- Research topic: R04; OPSI package and unresolved reporting.
+- Scientific framework or instrument: online self-help RCT; E1 programme evidence with verification caveat.
+- Authors and publication year: Ying Zhou, Zhuo An, Yubo Cao, Xiaoqian Liu and Hailei Peng (2026).
+- Title: Online Self-Help Intervention for Procrastination: A Randomized Controlled Trial.
+- Publication: Psychology, Health & Medicine; online 19 February 2026, indexed pages 1-19; final issue details not independently verified.
+- DOI or reliable source URL: [supplied DOI](https://doi.org/10.1080/13548506.2026.2632842); [inspected PubMed](https://pubmed.ncbi.nlm.nih.gov/41712281/).
+- Evidence quality: small Chinese-adult trial, N = 66; abstract only.
+- Relevant findings: abstract reports improved procrastination; not an isolated-technique test.
+- Effect sizes: IPS d = -1.43, 95% CI [-1.91,-.95] is explicitly within-group baseline/post change, not between-group efficacy. Stress d/CI reporting is inconsistent; see correction log.
+- Limitations: full methods, outcome details and reporting discrepancy unresolved; no clinical labels adopted from source wording.
+- Licensing or reproduction permissions: intended content/material rights not established.
+- Proposed application in Kaizora: cautious programme background; no personalised effect size.
+- Verification status: citation/abstract inspected at PubMed after publisher access failure; full appraisal/reporting clarification pending.
+
+### S32: Amarnath et al. (2025), GetStarted
+
+- Research topic: R04; distinct guided intervention candidate.
+- Scientific framework or instrument: guided GetStarted versus waitlist RCT; E1 programme evidence.
+- Authors and publication year: Arpana Amarnath et al. (2025); publisher includes Caring Universities Consortium.
+- Title: Effectiveness of a Guided Internet-Based Intervention in Reducing Procrastination among University Students - A Randomized Controlled Trial.
+- Publication: Internet Interventions, 42, 100878.
+- DOI or reliable source URL: [supplied PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12512977/); [inspected publisher](https://www.sciencedirect.com/science/article/pii/S221478292500079X); DOI 10.1016/j.invent.2025.100878.
+- Evidence quality: student RCT, N = 403; later follow-up intervention-only.
+- Relevant findings: post-test benefit; several secondary outcomes were not significant.
+- Effect sizes: post-test between-group Cohen d = .40; six-month change is not a concurrent between-group comparison.
+- Limitations: follow-up attrition and waitlist access after post-test; no technique-level or unguided Kaizora validation.
+- Licensing or reproduction permissions: publisher links a Creative Commons licence; exact subtype/programme reuse not cleared.
+- Proposed application in Kaizora: programme context only.
+- Verification status: publisher metadata, abstract, selected follow-up/method passages inspected after PMC challenge; distinct S32 identity verified.
+
+## R04 reuse notes and corrections to preliminary interpretations
+
+S01-S18 remain intact. Reuse S04 (psychological treatments), S06 (time management) and S07 (implementation intentions) rather than creating duplicates. Scoped recheck: S04 publisher abstract reports overall between-group g = .34, 95% CI [.11,.56], with substantial heterogeneity; this is not inconsistent by itself with S20 g = 1.18 because inclusion, delivery and comparator choices differ. No pooled comparison or claim of superiority across reviews is made. S06 supports considering time management with wellbeing, not an app-specific d. S07 publisher preview reports goal-attainment d = .65, not procrastination-treatment efficacy; original source scope remains recorded.
+
+Corrections/clarifications established in this task:
+
+- S30 supplied author text was corrupted; verified author is Katarina Åsberg. Exact published title and null result retained.
+- S22 uses 2014 issue year despite 2013 online/DOI date; S27 uses 2010 issue year despite 2009 online date; S25 uses 2016 issue year despite 2015 online date. These are date distinctions, not different studies.
+- S23 tests break patterns and related experiences, with null task-completion/effort findings. Do not call it evidence that any Pomodoro schedule improves completion.
+- S29 within-group improvements are not between-group effects; nonsignificance alone cannot establish non-inferiority. Margin/confidence-interval appraisal remains pending.
+- S31 abstract reports stress d = -1.06 with CI [-4.46,-2.33], which does not contain the estimate. The scale/contrast or transcription issue cannot be corrected from accessible abstract alone; retain it as unresolved and do not use it as a verified standardised stress effect. Registration wording also merits full-text checking. IPS d = -1.43 is within-group, not a personalised or between-group estimate.
+- S32 is distinct from StudiCare/Focus. Its six-month comparison is intervention-only with attrition, not a controlled long-term treatment effect. No positive secondary-effect claims are generalised from it.
+
+No invented values fill unverified effect-size fields. Programme, technique and exact Kaizora adaptation evidence remain separate; E1-E4 are descriptive coverage categories, not numerical ranks or certainty grades.
+
 ## T01: PWA external-app monitoring limitations (technical, not psychological evidence)
 
 - Source: MDN contributors, [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API) and [Idle Detection API](https://developer.mozilla.org/en-US/docs/Web/API/Idle_Detection_API), inspected 2026-12-23.
@@ -444,4 +687,4 @@ Checked 2026-12-23. No ID conflicts found. These are scoped source inspections, 
 
 Approved by the user for this R03 task: prioritise essential research. Remaining module-specific literature may be deferred to its relevant implementation stage; scientific evidence, permissions, privacy and implementation approvals remain mandatory before use. R05-R10 stay scientifically pending, not complete; scheduling deferral does not validate them.
 
-Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 literature/specification are drafted for review with open verification; R04 intervention mapping is the next major research task. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.
+Resolve intended instrument/translation rights, English/Malayalam applicability and privacy before relying on assessments. Unsupported instruments may be explicitly deferred without relabelling custom translations as validated. R01/R02 remain partial. R03 documentation review is approved with open scientific verification; R04 literature/specification are drafted pending user review and remaining verification. R05-R08 are the next proposed essential progress-measurement research group, subject to approval; R09/R10 remain deferred to relevant stages with evidence/permission/privacy/implementation gates intact. Daily/weekly cadences and KBIE count bands are product proposals, not scientific reliability thresholds. No paid services or external AI APIs.

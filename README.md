@@ -52,6 +52,7 @@ After that phase and user approval, Stage 1 covers the basic structure, responsi
 - [Scientific research register](RESEARCH.md)
 - [Assessment planning](ASSESSMENTS.md)
 - [Proposed behavioural engine specification](BEHAVIOURAL_ENGINE.md)
+- [Proposed intervention engine specification](INTERVENTION_ENGINE.md)
 - [Feature requirements and scope](FEATURES.md)
 - [Development agent rules](AGENTS.md)
 - [GitHub repository](https://github.com/basharkp/Kaizora)
