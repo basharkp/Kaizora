@@ -2,15 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="kaizora-release" content="2.0.1">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#246653">
+  <meta name="apple-mobile-web-app-title" content="Kaizora">
   <meta name="description" content="Kaizora application shell preview. Personal development tools are not yet implemented.">
   <title>Home · Kaizora</title>
   <link rel="icon" href="./assets/kaizora-mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="./css/tokens.css">
   <link rel="stylesheet" href="./css/base.css">
   <link rel="stylesheet" href="./css/shell.css">
   <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pwa.css">
   <script type="module" src="./js/app.js"></script>
 </head>
 <body>
@@ -32,7 +39,25 @@
     </header>
     <main id="main" tabindex="-1">
       <div id="view"></div>
-      <footer class="page-footer"><p id="temporary-preferences" data-text="settings.temporary">Language and appearance choices are temporary and reset on reload.</p><p data-text="shell.scope">Shell preview only. Personal records and offline installation are not yet available.</p><p class="translation-note" hidden data-text="settings.translationReview">Malayalam wording is provisional and awaiting review.</p></footer>
+      <section class="pwa-panel" aria-labelledby="pwa-title">
+        <h2 id="pwa-title" data-text="pwa.title">Install and offline access</h2>
+        <p id="pwa-status" role="status" aria-live="polite" data-text="pwa.checking">Offline access is not verified. Connect and wait for the first download. If this page does not finish loading, reconnect and reopen it.</p>
+        <p id="pwa-update" role="status" aria-live="polite" aria-atomic="true"></p>
+        <p id="pwa-install-state" role="status" aria-live="polite" aria-atomic="true" data-text="pwa.browser">Installation may not be offered by your browser. You can continue using this website.</p>
+        <div class="pwa-actions">
+          <button id="pwa-install" type="button" hidden data-text="pwa.install">Install Kaizora</button>
+          <button id="pwa-retry" type="button" disabled data-text="pwa.retry">Check / repair offline access</button>
+        </div>
+        <details id="pwa-help">
+          <summary data-text="pwa.help">Installation and recovery help</summary>
+          <p data-text="pwa.android">Android / desktop: use Install Kaizora when offered, or your browser menu → Install app / Add to Home screen. Menu wording varies.</p>
+          <p data-text="pwa.apple">iPhone / iPad: open in Safari, use Share → Add to Home Screen, and enable Open as Web App if offered.</p>
+          <p data-text="pwa.recovery">If offline access fails, reconnect and open Kaizora. Use Check / repair offline access. If an update is ready, close every Kaizora tab and installed window, then reopen. Never clear site data to update.</p>
+          <p data-text="pwa.limits">Offline access needs a successful first download. Browsers can remove cached files or restrict storage. Installation does not guarantee permanent offline access or sync between browsers/devices.</p>
+        </details>
+        <p class="pwa-release" id="pwa-release"></p>
+      </section>
+      <footer class="page-footer"><p id="temporary-preferences" data-text="settings.temporary">Language and appearance choices are temporary and reset on reload.</p><p data-text="shell.scope">Application shell only. Installation and offline access depend on browser support and a complete download. Personal records and module features are not yet available.</p><p class="translation-note" hidden data-text="settings.translationReview">Malayalam wording is provisional and awaiting review.</p></footer>
     </main>
   </div>
   <div class="mobile-navigation">

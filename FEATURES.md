@@ -1,13 +1,13 @@
 # Kaizora Feature Requirements Register
 
-Status: Stage 1 shell implemented locally for review; F01 remains incomplete pending publication, Malayalam review and required user phone confirmation. Functional modules and scientific capabilities remain unimplemented. Original scope is retained. Adult, bilingual, modular and local-analysis requirements are approved; proposed features retain evidence/permission and implementation gates.
+Status: Stage 1 shell/publication and user-confirmed phone acceptance complete; unconfirmed Malayalam linguistic review and browser-specific limits retained. F02 Stage 2 implemented locally for review/validation, not deployed or complete. Functional modules and scientific capabilities remain unimplemented. Original scope is retained. Adult, bilingual, modular and local-analysis requirements are approved; proposed features retain evidence/permission and implementation gates.
 
 ## Scope and status
 
 - Essential: original approved roadmap requirements; implementation plans and approval still apply.
 - Proposed: new scientific capabilities, pending research, requirements and user approval.
 - Optional: exercise tracking; implement only if requested and scoped.
-- Development status, scope and evidence status are separate. F01 has a local shell for review; other entries remain not started. Stage 1 accessibility checks do not complete F13's later release review.
+- Development status, scope and evidence status are separate. F01 shell/publication/phone acceptance is confirmed, with remaining linguistic/browser limits explicit; F02 is implemented locally awaiting Stage 2 validation/publication/phone acceptance; other entries remain not started. Stage 1 accessibility checks do not complete F13's later release review.
 - Firebase remains a future roadmap item requiring separate approval, described as optional future sync in README.md. It is not required for local use. TMDB also retains its separate approval and security/free-tier gate.
 
 ## Approved assessment requirements (2026-12-23)
@@ -28,7 +28,7 @@ Evidence findings and unresolved rights are recorded separately in [RESEARCH.md]
 Approved delivery requirement: one plain HTML/CSS/JavaScript codebase and one deployment serving a responsive website and installable PWA in supporting browsers. Mobile-first with useful tablet/desktop layouts; installation and assessment are not prerequisites to website use. Preserve English/Malayalam support and the completely free, local-first architecture. No cross-device data-sync promise before separately approved Stage 12 Firebase. Browser/standalone storage continuity needs platform testing, not assumption. Existing stage numbers and original requirements/publication gates are retained; the exit review clarifies Stage 1 foundation scope and progressive allocation.
 ## Approved feature-to-stage allocation
 
-Planning allocation approved through the essential-research exit review. F01's shell has subsequently received separate implementation approval and is implemented locally for review; its publication/completion gates remain pending. Other application features are still Not started / not yet implemented; allocation is not permission to build. Lightweight Version 1 portions do not mark a whole scientific feature complete. Existing stage numbers and all original requirements remain; follow dependencies rather than requiring unrelated integrations to finish in numerical order.
+Planning allocation approved through the essential-research exit review. F01's shell received separate approval and its publication/user phone acceptance is confirmed, retaining language/browser gaps. F02 has separately approved Stage 2 code locally for review; its deployment/phone completion gates remain pending. Other application features remain Not started / not yet implemented; allocation is not permission to build. Lightweight Version 1 portions do not mark a whole scientific feature complete. Existing stage numbers and all original requirements remain; follow dependencies rather than requiring unrelated integrations to finish in numerical order.
 
 | Feature ID | Existing stage / future version | Scope and dependency gate |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Required data below describes the relevant activated capability, not a universal
 - Required data: In-memory view/language state and static module/text/status definitions only; no personal records, assessment or persistent user-data architecture in Stage 1. Concrete layout/token values and file plan belong to its separately approved implementation plan.
 - Dependencies: Stage 0 complete; essential-research exit/allocation documented; separate Stage 1 implementation-plan approval and separate end-stage Pages publication approval. Instrument permissions are not a shell dependency.
 - Acceptance criteria: PLAN.md Stage 1 foundation/navigation/language/component/token/placeholder checks pass; no horizontal overflow; keyboard/focus and browser history/reload work; repository-relative assets load on deployment; user confirms deployed phone tests and reviews Malayalam shell copy. Shared criteria also apply.
-- Development status: Stage 1 shell implemented locally for review (2026-12-23); not complete. Publication, Malayalam copy review and required user-confirmed deployed phone tests remain pending. No functional module implemented.
+- Development status: delivered Stage 1 shell/publication/user-confirmed deployed phone acceptance complete (2026-12-24). Malayalam linguistic approval and untested-browser/assistive-technology limits remain open, not silently declared passed. Low non-blocking wrapped-arrow and missing-English-fallback-notice edge cases retained in PLAN.md. No functional module implemented.
 
 ### F02: PWA installation, offline use and safe updates
 
@@ -98,7 +98,7 @@ Required data below describes the relevant activated capability, not a universal
 - Required data: Cache metadata; never expose private records as public assets.
 - Dependencies: Stage 2; basic deployment and agreed update approach.
 - Acceptance criteria: Supported installation works; cached app opens offline; updates preserve records; browser limitations documented. Shared criteria also apply.
-- Development status: Not started.
+- Development status: Stage 2 implemented locally under separate approval; validation/review results in PLAN.md. Not deployed or complete; supported native phone installation, actual Stage 2 deployed-byte verification and required user phone confirmation remain pending. No personal-data storage or module functionality.
 
 ### F03: Local storage and export/import backups
 

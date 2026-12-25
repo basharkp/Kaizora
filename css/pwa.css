@@ -1,0 +1,11 @@
+.pwa-panel { margin-top: var(--space-8); padding: var(--space-4); border: 1px solid var(--color-control-border); border-radius: var(--radius-card); background: var(--color-surface); max-width: var(--reading-max); }
+.pwa-panel h2 { font-size: 1.125rem; }
+.pwa-panel p, .pwa-panel details { margin-top: var(--space-3); }
+.pwa-panel p { color: var(--color-text-muted); font-size: var(--text-small); }
+.pwa-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
+.pwa-actions button { padding: var(--space-3) var(--space-4); max-width: 100%; border: 1px solid var(--color-control-border); border-radius: var(--radius-control); background: var(--color-surface-muted); text-align: start; }
+.pwa-actions button:disabled { cursor: wait; border-style: dashed; }
+.pwa-panel summary { cursor: pointer; min-height: var(--target-min); padding-block: var(--space-3); }
+.pwa-panel #pwa-update { padding: var(--space-3); border-left: 3px solid var(--color-accent); color: var(--color-text); }
+.pwa-panel #pwa-update:empty { margin: 0; padding: 0; border: 0; }
+.pwa-release { overflow-wrap: anywhere; }

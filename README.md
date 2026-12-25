@@ -40,11 +40,11 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 
 ## Current development status
 
-Stage 0 (documentation, Git setup and repository preparation) remains complete. The repository is published on GitHub on main. The Stage 1 application shell is implemented locally for review, with seven views, bilingual navigation and temporary appearance/language controls. Functional modules, questionnaires and scientific scoring have not been implemented. Stage 1 is not complete; publication, Malayalam review and required user phone confirmation remain pending.
+Stage 0 remains complete. Stage 1’s seven-view bilingual shell is published at https://basharkp.github.io/Kaizora/ and the user has confirmed successful Stage 1 phone tests. Malayalam linguistic sign-off and documented browser/assistive-technology gaps remain open. Functional modules, questionnaires, scientific scoring and personal records remain unimplemented. Stage 2 PWA/security work is implemented locally for review; it is not deployed or complete and still requires separately approved publication and confirmed Stage 2 phone tests.
 
 The essential-research exit review and feature-to-stage allocation are documented; preliminary planning is sufficient to prepare the basic Stage 1 implementation plan. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched; R03/R04 documentation reviews are approved with scientific verification open; R05-R08 documentation review is approved with remaining scientific verification and permission gaps retained; R09/R10 are deferred to relevant stages. Scientific details and instrument permissions remain unresolved; closing preliminary planning does not establish scientific completion or app validity. Affected instruments remain blocked independently of the basic shell.
 
-The user approved the Stage 1 implementation plan. The local shell has responsive mobile/tablet/desktop layouts, reusable semantic patterns/design tokens, English/Malayalam dictionaries and hash navigation. Every unfinished module is labelled not yet implemented. Initial GitHub Pages deployment still requires separate publication approval. PWA installation, offline caching and update handling remain in Stage 2. No Pages configuration changes, deployment, dependencies or service integrations were added.
+The shell retains responsive mobile/tablet/desktop layouts, semantic patterns/design tokens, English/Malayalam dictionaries and hash navigation. Every unfinished module stays labelled not yet implemented. Approved Stage 2 adds supported installation, offline caching, safe waiting updates, recovery and restrictive CSP, using the same source/deployment architecture. No dependencies, paid services, analytics, integrations, persistent settings or personal-data storage have been added.
 
 ## Local Version 1 and progressive integration
 
@@ -54,7 +54,7 @@ Optional original non-scored reflection, user-selected support choices, simple s
 
 TMDB (Stage 7) and Firebase (Stage 12) remain planned, separately gated extensions; they need not block independent local modules or Stage 13 release checks. Validated assessments/reassessment, task-opportunity metrics, detailed delay analytics, advanced experiments, predictive analytics, unnecessary gamification and the optional Discovery Centre remain deferred or independently blocked. Exercise remains optional. No original requirement is removed.
 
-Next: review the local shell, screenshots and test findings in PLAN.md; review Malayalam copy and agree publication separately. No commit, push or deployment was performed.
+Next: review Stage 2 changes, screenshots and actual/pending results in PLAN.md. Stage 2 publication requires separate approval; no commit, push or deployment was performed during this task. Stage 3 has not started.
 
 ## Local preview and review
 
@@ -70,13 +70,14 @@ Language and appearance choices are temporary, kept only in memory and reset on 
 
 Review all seven views, More navigation, both languages and System/Light/Dark. On desktop, use Tab/Shift+Tab, Enter and Escape and try native browser zoom at 200%. Resize to 320, 390, 768 and 1280 CSS pixels. Malayalam wording is provisional. Local screenshots and temporary verification scripts are in ignored private/stage1-review/; they are not application assets or intended commit content.
 
-Once the shell is loaded, navigation and preference controls can work without network access. Opening or reloading it offline is not supported by Stage 1; normal browser caching is not an offline guarantee. Installation, service workers and safe updates belong to Stage 2.
+Stage 2 local code caches a complete public shell, including both languages, under the exact application scope. The first download says the copy is saved; reopening under a matching controlling worker verifies offline readiness. After caching, cold offline reopening/reload and shell controls are supported while those files remain available. Browsers may evict caches. Reconnect and use Check / repair offline access; an independent bilingual recovery screen handles missing caches. A replacement waits for every Kaizora tab/window to close. Updates never clear personal storage. See [the release and recovery procedure](RELEASE.md). The live Stage 1 deployment does not gain these features until Stage 2 is separately published.
 
-After separately approved publication, phone checks are: open the approved repository URL; visit every view including all More destinations; switch English/Malayalam and inspect text/touch targets; test appearance choices; rotate and enlarge text/zoom where supported; reload a module and test back/forward; test loaded-page controls offline; confirm results and report clipping or incorrect wording. Publication and those phone confirmations are still pending.
+For Stage 2 phone checks after separately approved publication: open the repository URL online, wait for caching, close all Kaizora tabs/windows and reopen to verify readiness; install through the supported browser flow; close everything, enable airplane mode and cold-launch/reload; test all seven views, both languages, themes, rotation/enlarged text and back/forward. Reconnect and verify repair/check behaviour. After an approved update, keep two windows open, verify the old version continues without forced reload, then close all and reopen to apply it. Confirm phone/browser versions and results. Stage 1 phone acceptance is already confirmed; these new Stage 2 checks remain pending. Low-priority Stage 1 wrapped-card-arrow and missing-English-fallback-notice-key edge observations remain deferred, along with linguistic/browser limits.
 
 ## Project documents
 
 - [Roadmap and development history](PLAN.md)
+- [Release checksums, updates, recovery and CSP limits](RELEASE.md)
 - [Scientific research register](RESEARCH.md)
 - [Assessment planning](ASSESSMENTS.md)
 - [Proposed behavioural engine specification](BEHAVIOURAL_ENGINE.md)
