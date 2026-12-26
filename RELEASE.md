@@ -3,7 +3,46 @@
 Applies equally to Codex and Antigravity. Read AGENTS.md and PLAN.md, check Git,
 obtain the scoped implementation approval, and allow only one coding agent to
 edit. A release number is an application-file version, not a data-schema version.
-No record migrations or Stage 3 storage are implemented here.
+Stage 3 slice 1 provides initial IndexedDB meta/preferences and shell settings;
+database/preferences, export and validation/preview local results are accepted.
+Unpublished 2.0.6 corrects the independent audit's guarded-export, singleton
+integrity, disabled styling, outcome copy, no-op/headroom and first-error findings
+while preserving checked atomic restoration. No
+personal records; initial schema creation remains the only production upgrade step. See STORAGE.md and actual/pending PLAN.md checks.
+
+## Current acceptance and Stage 3 boundary (2026-12-25)
+
+The user confirms all nine Stage 2 phone tests passed (9/9, user-reported).
+This documentation does not independently establish deployment version/date,
+live byte/MIME verification, individual device/browser coverage or actual
+screen-reader speech. Real live-to-live update verification remains pending,
+including browser/installed-window waiting, activation and record preservation.
+Retain all other unverified/environmental/linguistic checks in PLAN.md; Stage 2
+is not declared fully complete.
+
+Stage 3 architecture and database/preferences slice are approved in
+[STORAGE.md](STORAGE.md). Slice 1 local results are accepted and the export-only
+slice's local results are accepted, as are validation/preview slice 3 results.
+Atomic restoration plus audit corrections are locally implemented as 2.0.6 for review; Stage 3 remains
+incomplete pending user review/device and other recorded gates.
+Continue the existing GitHub Pages deployment using
+preferences and isolated synthetic test data only. No hosting/provider change,
+paid service, new dependency, sensitive collection or automatic publication.
+A dedicated hosting/privacy decision is mandatory before sensitive records.
+
+For later approved storage releases, compare canonical synthetic IndexedDB
+snapshots before/after complete and rejected updates, cache repair and recovery.
+Shell readiness verifies shell files, not record persistence or backup validity.
+Keep database and application versions separate; application startup owns reviewed
+database upgrades. Worker install/activation/cache repair must never read, migrate
+or delete private records. No skipWaiting, clients.claim, forced reload or broad
+storage cleanup. A code rollback does not authorise a database downgrade: older
+code must refuse incompatible writes and retain data. Database recovery follows
+validated preview and confirmed atomic restoration, never Clear site data.
+Local synthetic slice-1 tests now cover complete/rejected/waiting updates,
+cache repair and unrelated-storage preservation, plus restart/offline preference
+persistence. Exact results and limits are in PLAN.md; this is not a live-to-live
+or installed-device result, backup validation or a future migration guarantee.
 
 ## Prepare and verify a release
 
@@ -12,12 +51,16 @@ No record migrations or Stage 3 storage are implemented here.
 2. Choose a new numeric `major.minor.patch` version, greater than every published
    version. Never reuse a published version, including when reverting code.
    Reverting needs a new, higher release number. The first Stage 2 draft was
-   `2.0.0`; the approved corrective draft is `2.0.1`. Later stages do not have
-   to change the major number.
+   `2.0.0`; its corrective release is `2.0.1`. The unpublished Stage 3
+   preferences candidate was `2.0.2`; the export-only candidate was `2.0.3`;
+   the validation/preview candidate was `2.0.4`; restoration was `2.0.5`;
+   the audit-correction candidate is `2.0.6`. Read-only public-worker lookup on 2026-12-26 returned `2.0.1`;
+   full live verification remains pending.
+   Later stages need not change the major number.
 3. From the repository root, run:
 
    ```powershell
-   python tools/release.py --write 2.0.1
+   python tools/release.py --write 2.0.6
    python tools/release.py --check
    ```
 
@@ -62,7 +105,7 @@ python tools/release.py --verify-url https://basharkp.github.io/Kaizora/
 ```
 
 This first checks local metadata, hashes, manifest paths and icon headers/dimensions,
-then compares all 25 shell resources and sw.js itself with the
+then compares all 30 current candidate shell resources and sw.js itself with the
 published responses. It requires HTTP 200, no redirect, matching bytes and the
 same Content-Type rules as the worker, including the worker script itself;
 compression transfer details do not authorise changing the decoded asset bytes.
@@ -90,8 +133,47 @@ If verification fails, retain the previous working release, investigate and retr
 after Pages/CDN propagation. Do not mark deployment validation passed. A worker
 also rejects missing, redirected, wrong-type or checksum-mismatched shell files.
 The existing Stage 1 publication was independently verified to preserve all 17
-original file bytes. Stage 2 live-byte verification remains pending until its
-separately approved publication; local tests cannot establish that future result.
+original file bytes. Stage 2 live-byte/MIME verification remains unverified in
+this documentation unless separately evidenced; 9/9 phone confirmation and local
+tests do not establish it. No publication or live verification is performed here.
+
+During slice 1, a read-only public sw.js lookup returned HTTP 200 and release
+2.0.1 to select the new unpublished version; the export slice repeats that lookup
+with the same result. Neither lookup verifies all live bytes or MIME types.
+The current candidate inventory/local prefix verification covers 30 assets plus
+the worker (31 files); it never uploads data or deploys the app.
+
+Export release checks must also exercise prepare/real synthetic download offline,
+read-only snapshot integrity, generation time, local/other-tab stale detection,
+missed-hint download verification, rapid clicks and URL retirement, storage/file
+failures and denied downloads. Confirm exported JSON excludes internal metadata
+and debugging/device information. Use ignored private profiles/download directories
+and prove generated files are untracked/ignored; never put actual personal backups
+in the repository or shell cache. Export never changes stored records. Existing
+waiting activation/checksums/cache repair/CSP logic must remain intact. Local
+export testing does not pass future import/restore or native-device/live checks.
+
+Restoration release checks additionally cover default preservation, unchecked acknowledgement,
+separate exact final review, immutable/single-use proposal binding, transaction-time
+identity/mutation/full-record checks, equal-revision conflict refusal, empty/no-op
+imports, practical integer headroom, aborted/partial/quota/unavailable writes,
+commit-only messages, guarded refresh/recovery, concurrent tabs, repeated clicks,
+subsequent saves and actual exported JSON. Compare complete canonical snapshots
+after restore across restart, offline use, rejected/complete updates and cache
+repair. Never upload fixtures or log imported contents. Local evidence cannot
+complete physical-phone, native dialog/assistive technology or real live-to-live
+checks; the prior 120.9 ms emulated validation delay remains a phone-testing item.
+
+Audit-correction checks must preserve original independent evidence and compare
+2.0.5 reproductions with 2.0.6 retests in separate contexts. Exercise prepare and
+download checks already pending when guarded recovery starts, zero factory opens,
+wrong/extra singleton rows across all transaction paths, disabled contrast/native
+keys, truthful quota/abort/conflict/unknown outcomes, no-ops above write ceilings,
+first-error preservation and native trusted Enter Review/Cancel/Confirm. Run the
+corrected 33-case fuzz suite (27 escaped characters fit 164 raw token characters;
+1e0 is numeric 1), complete unit/browser regressions and verify original evidence
+hashes. Preserve numeric JSON semantics, safe bilingual text metadata, intentional
+pre-JavaScript fallback, and environmental/clean-device/privacy gates.
 
 For local byte verification, substitute the local repository-prefix URL:
 

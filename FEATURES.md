@@ -1,13 +1,13 @@
 # Kaizora Feature Requirements Register
 
-Status: Stage 1 shell/publication and user-confirmed phone acceptance complete; unconfirmed Malayalam linguistic review and browser-specific limits retained. F02 Stage 2 implemented locally for review/validation, not deployed or complete. Functional modules and scientific capabilities remain unimplemented. Original scope is retained. Adult, bilingual, modular and local-analysis requirements are approved; proposed features retain evidence/permission and implementation gates.
+Status (2026-12-26): Stage 1 shell/publication and user-confirmed phone acceptance complete; unconfirmed Malayalam linguistic review and browser-specific limits retained. F02 has user-confirmed 9/9 Stage 2 phone tests, with real live-to-live updates and other unverified checks retained in PLAN.md. F03 database/preferences/export/validation local results accepted; approved atomic restoration/audit corrections locally implemented as unpublished 2.0.6 for review, with device/phone acceptance pending. Functional/scientific modules remain unimplemented; Stage 3 incomplete. Original scope, scientific/permission and implementation gates remain intact.
 
 ## Scope and status
 
 - Essential: original approved roadmap requirements; implementation plans and approval still apply.
 - Proposed: new scientific capabilities, pending research, requirements and user approval.
 - Optional: exercise tracking; implement only if requested and scoped.
-- Development status, scope and evidence status are separate. F01 shell/publication/phone acceptance is confirmed, with remaining linguistic/browser limits explicit; F02 is implemented locally awaiting Stage 2 validation/publication/phone acceptance; other entries remain not started. Stage 1 accessibility checks do not complete F13's later release review.
+- Development status, scope and evidence status are separate. F01 shell/publication/phone acceptance is confirmed, with remaining linguistic/browser limits explicit; F02 has 9/9 user-confirmed phone tests but outstanding verification; F03 has locally implemented settings/export/validation/preview/atomic preferences restoration, with review/phone/privacy gates open; other entries remain not started. Stage 1 accessibility checks do not complete F13's later release review.
 - Firebase remains a future roadmap item requiring separate approval, described as optional future sync in README.md. It is not required for local use. TMDB also retains its separate approval and security/free-tier gate.
 
 ## Approved assessment requirements (2026-12-23)
@@ -28,7 +28,7 @@ Evidence findings and unresolved rights are recorded separately in [RESEARCH.md]
 Approved delivery requirement: one plain HTML/CSS/JavaScript codebase and one deployment serving a responsive website and installable PWA in supporting browsers. Mobile-first with useful tablet/desktop layouts; installation and assessment are not prerequisites to website use. Preserve English/Malayalam support and the completely free, local-first architecture. No cross-device data-sync promise before separately approved Stage 12 Firebase. Browser/standalone storage continuity needs platform testing, not assumption. Existing stage numbers and original requirements/publication gates are retained; the exit review clarifies Stage 1 foundation scope and progressive allocation.
 ## Approved feature-to-stage allocation
 
-Planning allocation approved through the essential-research exit review. F01's shell received separate approval and its publication/user phone acceptance is confirmed, retaining language/browser gaps. F02 has separately approved Stage 2 code locally for review; its deployment/phone completion gates remain pending. Other application features remain Not started / not yet implemented; allocation is not permission to build. Lightweight Version 1 portions do not mark a whole scientific feature complete. Existing stage numbers and all original requirements remain; follow dependencies rather than requiring unrelated integrations to finish in numerical order.
+Planning allocation approved through the essential-research exit review. F01 shell/publication/phone acceptance is confirmed, retaining language/browser gaps. F02 phone acceptance is user-confirmed 9/9; pending live-to-live and other verification remain explicit. F03's settings/export/validation slices have accepted local results; approved atomic restoration/audit corrections are locally implemented as unpublished 2.0.6 for review. Phone/privacy/live gates remain open; no later feature is authorised. Other application features remain Not started / not yet implemented; allocation is not permission to build. Lightweight Version 1 portions do not mark a whole scientific feature complete. Existing stage numbers and all original requirements remain; follow dependencies rather than requiring unrelated integrations to finish in numerical order.
 
 | Feature ID | Existing stage / future version | Scope and dependency gate |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ Required data below describes the relevant activated capability, not a universal
 - Required data: Cache metadata; never expose private records as public assets.
 - Dependencies: Stage 2; basic deployment and agreed update approach.
 - Acceptance criteria: Supported installation works; cached app opens offline; updates preserve records; browser limitations documented. Shared criteria also apply.
-- Development status: Stage 2 implemented locally under separate approval; validation/review results in PLAN.md. Not deployed or complete; supported native phone installation, actual Stage 2 deployed-byte verification and required user phone confirmation remain pending. No personal-data storage or module functionality.
+- Development status: Stage 2 code implemented under separate approval; user confirms all nine phone tests passed (2026-12-25). Real live-to-live updates, undocumented independent live-byte/MIME checks and all other unverified items remain open in PLAN.md; not fully complete. No new deployment or browser coverage is inferred from this documentation. No personal-data storage or functional module.
 
 ### F03: Local storage and export/import backups
 
@@ -106,12 +106,12 @@ Required data below describes the relevant activated capability, not a universal
 - Scope: Essential original roadmap; separate integration gates retained.
 - Purpose: Preserve and recover records.
 - User problem addressed: Local records need persistence and recovery.
-- Proposed functionality: Storage architecture, versioning, migrations, export and validated import.
+- Proposed functionality: Approved small IndexedDB architecture in STORAGE.md, starting with meta/preferences only, independent versioning, reviewed migrations, consistent export, bounded validation/read-only preview and explicitly confirmed transactional restoration. No silent overwrite of newer records and no success before commit; preserve PWA update/cache-repair safeguards.
 - Scientific basis, where applicable: Engineering scope; no psychological measurement.
-- Required data: Approved module records and schema metadata; private backup files.
-- Dependencies: Stage 3; approved data model.
+- Required data: Stage 3 shell language/appearance preferences and minimal schema metadata; isolated synthetic fixtures only. Future owning modules add approved schemas later; actual private backups/personal records never enter the repository.
+- Dependencies: Stage 3 approved architecture and separate coding-slice approvals. Existing GitHub Pages retained, no provider/paid-service change; dedicated hosting/privacy decision is mandatory before sensitive record collection. Backups/recovery required before important-record reliance.
 - Acceptance criteria: Reload/offline persistence; backup round-trip; invalid imports preserve data; safe migrations; destructive replacement requires confirmation. Shared criteria also apply.
-- Development status: Not started.
+- Development status: Architecture and database/preferences/export/validation local results accepted. Approved atomic restoration with independent-audit corrections locally implemented as unpublished 2.0.6 (2026-12-26): exact review, preserve-by-default choice, explicit replacement acknowledgements, immutable single-use proposal, checked atomic writes and guarded refresh/recovery. Actual reviews/tests in PLAN.md; user review and required phone/device/privacy checks pending. No personal records or production migrations beyond initial schema creation. Stage 3 incomplete; no Stage 4 authority.
 
 ### F04: Tasks and Today top 3
 

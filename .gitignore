@@ -22,6 +22,11 @@ exports/
 backups/
 *.backup.json
 
+# Generated Python artifacts.
+__pycache__/
+*.pyc
+*.pyo
+
 # Temporary files and logs.
 *.log
 *.tmp

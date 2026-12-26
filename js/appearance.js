@@ -6,12 +6,18 @@ function apply() {
   document.querySelector('meta[name="theme-color"]').content = document.documentElement.dataset.theme === 'dark' ? '#121a18' : '#246653';
 }
 
-export function initAppearance() {
+export function setAppearance(value) {
+  preference = ['system', 'light', 'dark'].includes(value) ? value : 'system';
+  document.querySelector('#appearance').value = preference;
+  apply();
+}
+
+export function initAppearance(onChange) {
   const control = document.querySelector('#appearance');
   control.value = preference;
   control.addEventListener('change', () => {
-    preference = ['system', 'light', 'dark'].includes(control.value) ? control.value : 'system';
-    apply();
+    setAppearance(control.value);
+    onChange(preference);
   });
   system.addEventListener('change', apply);
   apply();

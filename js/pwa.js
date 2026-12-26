@@ -1,7 +1,7 @@
 import { text, translateElement } from './i18n.js';
 
 // Stamped with index.html and sw.js by tools/release.py. No persistent settings.
-const APP_RELEASE = '2.0.1';
+const APP_RELEASE = '2.0.6';
 const base = new URL('../', import.meta.url);
 let registration;
 let prompt;

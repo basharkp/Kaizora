@@ -2,7 +2,7 @@
 
 // Generated release inventory only; worker logic below is maintained by hand.
 // BEGIN RELEASE
-const RELEASE = '2.0.1';
+const RELEASE = '2.0.6';
 const ASSETS = {
   "assets/icons/apple-touch-icon.png": "553210691eb226aa655c6d1e07457c47f956c2171f1765b9c6b4f97ed220328f",
   "assets/icons/icon-192.png": "16f65ae027beca8af826063afe479c2c3baf1f622f109926b186fa47c5ba9b0f",
@@ -11,19 +11,24 @@ const ASSETS = {
   "assets/icons/maskable-512.png": "53bbb596da39a3bcfd04c144c8f0eaefd9b6f12bd8fc595a850dad05ad084bee",
   "assets/kaizora-mark.svg": "fefc4fd0b12b15bd2e4f210fe214a6629f278c869990b2ddd3c0005abaef6fe5",
   "css/base.css": "8949a203c0f06cdc6ebdae0d888e8453820f0039af962dd09da334542066b5d7",
-  "css/components.css": "e45e1f46fdd1b1555f05e3cb239802017b4fab52fb438d5ba10ee09428fc46f9",
+  "css/components.css": "3c8d7d20eb8e8be2e83e95d5a02c67cee1ced36dc2cabdc27f683b27539d6151",
   "css/pwa.css": "2b36d96547ad0e398ade9409aeda6dd36be5ba96018f64f480419c136d222fa0",
   "css/shell.css": "00ad7f676886d2e58fc3fa5808f6902b231a3cde759d6cf6b818d5e845452e25",
   "css/tokens.css": "8f58c1c1fc73140b05d69819adfd8d623b7e68f5d7a60ec8ffa7b678a64c8f6b",
-  "index.html": "6f282015c4c4620fb60b470b690946b17109580ef6491efcd21a7ef938d51dc2",
-  "js/app.js": "388aef51efb4232206e0794d0f1f85c6e6046d2a9a8f67adc33caafe05c3a7d2",
-  "js/appearance.js": "650991e118b320fefe878412c523c3787ccecb5f32bb5dcd53eda7c2e3937299",
+  "index.html": "8dcb5c533fdaae4c881c27c97a16088d1b1e81eee45267ad1e041bd8f42d8307",
+  "js/app.js": "498b406201299ba00953414526ae73751a8f8b599a400727e0b95fb550347f63",
+  "js/appearance.js": "317f32c6c1ca9318b75fc661728dce209e7b5ca90761f74f15bd90d250d262fb",
+  "js/data/backup.js": "adaf16ae601577591ec1ac5e65fe34a281a230f2a0e98eabdc3ebcee95dc3dea",
+  "js/data/database.js": "76ecd31efa39b096afe10495cf3e756611d71553b7af8cc4f4eab5fc30980c09",
+  "js/data/preferences.js": "f73f2dfca3c2a6ab9f3ae004ead7751a4b1c7d5cbdf359294483e51c5c9910d3",
+  "js/data/schema.js": "ed9077d3e87de350aa1b35816af997d759e236e4988fd2d77dc513895c8784e4",
   "js/i18n.js": "589d03d5c7dad271cf854a8b6ea199c3a361e330e470f97f6ab741a0acf618ad",
-  "js/locales/en.js": "37b899464fe750665ad1680c3fa7ba0d996b68b1f1f744325459e7512b7900ac",
-  "js/locales/ml.js": "4344724876a64adcfbc6229a79dcef3b15eee39478077cbd1d4391475719ea78",
+  "js/locales/en.js": "fdf215c964ce836887dda536ab6a2ac2136e4cceb638d85efc7359f36cf05d42",
+  "js/locales/ml.js": "5ce1f21d2bacc66b8178c5de5ece2802b3969e877b2a8d0bbaa8dca1337a57e5",
   "js/modules.js": "56acf032b685ad51e28e2c29cfcba1538217c75806113ce0082bcda5ec621ec0",
-  "js/pwa.js": "a50ba4643cec0cfdd11e29f930258b056363e8565b34f2736dffe264daea9444",
+  "js/pwa.js": "c6bfe494c9b63aa477c297eed66f2914c2dae544c5fe4e6709405660b57f87f4",
   "js/router.js": "8e9510d3fd295703d6a1e47737ce18a9891932a18c951f869f054053041e45d2",
+  "js/ui/data-panel.js": "0b19a5e169c8962c920978bed76bf391457d7c660115fab0c76bf4d8b756987d",
   "js/ui/icons.js": "902017010f06dda13c1fbd761f45f130f7f8e971a1625838f4718f27f4097423",
   "js/ui/navigation.js": "95b6eedbc8f22e2ecad52cb92a07cafa01a442800495819652cbc8e1418bba77",
   "js/ui/placeholder.js": "4a702aa56cdfe7bd2ecb892148d21c8c72a8f460032aa85da50f15593c1b1f8c",

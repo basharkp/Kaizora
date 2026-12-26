@@ -23,6 +23,14 @@
 .planned-list { padding-left: min(var(--space-6), 24px); color: var(--color-text-muted); margin-block: var(--space-4) 0; }
 .planned-list li + li { margin-top: var(--space-3); }
 .placeholder-footnote { padding-top: var(--space-4); border-top: 1px solid var(--color-border); }
+.backup-panel { margin-top: var(--space-6); }
+.backup-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-top: var(--space-4); }
+.backup-actions a { display: block; min-width: 0; max-width: 100%; min-height: var(--target-min); padding: var(--space-3); font-weight: 600; }
+.backup-actions button { padding: var(--space-3) var(--space-4); max-width: 100%; border: 1px solid var(--color-control-border); border-radius: var(--radius-control); background: var(--color-surface-muted); text-align: start; }
+.backup-actions button:disabled { cursor: wait; border-style: dashed; }
+.backup-actions a[aria-disabled="true"] { cursor: wait; }
+.backup-actions [hidden] { display: none; }
+#backup-generation time { overflow-wrap: anywhere; }
 @media (max-width: 18rem) {
   .card { padding: min(var(--space-3), 12px); }
   .planned-list { padding-left: 0; list-style-position: inside; }
@@ -31,3 +39,16 @@
   #desktop-nav a:hover, .more-panel a:hover, .bottom-nav a:hover, .bottom-nav button:hover { background: var(--color-surface-muted); color: var(--color-accent); }
   .card-link:hover { text-decoration-thickness: 2px; }
 }
+.backup-preview { margin-block-start: 1.5rem; }
+.backup-preview input[type="file"] { display: block; width: 100%; min-width: 0; min-height: var(--target-min); margin-block: .75rem; font: inherit; color: inherit; }
+.backup-preview input::file-selector-button { min-height: var(--target-min); max-width: 100%; font: inherit; color: inherit; background: var(--color-surface-muted); border: 1px solid var(--color-control-border); border-radius: var(--radius-control); }
+.backup-preview p { overflow-wrap: anywhere; }
+.backup-preview [hidden] { display: none; }
+.restore-panel { margin-block-start: var(--space-6); }
+.restore-panel select { display: block; max-width: 100%; margin-block: var(--space-3); }
+.restore-panel button { min-height: var(--target-min); max-width: 100%; padding: var(--space-3); font: inherit; color: inherit; border: 1px solid var(--color-control-border); border-radius: var(--radius-control); background: var(--color-surface-muted); }
+.restore-panel button:disabled { cursor: not-allowed; border-style: dashed; color: var(--color-text-muted); background: var(--color-surface); }
+.restore-panel button[aria-disabled="true"]:not(:disabled) { cursor: wait; border-style: dashed; }
+.restore-ack { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-3); padding-block: var(--space-3); }
+.restore-ack input { flex: none; width: var(--target-min); height: var(--target-min); margin: 0; accent-color: var(--color-accent); }
+.restore-ack span { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
