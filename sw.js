@@ -2,7 +2,7 @@
 
 // Generated release inventory only; worker logic below is maintained by hand.
 // BEGIN RELEASE
-const RELEASE = '2.0.6';
+const RELEASE = '2.0.7';
 const ASSETS = {
   "assets/icons/apple-touch-icon.png": "553210691eb226aa655c6d1e07457c47f956c2171f1765b9c6b4f97ed220328f",
   "assets/icons/icon-192.png": "16f65ae027beca8af826063afe479c2c3baf1f622f109926b186fa47c5ba9b0f",
@@ -15,7 +15,7 @@ const ASSETS = {
   "css/pwa.css": "2b36d96547ad0e398ade9409aeda6dd36be5ba96018f64f480419c136d222fa0",
   "css/shell.css": "00ad7f676886d2e58fc3fa5808f6902b231a3cde759d6cf6b818d5e845452e25",
   "css/tokens.css": "8f58c1c1fc73140b05d69819adfd8d623b7e68f5d7a60ec8ffa7b678a64c8f6b",
-  "index.html": "8dcb5c533fdaae4c881c27c97a16088d1b1e81eee45267ad1e041bd8f42d8307",
+  "index.html": "fe689f3dd409a6d5cd187f52acd6179b8baad1af2d788dba84cd441bb77cff0e",
   "js/app.js": "498b406201299ba00953414526ae73751a8f8b599a400727e0b95fb550347f63",
   "js/appearance.js": "317f32c6c1ca9318b75fc661728dce209e7b5ca90761f74f15bd90d250d262fb",
   "js/data/backup.js": "adaf16ae601577591ec1ac5e65fe34a281a230f2a0e98eabdc3ebcee95dc3dea",
@@ -26,7 +26,7 @@ const ASSETS = {
   "js/locales/en.js": "fdf215c964ce836887dda536ab6a2ac2136e4cceb638d85efc7359f36cf05d42",
   "js/locales/ml.js": "5ce1f21d2bacc66b8178c5de5ece2802b3969e877b2a8d0bbaa8dca1337a57e5",
   "js/modules.js": "56acf032b685ad51e28e2c29cfcba1538217c75806113ce0082bcda5ec621ec0",
-  "js/pwa.js": "c6bfe494c9b63aa477c297eed66f2914c2dae544c5fe4e6709405660b57f87f4",
+  "js/pwa.js": "cc6c3103c7b5ca1c2ab5340ed242364b8310c9fd3c8b4d9df7db820a85076a4b",
   "js/router.js": "8e9510d3fd295703d6a1e47737ce18a9891932a18c951f869f054053041e45d2",
   "js/ui/data-panel.js": "0b19a5e169c8962c920978bed76bf391457d7c660115fab0c76bf4d8b756987d",
   "js/ui/icons.js": "902017010f06dda13c1fbd761f45f130f7f8e971a1625838f4718f27f4097423",
@@ -61,9 +61,16 @@ function validType(url, response) {
   return path.endsWith('.webmanifest') && ['application/manifest+json', 'application/json'].includes(type);
 }
 
+const shellKey = new URL('index.html', BASE).href;
+
+function downloadURL(key) {
+  return key === shellKey ? BASE.href : key;
+}
+
 async function valid(url, response) {
   return Boolean(response && response.status === 200 && !response.redirected &&
-    response.type !== 'opaque' && validType(url, response) &&
+    expected.has(url) && new URL(url).origin === BASE.origin &&
+    response.url === downloadURL(url) && response.type !== 'opaque' && validType(url, response) &&
     await digest(response.clone()) === expected.get(url));
 }
 
@@ -79,7 +86,8 @@ async function download(url) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 12000);
   try {
-    const response = await fetch(url, { cache: 'no-store', credentials: 'omit', redirect: 'error', signal: controller.signal });
+    if (!expected.has(url) || new URL(url).origin !== BASE.origin) throw new Error('Unexpected release URL');
+    const response = await fetch(downloadURL(url), { cache: 'no-store', credentials: 'omit', redirect: 'error', signal: controller.signal });
     if (!await valid(url, response)) throw new Error('Release asset unavailable or mismatched');
     return response;
   } finally { clearTimeout(timer); }
@@ -228,7 +236,7 @@ self.addEventListener('fetch', event => {
     return;
   }
   const shell = event.request.mode === 'navigate' && [BASE.pathname, `${BASE.pathname}index.html`].includes(url.pathname);
-  const canonical = shell ? new URL('index.html', BASE).href : url.href;
+  const canonical = shell ? shellKey : url.href;
   if (!shell && (!expected.has(canonical) || url.search)) return;
   event.respondWith((async () => {
     try {

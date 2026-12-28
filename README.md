@@ -107,3 +107,7 @@ Export phone steps after separately approved publication: read the warning in bo
 - [GitHub repository](https://github.com/basharkp/Kaizora)
 
 Read AGENTS.md and PLAN.md before each task. Present an implementation plan and wait for approval before making changes.
+
+## Local Pages package review
+
+GitHub Pages serves release 2.0.6. GitHub remains the version-control host. The proposed Cloudflare Pages Free Direct Upload folder is generated locally from an approved inventory. Verify it with `python -B tools/prepare-pages.py --verify`. The HTML redirect compatibility check blocks cutover until resolved. See [release and migration instructions](RELEASE.md) and [storage privacy boundaries](STORAGE.md).

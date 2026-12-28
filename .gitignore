@@ -22,6 +22,9 @@ exports/
 backups/
 *.backup.json
 
+# Local publication output.
+/dist/
+
 # Generated Python artifacts.
 __pycache__/
 *.pyc

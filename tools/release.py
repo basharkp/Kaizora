@@ -109,6 +109,11 @@ def check():
     return assets
 
 
+class RejectRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise ValueError(f"Unexpected HTTP {code} redirect for {req.full_url}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -134,15 +139,25 @@ def main():
         from urllib.parse import urlparse, urljoin
         base = args.verify_url
         url = urlparse(base)
+        if (not url.hostname or url.username is not None or url.params or '?' in base or '#' in base
+                or chr(92) in base or '%' in url.path or any(part in ('.', '..') for part in url.path.split('/'))):
+            raise ValueError("Expected a plain application base URL")
         if not base.endswith('/') or (url.scheme != 'https' and not (url.scheme == 'http' and url.hostname in ['localhost', '127.0.0.1'])):
             raise ValueError("Use HTTPS or localhost HTTP, including the repository path and trailing slash")
         # Include the worker itself: it is deliberately not in its own inventory.
         assets = assets | {'sw.js': hashlib.sha256((ROOT / 'sw.js').read_bytes()).hexdigest()}
+        opener = urllib.request.build_opener(RejectRedirect())
         for path, expected in assets.items():
-            request = urllib.request.Request(urljoin(base, path), headers={"Cache-Control": "no-cache", "Accept-Encoding": "identity", "User-Agent": "Kaizora-release-verification"})
-            with urllib.request.urlopen(request, timeout=20) as response:
-                check_type(path, response.headers.get("Content-Type"))
-                if response.status != 200 or response.geturl() != urljoin(base, path) or hashlib.sha256(response.read()).hexdigest() != expected:
+            target = base if path == 'index.html' else urljoin(base, path)
+            if target != (base if path == 'index.html' else base + path) or urlparse(target).netloc != url.netloc:
+                raise ValueError("Unexpected release URL: " + path)
+            request = urllib.request.Request(target, headers={"Cache-Control": "no-cache", "Accept-Encoding": "identity", "User-Agent": "Kaizora-release-verification"})
+            with opener.open(request, timeout=20) as response:
+                types = response.headers.get_all("Content-Type", [])
+                if len(types) != 1:
+                    raise ValueError("Expected exactly one Content-Type: " + path)
+                check_type(path, types[0])
+                if response.status != 200 or response.geturl() != target or hashlib.sha256(response.read()).hexdigest() != expected:
                     raise ValueError("Deployment bytes/status/URL mismatch: " + path)
         print(f"PASS deployed bytes: {len(assets)} files match {base}; no deployment change performed")
 

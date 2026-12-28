@@ -268,3 +268,58 @@ also be explicitly allowlisted. Same-origin permission covers the host origin,
 not only this repository. Worker scope/cache names are not security isolation
 from other same-origin sites, extensions or privileged device software. Future
 private-data stages must review this hosting boundary before collecting records.
+
+## Cloudflare Pages Free local preparation and migration review
+
+GitHub retains version control. Keep the existing GitHub Pages site, old installation, worker, records and cache available throughout testing. Freeze the old published release during migration. Review the existing GitHub Pages publishing trigger before any future push so a main-branch change cannot inadvertently replace the fallback. The output restriction below applies to the proposed Cloudflare package. Existing public GitHub content has its own publication boundary.
+
+### Provider and cost checks (2026-12-27)
+
+Cloudflare still documents new Pages projects via dashboard Workers & Pages > Create application > Get started > Drag and drop your files, with a project name and folder. Creation can publish the first upload immediately. Only proceed with separate explicit approval of the project and exact artifact. Confirm Pages Free is offered before proceeding. Stop on unavailable Pages, payment prompts or a different product. Cloudflare recommends Workers for new sites. Direct Upload cannot be converted to Git integration on the same project. Use the stable production project.pages.dev HTTPS hostname exclusively for Kaizora. Avoid branch/hash aliases for installation or real preferences. Keep the project under trusted account control with MFA and recovery access.
+
+Free Pages currently lists 500 builds/month, one concurrent build and 20 minutes/build, 20,000 files/site, 25 MiB/file and a tighter 1,000-file dashboard upload cap. Static delivery includes SSL and advertised unlimited static requests/bandwidth. Recheck before setup. Use manual uploads only, with analytics, content injection, paid products, Functions, Git connection and automatic publishing off. No custom domain needed. Treat production and preview assets as public. Retain known-good release bytes independently of provider retention.
+
+- [Direct Upload creation and restrictions](https://developers.cloudflare.com/pages/get-started/direct-upload/)
+- [Free limits](https://developers.cloudflare.com/pages/platform/limits/)
+- [Pages product](https://www.cloudflare.com/products/pages/)
+- [Serving and routing](https://developers.cloudflare.com/pages/configuration/serving-pages/)
+- [Headers](https://developers.cloudflare.com/pages/configuration/headers/)
+
+### Prepare the exact folder locally
+
+Use a trusted, idle checkout of the reviewed release. From the repository root run:
+
+```powershell
+python -B tools/release.py --check
+python -B tools/prepare-pages.py
+python -B tools/prepare-pages.py --verify
+```
+
+The build requires an absent dist/cloudflare-pages directory. The folder already prepared for this review needs only --verify. For another build, inspect and move the old output aside outside the upload tree first. Never merge or upload a failed/partial build. Keep the tree free of concurrent edits during preparation and verify immediately before any authorised dashboard selection. Select only dist/cloudflare-pages with index.html at its root. Never select dist or the repository. The tool has no network or upload step.
+
+The pinned 2.0.7 candidate worker authenticates the reviewed path list against its local SHA-256 pin. Its 30 entries are cross-checked with release.check(), then copied byte-for-byte with sw.js and the separately pinned deploy/cloudflare/_headers and 404.html. Review new pins against approved release bytes for every subsequent release or control change. Never automatically trust regenerated pins. No directory-wide copy, dependencies, source maps, docs, tools, fixtures, backups or hidden Git content. Unknown/missing entries in asset folders, host controls or output, unsafe paths, links/reparse points, hard-linked files or different bytes fail verification. Other repository material stays outside the copy boundary. A malicious local writer with control of the verifier or approved files remains a trusted-device risk.
+
+### Release 2.0.7 hosting correction and acceptance gate (2026-12-28)
+
+Local candidate only. GitHub Pages 2.0.6 is the fallback. The user's initial Cloudflare 2.0.6 test deployment served correct home bytes at / but returned HTTP 308 Location / at /index.html. The manifest lacked Content-Type. Both responses prevented a complete verified offline copy. The existing 404.html continues to suppress SPA fallback.
+
+The logical index.html inventory key and checksum still identify the reviewed HTML. Installation and repair fetch the exact registration base directory URL and store the validated response under the logical key. The worker validates that same response URL on cache reads. Every other asset retains its exact scoped URL. The verifier applies the same mapping, includes sw.js and refuses redirects immediately. Require a single accepted MIME header and status 200 with exact bytes. For the manifest, the reviewed static rule detaches any prior Content-Type and sets application/manifest+json once. Check the actual network response for exactly one field before migration. See [Pages header ordering](https://developers.cloudflare.com/pages/configuration/headers/).
+
+Before cutover, individually probe / and /index.html with redirects disabled. Record the host-specific /index.html response separately. The required HTML network URL is the directory itself. A redirect on any required network URL blocks acceptance. Only after explicit approval, test the production root with the existing release verifier and inspect the first response of every required URL. Require genuine HTTP 404 for missing JS, icons, private paths, backup names, .git/config, .env, PLAN.md and tools/release.py. Check these with fresh network requests outside worker control. Check the custom error body, HTTPS, correct MIME including manifest/worker, no HTML or JS transformation, and all 31 exact application bytes. Verify _headers is consumed as configuration. Confirm the restrictive CSP including frame-ancestors, framing denial, nosniff, no-referrer, denied camera/microphone/location, removed wildcard CORS and revalidation on mutable files. Check for conflicting defaults and stale edge responses. Retain existing meta/recovery CSP. Confirm offline cached document headers and recovery policy separately. No broad worker scope override or automatic activation.
+
+Local checks passed 30 inventory checks and 31 strict file comparisons each at / and /Kaizora/ with a simulated 308 on direct index.html. The local fixture applied the manifest header explicitly and served a single application/manifest+json field. The verifier rejected eight fault cases per path including redirects, altered HTML, wrong/absent/duplicate MIME and missing worker. Chrome passed seven synthetic PWA groups on each path including offline restart, export, cache repair, waiting activation and IndexedDB preservation. Root Chrome also rejected five defective installations. See PLAN.md for scope.
+
+TLS investigation of the existing Cloudflare test endpoint found Python default HTTPS verification failure (expired certificate, OpenSSL code 10). Windows curl verified HTTPS with a local security-software issuer. Python validated the existing GitHub endpoint. The failing certificate chain member is unresolved. Repeat with the stock verifier on a clean, correctly timed device with current trusted certificates. Keep normal TLS and device protections enabled. Stop on certificate errors. After separate publication approval require the command below to pass against the exact reviewed candidate, plus the header and browser checks above.
+
+```powershell
+python -B tools/release.py --verify-url https://kaizora.pages.dev/
+```
+
+### Migration acceptance and fallback
+
+1. Verify production hostname, manifest id/start/scope and worker scope at /, installation icons and offline readiness. Use isolated synthetic data for initial cross-origin tests. Check clean-device CSP/console/network and no outgoing backup data. Test both languages/themes, touch, enlarged text, keyboard and screen-reader feedback at phone width.
+2. Identify the old installed app by origin. Finish saves, pause edits and export current preferences. Check the unencrypted file exists and validates locally. Keep it private outside the repository. Preserve both installations. A new origin has independent IndexedDB, caches and worker registration.
+3. Install from the canonical production URL. In the new installed context inspect saved settings first and back up any existing target. Validate the source file, compare values, and use the explicit review and confirmation flow only for intended changes. Retain matching no-ops and equal-revision conflict refusal. Stop on a conflict, stale comparison or uncertain outcome. Never clear storage or transfer internal metadata.
+4. Confirm committed preferences after restart and cold offline opening, navigation, subsequent save and another verified export. Exercise offline synthetic restore, cancellation, malformed input and multi-tab preservation in isolated contexts. Verify the original installation still works. Require user phone acceptance before switching the authoritative copy. Keep edits on one origin at a time.
+5. On failure, use the intact GitHub Pages installation and retain backups. If the new app received edits, export and reconcile them explicitly first. A hosting rollback changes served code only. Never downgrade storage, discard records or assume automatic sync. Retiring GitHub Pages or deleting either installation requires separate approval.
+6. At the next separately approved real release on the same origin, check waiting with multiple clients, activation after closure, offline readiness and exact preference preservation. Origin migration cannot satisfy this outstanding requirement. Keep sensitive data blocked until the dedicated-origin, account/device, backup and privacy review has passed.

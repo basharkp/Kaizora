@@ -147,6 +147,12 @@ Initial approved validation limits: 5 MiB per file, 10,000 records and nesting d
 
 No production safety/exclusion/deletion schema is added now. Before its owning later feature collects data, require restore rules that preserve current stricter recommendation exclusions, global disable and rejected insights; stale backups must not silently weaken them or resurrect deleted private records. Restoring removed content requires explicit restore approval. Deletion-marker/retention details stay gated with the owning feature.
 
+## Proposed dedicated-origin migration boundary
+
+The approved future hosting design uses manual Pages Free Direct Upload and GitHub version control. The operating boundary today is GitHub Pages with preferences and synthetic records only. A dedicated production HTTPS hostname isolates browser storage from unrelated GitHub project paths. Scripts served anywhere within the new origin retain same-origin access. The provider handles network request metadata. Protect the hosting account and device, review each published byte and exclude third-party injection. A public static site supplies neither authentication nor encrypted backups.
+
+Treat migration as an independent installation. The old origin and new root each own their database identity, counters, cache and worker. Transfer only validated portable preferences by user-controlled local export, preview and confirmed atomic restoration. Verify actual download, pause concurrent edits, preserve the old origin and follow the conflict, offline, restart and fallback steps in [RELEASE.md](RELEASE.md). Keep live-to-live same-origin update proof pending. Sensitive records require a separate accepted privacy decision and the owning feature's safeguards.
+
 ## Privacy, storage availability and hosting gate
 
 GitHub Pages stays the Stage 3 host. `/Kaizora/` shares the `https://basharkp.github.io` origin with other project paths. Same-origin scripts can access its IndexedDB; worker scopes, database prefixes and PWA installation do not isolate private records. Restrictive app CSP reduces injection risk but does not constrain scripts running on another same-origin page or privileged extensions/device software. Retain the early restrictive CSP, safe text rendering and worker fetch/message guards; no policy weakening for imports or downloads.
