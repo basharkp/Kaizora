@@ -131,7 +131,7 @@ Approved product requirements, proposed design choices, independently checked fi
 
 ## Approved Version 1 planning scope and future allocation
 
-[FEATURES.md](FEATURES.md) is the authoritative F01-F27 stage/version allocation. F01 shell/publication/phone acceptance is complete, with linguistic/browser gaps retained. Stage 2 has user-confirmed 9/9 phone tests; real live-to-live updates and other unverified checks remain open. Stage 3 release 2.0.6 is published and live-byte/MIME verified; independent corrective verification and all 12 phone acceptance tests are accepted by the user, including successful installed-app offline backup/restoration retesting. Original Test 11 failure and unknown cause are retained below. [STORAGE.md](STORAGE.md) records the architecture/format; its older slice status is historical, with this current entry authoritative for acceptance. Physical-phone maximum-size validation is now user-confirmed PASS (approximately less than one second, responsive); the separately retained update/privacy gates remain open. Scoped closeout and a proposed Cloudflare Pages Free migration await approval; no full Stage 3 completion or Stage 4 authority is inferred. Functional modules remain unimplemented. Allocation is not coding, dependency, commit, push or deployment authority. Preserve all stage numbers, requirements and independent gates.
+[FEATURES.md](FEATURES.md) is the authoritative F01-F27 stage/version allocation. F01 shell/publication/phone acceptance is complete, with linguistic/browser gaps retained. Stage 2 has user-confirmed 9/9 phone tests; the 2.0.6 to 2.0.7 live update passed 7/7. Stage 3 foundation accepted. See Current status for remaining gates. All feature allocations and later approvals stand.
 
 The practical local Version 1 target includes:
 
@@ -210,8 +210,8 @@ Future modules extend the shell, reusable patterns, design tokens, shared text k
 
 ### Stage 3: Local data storage architecture and export/import backups
 
-- Status (2026-12-27): all foundational slices approved; published release 2.0.6 and independent verification accepted. User confirms 12/12 Stage 3 phone tests and the physical-phone 5 MiB validation test (approximately less than one second, app responsive). Test 11's original failure, successful installed-app retest and unknown original cause remain preserved. Foundational closeout is proposed for review with the unverified real live-to-live update/preservation gate explicitly carried forward. Cloudflare Pages Free manual Direct Upload architecture and local preparation are approved, with migration awaiting compatibility evidence; GitHub Pages remains live and sensitive collection stays blocked pending the privacy/migration gate. No account, code, hosting or Stage 4 action is authorised by this planning update.
-- Approved boundary: existing GitHub Pages only, preferences and isolated synthetic test data only; plain HTML/CSS/JavaScript, no paid services/dependencies/hosting changes. A dedicated hosting/privacy decision remains mandatory before sensitive personal records. No later-stage features or automatic commit/push/deployment.
+- Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 is ready for planning and separately approved synthetic-data development. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
+- Approved boundary follows the dedicated production origin and privacy gates below. Only preferences and isolated synthetic data are currently permitted.
 - Define local storage structures, safe migrations and backup export/import.
 - Progressive allocation: F03 stores only activated module schemas with stable identities/versions and record ownership; later scientific/trial records extend storage through safe migrations instead of an upfront universal data system.
 - Approved design: small IndexedDB wrapper; initial meta and preferences stores only; independent release/database/record/backup versions; strict validation, revision checks, commit-only success and safe upgrades. Backup preview must become stale on concurrent writes; transactional restoration cannot silently overwrite newer records. Preserve existing waiting-worker/checksum/CSP/cache ownership safeguards; shell repair never touches private records. See [STORAGE.md](STORAGE.md) for files, model, UI, sequence, risks and acceptance matrix.
@@ -277,6 +277,23 @@ Future modules extend the shell, reusable patterns, design tokens, shared text k
 - Completion criteria: agreed tracking works at phone widths, preserves privacy and data, works offline as required and participates in backups; user confirms required tests.
 
 ## Current status
+
+### Stage 3 formal closeout (2026-12-30)
+
+The user accepts the tested 2.0.7 foundation. Stage 3 is complete within this scope. Only preferences and operational metadata have production stores. Stage 4 is ready for planning and synthetic development after scoped approval. Tasks and personal-record storage are unimplemented. This entry supersedes earlier pending statuses. Preserve earlier results as dated evidence.
+
+| Evidence | Outcome |
+| --- | --- |
+| GitHub Pages installed phone, same origin | User confirms 7/7 from 2.0.6 to 2.0.7 including waiting activation, preference preservation, cold offline reopening and backup integrity. This closes the carried same-origin check for that transition. Repeat on a future production-origin update. |
+| Cloudflare migration phone | User confirms 8/8 including preference restoration, cold offline reopening, persistence, offline backups and all seven shell destinations. Test 2 failed initially and passed on retest. Original cause unknown. |
+| Previous phone evidence | Stage 2 9/9, Stage 3 12/12 including original Test 11 failure and successful installed-app retest with unknown cause, responsive 5 MiB validation in under one second by approximate user observation. |
+| Independent TLS | User reports successful independent Colab TLS verification. The Windows Python certificate-expiry discrepancy remains unresolved. Preserve strict validation and security software. Repeat on a clean device and investigate the affected trust chain. |
+| Earlier Codex live evidence | Cloudflare 31/31 Windows curl comparisons, one valid manifest MIME, approved headers, 11 genuine 404 probes, isolated Chrome root worker activation, 30 cached resources, offline reopening and synthetic restoration/export. GitHub strict verification passed 31/31. |
+
+The approved dedicated origin and collection prerequisites are in [STORAGE.md](STORAGE.md). GitHub Pages retirement or deployment isolation requires a separate decision. High prospective disclosure risk blocks real records until both deployment and application controls pass. Medium Windows TLS discrepancy stays open. Retain clean-device CSP/injection checks, fluent Malayalam review, actual screen-reader and accessibility verification, outstanding browser/device, picker, disk, power-loss and slow-network coverage. All scientific evidence, licensing, scoring, translation and population safeguards remain mandatory for their respective features. Seven accessible destinations establish shell navigation only.
+
+Documentation review covers status consistency, local links, whitespace, scope and package integrity. Runtime and independent tests above are historical or user-reported. Next task is Stage 4 planning under the existing approval workflow.
+
 
 ### 2.0.7 publication review and independent acceptance (2026-12-28)
 

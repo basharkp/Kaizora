@@ -1,13 +1,13 @@
 # Kaizora local storage and recovery architecture
 
-Status (2026-12-26): database/preferences/export/validation local results accepted by the user; no new device/phone confirmation inferred. Approved F-01–F-06 audit corrections are locally implemented as unpublished 2.0.6 for review; atomic preferences restoration remains available with the corrected safeguards. Only meta/preferences, persistent shell settings, local JSON export, read-only validation/preview and explicitly confirmed preferences restoration exist. Personal-record modules and later production migrations remain unimplemented. Stage 3 is not complete; later slices require approval. See [PLAN.md](PLAN.md) for actual evidence and outstanding checks.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 is ready for planning and separately approved synthetic-data development. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
 
 ## Authorised scope and gates
 
-- Continue using the existing GitHub Pages deployment at https://basharkp.github.io/Kaizora/. No hosting change, paid service, new dependency, build system or additional repository is authorised.
+- Retain the old GitHub Pages site as a preferences-only fallback until a separate retirement or deployment-isolation decision.
 - Stage 3 is foundational: persist English/Malayalam and System/Light/Dark preferences, establish a small IndexedDB boundary, and implement validated local backups/recovery in approved slices.
 - Use preferences and isolated synthetic test data only. Do not introduce a production sample-record module or seed fake personal records into the ordinary app.
-- A dedicated hosting/privacy decision remains a mandatory gate before collecting sensitive personal records. Staying on Pages for Stage 3 does not resolve or waive it.
+- Dedicated hosting approved. Verify the controls below before any personal-record collection.
 - No Tasks, timers, procrastination tools, questionnaires, scientific analysis, strategy collection, Firebase, TMDB or other later-stage features. Scientific evidence, content/translation rights and implementation gates remain unchanged.
 - No automatic commit, push, deployment, data clearing or provider integration. One coding agent only.
 
@@ -149,13 +149,17 @@ No production safety/exclusion/deletion schema is added now. Before its owning l
 
 ## Proposed dedicated-origin migration boundary
 
-The approved future hosting design uses manual Pages Free Direct Upload and GitHub version control. The operating boundary today is GitHub Pages with preferences and synthetic records only. A dedicated production HTTPS hostname isolates browser storage from unrelated GitHub project paths. Scripts served anywhere within the new origin retain same-origin access. The provider handles network request metadata. Protect the hosting account and device, review each published byte and exclude third-party injection. A public static site supplies neither authentication nor encrypted backups.
+The approved production host uses Cloudflare Pages Free manual Direct Upload. GitHub provides version control.
 
 Treat migration as an independent installation. The old origin and new root each own their database identity, counters, cache and worker. Transfer only validated portable preferences by user-controlled local export, preview and confirmed atomic restoration. Verify actual download, pause concurrent edits, preserve the old origin and follow the conflict, offline, restart and fallback steps in [RELEASE.md](RELEASE.md). Keep live-to-live same-origin update proof pending. Sensitive records require a separate accepted privacy decision and the owning feature's safeguards.
 
 ## Privacy, storage availability and hosting gate
 
-GitHub Pages stays the Stage 3 host. `/Kaizora/` shares the `https://basharkp.github.io` origin with other project paths. Same-origin scripts can access its IndexedDB; worker scopes, database prefixes and PWA installation do not isolate private records. Restrictive app CSP reduces injection risk but does not constrain scripts running on another same-origin page or privileged extensions/device software. Retain the early restrictive CSP, safe text rendering and worker fetch/message guards; no policy weakening for imports or downloads.
+The dedicated HTTPS production origin isolates IndexedDB and worker registrations from GitHub project paths. Every script served on the production origin still shares access. Hosting administrators, compromised releases, injected scripts, privileged software and shared profiles can expose data. Browser eviction and unencrypted backup copies remain risks. Hosting requests expose network metadata.
+
+Before real tasks, review and isolate GitHub publishing triggers, restrict publishing rights with MFA, verify the exact asset allowlist and prevent sensitive functionality reaching fallback or preview deployments. Verify production TLS, CSP, framing, MIME, third-party injection and network behaviour on a clean device.
+
+Require an application-level check of the exact HTTPS production origin before enabling personal entry, opening personal stores, saving or restoring personal records. Fail closed on aliases, previews, GitHub Pages and unknown origins. Keep development fixtures synthetic. Test these restrictions independently of deployment controls. Review minimum fields, retention, deletion, shared-device access, unencrypted export handling and recovery. Test offline persistence, updates, concurrency, migrations, conflict handling and rollback with synthetic data. Require separate user privacy and functional acceptance before first real use.
 
 Before sensitive records, the user must approve a documented hosting/privacy decision and mitigation, considering completely free options: a dedicated browser profile used only for trusted Kaizora content, reviewing/removing untrusted same-origin content/workers through a separately approved action, or a dedicated free hosting origin using the existing repository. A profile reduces practical exposure but does not change the same-origin boundary; a dedicated origin still needs trusted code/device protection. A purchased custom domain is not a completely free prerequisite. No provider change, signup, account connection, paid billing or publication is authorised here. Any future origin move requires user-controlled export/import and installed-app testing because storage does not automatically transfer across origins.
 
@@ -184,6 +188,8 @@ Use a small Local data and backups panel near existing installation/offline help
 The boundary below records slice 1 as implemented in 2.0.2, not authority for another feature. That slice used three data files and existing app/appearance/HTML/dictionaries, without a panel module, stylesheet, dependency or framework. Database name under the production path remains `kaizora:%2FKaizora%2F:data`, structural version 1; settings are created on explicit changes, not seeded on first use. No backup format existed in slice 1; the separately approved slice 2 above now adds export only.
 
 Scope: create `js/data/database.js`, `js/data/schema.js` and `js/data/preferences.js`; open initial database version 1 with only meta/preferences; load/save the existing language and appearance controls. Keep the API limited to the connection/transaction operations and settings functions actually used. No generic module registry, unused indexes, CRUD framework or additional record types.
+
+Historical slice instructions and original acceptance matrix follow. The dated closeout in PLAN.md supersedes pending slice statuses.
 
 Integrate through `js/app.js` and `js/appearance.js`, with only the necessary `index.html`, English/Malayalam dictionary and component-style changes for a labelled, polite storage status. Preserve navigation/focus and PWA startup while handling slow/failed reads. Replace the current always-temporary explanation with truthful loading/saved/temporary/error copy, and keep the last committed state distinct from an unsaved current selection. Handle late startup reads, rapid setting changes and concurrent-tab revision conflicts without losing newer values or making premature saved announcements.
 

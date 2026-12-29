@@ -3,14 +3,13 @@
 Applies equally to Codex and Antigravity. Read AGENTS.md and PLAN.md, check Git,
 obtain the scoped implementation approval, and allow only one coding agent to
 edit. A release number is an application-file version, not a data-schema version.
-Stage 3 slice 1 provides initial IndexedDB meta/preferences and shell settings;
-database/preferences, export and validation/preview local results are accepted.
-Unpublished 2.0.6 corrects the independent audit's guarded-export, singleton
-integrity, disabled styling, outcome copy, no-op/headroom and first-error findings
-while preserving checked atomic restoration. No
-personal records; initial schema creation remains the only production upgrade step. See STORAGE.md and actual/pending PLAN.md checks.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 is ready for planning and separately approved synthetic-data development. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
 
-## Current acceptance and Stage 3 boundary (2026-12-25)
+## Production policy from 2026-12-30
+
+Use the verified 33-file manual Pages package for the current release. Keep the old GitHub Pages site available for preferences only. Review publishing triggers before future pushes and isolate deployment or obtain explicit retirement approval before any sensitive release. Require the exact production-origin application controls in [STORAGE.md](STORAGE.md). Future releases need fresh pins, live HTTPS verification and same-origin preservation tests. Preserve the original migration and historical checks below.
+
+## Historical acceptance and Stage 3 boundary (2026-12-25)
 
 The user confirms all nine Stage 2 phone tests passed (9/9, user-reported).
 This documentation does not independently establish deployment version/date,
@@ -301,7 +300,7 @@ The pinned 2.0.7 candidate worker authenticates the reviewed path list against i
 
 ### Release 2.0.7 hosting correction and acceptance gate (2026-12-28)
 
-Local candidate only. GitHub Pages 2.0.6 is the fallback. The user's initial Cloudflare 2.0.6 test deployment served correct home bytes at / but returned HTTP 308 Location / at /index.html. The manifest lacked Content-Type. Both responses prevented a complete verified offline copy. The existing 404.html continues to suppress SPA fallback.
+Historical candidate review. Production acceptance is recorded above. GitHub Pages 2.0.6 is the fallback. The user's initial Cloudflare 2.0.6 test deployment served correct home bytes at / but returned HTTP 308 Location / at /index.html. The manifest lacked Content-Type. Both responses prevented a complete verified offline copy. The existing 404.html continues to suppress SPA fallback.
 
 The logical index.html inventory key and checksum still identify the reviewed HTML. Installation and repair fetch the exact registration base directory URL and store the validated response under the logical key. The worker validates that same response URL on cache reads. Every other asset retains its exact scoped URL. The verifier applies the same mapping, includes sw.js and refuses redirects immediately. Require a single accepted MIME header and status 200 with exact bytes. For the manifest, the reviewed static rule detaches any prior Content-Type and sets application/manifest+json once. Check the actual network response for exactly one field before migration. See [Pages header ordering](https://developers.cloudflare.com/pages/configuration/headers/).
 

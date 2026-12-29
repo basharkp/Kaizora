@@ -33,16 +33,16 @@ Validated assessments, custom self-reflection and behavioural metrics must remai
 ## Technology and privacy
 
 - Plain HTML, CSS and JavaScript; one codebase and deployment for a responsive website and installable PWA in supporting browsers. Mobile-first, with appropriate tablet/desktop layouts and planned offline use. English and Malayalam support; translations require review.
-- Existing GitHub Pages hosting with repository-relative asset paths is retained for Stage 3, limited to preferences and isolated synthetic test data. A dedicated hosting/privacy decision is mandatory before collecting sensitive personal records; no hosting change is authorised. Local-first and completely free; no cross-device sync promise before the separately approved Firebase stage.
+- Primary production app: https://kaizora.pages.dev/. GitHub hosts version control. Keep the legacy Pages installation for preference recovery only.
 - Free services within their free usage limits; libraries, frameworks, build tools and external dependencies require explicit approval.
 - All assessment results, tasks, notes, prayer records and other personal data are private and must stay out of this public repository.
 - Sensitive information must not be transmitted externally without explicit approval. Future sync and service integrations retain separate approval and security requirements.
 
 ## Current development status
 
-Stage 0 remains complete. Stage 1’s seven-view bilingual shell and phone acceptance are confirmed. The existing GitHub Pages URL is https://basharkp.github.io/Kaizora/. On 2026-12-25 the user confirmed all nine Stage 2 phone tests passed. Real live-to-live update verification and other unverified items in PLAN.md remain open; this is not blanket Stage 2 completion or independent deployed-byte/browser verification. Malayalam linguistic sign-off and documented browser/assistive-technology gaps remain open. Functional modules, questionnaires, scientific scoring and personal records remain unimplemented.
+Stage 0 and Stage 1 shell acceptance are complete. Stage 2 phone tests passed 9/9. Malayalam review and browser and assistive-technology coverage limits remain open.
 
-Stage 3 architecture is approved in [STORAGE.md](STORAGE.md). The user accepted slice 1's local results for persistent preferences; required phone/device checks remain pending. The user accepted export and validation/preview slices' local results. Approved independent-audit corrections F-01–F-06 are implemented locally as unpublished 2.0.6 for review, retaining atomic restoration: preserve-by-default decisions, exact immutable review, explicit replacement confirmations, transaction-time concurrency checks and guarded post-commit refresh/recovery. Only meta/preferences stores exist. Personal-record modules remain absent; no important-record collection is authorised and Stage 3 is incomplete pending review/device and other recorded gates.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 is ready for planning and separately approved synthetic-data development. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks. See [STORAGE.md](STORAGE.md) for privacy requirements.
 
 The essential-research exit review and feature-to-stage allocation are documented; preliminary planning is sufficient to prepare the basic Stage 1 implementation plan. Approved requirements and preliminary findings are recorded: R01/R02 are partially researched; R03/R04 documentation reviews are approved with scientific verification open; R05-R08 documentation review is approved with remaining scientific verification and permission gaps retained; R09/R10 are deferred to relevant stages. Scientific details and instrument permissions remain unresolved; closing preliminary planning does not establish scientific completion or app validity. Affected instruments remain blocked independently of the basic shell.
 
@@ -56,7 +56,7 @@ Optional original non-scored reflection, user-selected support choices, simple s
 
 TMDB (Stage 7) and Firebase (Stage 12) remain planned, separately gated extensions; they need not block independent local modules or Stage 13 release checks. Validated assessments/reassessment, task-opportunity metrics, detailed delay analytics, advanced experiments, predictive analytics, unnecessary gamification and the optional Discovery Centre remain deferred or independently blocked. Exercise remains optional. No original requirement is removed.
 
-Next: user review of unpublished 2.0.6 audit corrections and the actual/pending results in PLAN.md. Outstanding Stage 2 checks remain tracked there. No automatic commit, push, deployment, hosting change or later-stage feature; further coding slices and publication retain separate approval.
+Next: Stage 4 planning with synthetic fixtures under the existing approval workflow. Preserve the privacy and verification gates in PLAN.md.
 
 ## Local preview and review
 
@@ -86,7 +86,7 @@ Review all seven views, More navigation, both languages and System/Light/Dark. O
 
 Stage 2 code caches a complete public shell, including both languages, under the exact application scope. The first download says the copy is saved; reopening under a matching controlling worker verifies offline readiness. After caching, cold offline reopening/reload and shell controls are supported while those files remain available. Browsers may evict caches. Reconnect and use Check / repair offline access; an independent bilingual recovery screen handles missing caches. A replacement waits for every Kaizora tab/window to close. Cache repair never reads, migrates or deletes private records. See [the release and recovery procedure](RELEASE.md). Source behaviour and phone confirmation do not substitute for undocumented live byte/MIME checks.
 
-Stage 2 phone acceptance: the user confirms 9/9 passed; individual device/browser details are not invented. The real live-to-live update check remains pending: after separately approved publication of a future release, keep browser/installed windows open, verify the old version continues without forced reload, then close all and reopen to apply it. Record versions and preservation results. Independent live byte/MIME verification, untested browser/assistive-technology combinations, clean-device CSP, Malayalam review and other gaps remain listed in PLAN.md. Low-priority wrapped-card-arrow and missing-English-fallback-notice-key edge observations remain deferred. Never clear real site data to test updates.
+Stage 2 phone acceptance passed 9/9 and the installed GitHub update passed 7/7. Repeat the update procedure on the next production release. Earlier slice instructions below are historical.
 
 Stage 3 slice 1 phone steps after separately approved publication: choose Malayalam/Dark and wait for saved status, then reload; test English/Light and System with a device appearance change; fully close/restart and confirm settings; after offline readiness, cold-open/reload in airplane mode and navigate all views; use two same-browser tabs to check committed settings refresh or a truthful stale-choice warning; inspect rotation/enlarged text, touch targets and focus. Report device/browser and website/installed context separately. These user tests are pending; do not clear site data, enter important records or run destructive simulations in your normal browser profile.
 
@@ -110,4 +110,4 @@ Read AGENTS.md and PLAN.md before each task. Present an implementation plan and 
 
 ## Local Pages package review
 
-GitHub Pages serves release 2.0.6. GitHub remains the version-control host. The proposed Cloudflare Pages Free Direct Upload folder is generated locally from an approved inventory. Verify it with `python -B tools/prepare-pages.py --verify`. The HTML redirect compatibility check blocks cutover until resolved. See [release and migration instructions](RELEASE.md) and [storage privacy boundaries](STORAGE.md).
+Cloudflare Pages serves 2.0.7. GitHub remains the version-control host. The proposed Cloudflare Pages Free Direct Upload folder is generated locally from an approved inventory. Verify it with `python -B tools/prepare-pages.py --verify`. Release 2.0.7 uses the canonical application directory for shell downloads. See [release and migration instructions](RELEASE.md) and [storage privacy boundaries](STORAGE.md).
