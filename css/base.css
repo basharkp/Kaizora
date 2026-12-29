@@ -1,0 +1,29 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; scroll-padding-bottom: calc(var(--mobile-nav-height) + 1rem); }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--text-body)/var(--line-body) var(--font-ui); overflow-wrap: break-word; }
+:lang(ml) { font-family: var(--font-ml); line-height: var(--line-ml); letter-spacing: normal; }
+h1, h2, p { margin: 0; }
+h1 { font-size: var(--text-title); line-height: 1.35; font-weight: 650; letter-spacing: -0.025em; }
+h2 { font-size: var(--text-section); line-height: 1.45; font-weight: 600; }
+h1:lang(ml), h2:lang(ml) { line-height: 1.8; letter-spacing: normal; }
+h1:lang(ml) { font-size: clamp(1.4rem, 1.2rem + 1vw, 2rem); }
+h2:lang(ml) { font-size: 1.25rem; }
+#placeholder-title:lang(ml) { font-size: 1.125rem; }
+a { color: var(--color-accent); text-underline-offset: 0.22em; }
+button, select { font: inherit; color: inherit; }
+button, a, select { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button, select { min-height: var(--target-min); }
+:focus-visible { outline: var(--focus-width) solid var(--color-focus); outline-offset: var(--focus-offset); }
+#main:focus-visible, #view-title:focus-visible { outline: var(--focus-width) solid var(--color-focus); outline-offset: var(--focus-offset); border-radius: 0.125rem; }
+svg { width: 1.4rem; height: 1.4rem; flex: none; }
+img { display: block; }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; top: 0.75rem; left: 1rem; z-index: 10; transform: translateY(-200%); padding: 0.75rem 1rem; background: var(--color-surface); border: 2px solid var(--color-accent); border-radius: var(--radius-control); }
+.skip-link:focus { transform: none; }
+.noscript { position: fixed; inset: 1rem 1rem auto; z-index: 20; padding: 1rem; background: var(--color-surface); border: 2px solid var(--color-control-border); }
+@media (forced-colors: active) {
+  :focus-visible, #main:focus-visible, #view-title:focus-visible { outline-color: Highlight; }
+  a[aria-current="page"], .more-active { outline: 2px solid Highlight; outline-offset: -3px; }
+}

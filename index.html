@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="kaizora-release" content="2.0.7">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#246653">
+  <meta name="apple-mobile-web-app-title" content="Kaizora">
+  <meta name="description" content="Kaizora application shell preview. Personal development tools are not yet implemented.">
+  <title>Home · Kaizora</title>
+  <link rel="icon" href="./assets/kaizora-mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/shell.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pwa.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-text="a11y.skip">Skip to content</a>
+  <aside class="sidebar" aria-label="Kaizora">
+    <a class="brand" href="#home"><img src="./assets/kaizora-mark.svg" alt="" width="40" height="40"><span><span class="wordmark" lang="en">Kaizora</span><span class="brand-caption" data-text="brand.caption">Room to move forward</span></span></a>
+    <p class="nav-caption" data-text="nav.caption">Your space</p>
+    <nav id="desktop-nav" aria-label="Main navigation" data-aria="a11y.navigation"></nav>
+    <div class="sidebar-note"><span class="small-mark" aria-hidden="true">K</span><p data-text="shell.sidebarNote">A little space for what matters.</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <a class="brand mobile-brand" href="#home"><img src="./assets/kaizora-mark.svg" alt="" width="36" height="36"><span class="wordmark" lang="en">Kaizora</span></a>
+      <span class="preview-label" data-text="shell.preview">Application preview</span>
+      <div class="preferences">
+        <label><span data-text="settings.language">Language</span><select id="language" aria-describedby="settings-status settings-storage-help"><option value="en" lang="en">English</option><option value="ml" lang="ml">മലയാളം</option></select></label>
+        <label><span data-text="settings.appearance">Appearance</span><select id="appearance" aria-describedby="settings-status settings-storage-help"><option value="system" data-text="theme.system">System</option><option value="light" data-text="theme.light">Light</option><option value="dark" data-text="theme.dark">Dark</option></select></label>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div id="view"></div>
+      <section class="pwa-panel" aria-labelledby="pwa-title">
+        <h2 id="pwa-title" data-text="pwa.title">Install and offline access</h2>
+        <p id="pwa-status" role="status" aria-live="polite" data-text="pwa.checking">Offline access is not verified. Connect and wait for the first download. If this page does not finish loading, reconnect and reopen it.</p>
+        <p id="pwa-update" role="status" aria-live="polite" aria-atomic="true"></p>
+        <p id="pwa-install-state" role="status" aria-live="polite" aria-atomic="true" data-text="pwa.browser">Installation may not be offered by your browser. You can continue using this website.</p>
+        <div class="pwa-actions">
+          <button id="pwa-install" type="button" hidden data-text="pwa.install">Install Kaizora</button>
+          <button id="pwa-retry" type="button" disabled data-text="pwa.retry">Check / repair offline access</button>
+        </div>
+        <details id="pwa-help">
+          <summary data-text="pwa.help">Installation and recovery help</summary>
+          <p data-text="pwa.android">Android / desktop: use Install Kaizora when offered, or your browser menu → Install app / Add to Home screen. Menu wording varies.</p>
+          <p data-text="pwa.apple">iPhone / iPad: open in Safari, use Share → Add to Home Screen, and enable Open as Web App if offered.</p>
+          <p data-text="pwa.recovery">If offline access fails, reconnect and open Kaizora. Use Check / repair offline access. If an update is ready, close every Kaizora tab and installed window, then reopen. Never clear site data to update.</p>
+          <p data-text="pwa.limits">Offline access needs a successful first download. Browsers can remove cached files or restrict storage. Installation does not guarantee permanent offline access or sync between browsers/devices.</p>
+        </details>
+        <p class="pwa-release" id="pwa-release"></p>
+      </section>
+      <section class="backup-panel card" aria-labelledby="backup-title">
+        <h2 id="backup-title" data-text="backup.title">Local data and backups</h2>
+        <p id="backup-warning" data-text="backup.warning">Backup files are unencrypted. Anyone with access to the file can read them. Keep them private and outside this public repository; Downloads folders may be shared or cloud-synced.</p>
+        <p id="backup-scope" data-text="backup.scope">Exports contain saved language and appearance settings only, at the time shown. Unsaved selections are excluded. Validate and preview an imported file before explicitly confirming restoration.</p>
+        <div class="backup-actions">
+          <button id="backup-prepare" type="button" disabled aria-describedby="backup-warning backup-scope" data-text="backup.prepare">Prepare backup</button>
+          <a id="backup-download" hidden download aria-describedby="backup-warning backup-generation" data-text="backup.download">Download JSON</a>
+        </div>
+        <p id="backup-status" role="status" aria-live="polite" aria-atomic="true" data-text="backup.idle">Prepare a local snapshot of saved settings. Preparing a file does not save it to your device.</p>
+        <p id="backup-generation" hidden><span data-text="backup.generated">Generated at (UTC):</span> <time id="backup-generated-at"></time></p>
+        <p id="backup-record-count" hidden><span data-text="backup.count">Saved preference records:</span> <span id="backup-count"></span></p>
+        <section class="backup-preview" aria-labelledby="preview-title">
+          <h3 id="preview-title" data-text="preview.title">Validate and preview a backup</h3>
+          <p id="preview-help" data-text="preview.help">Local, read-only preview. Changes require a separate confirmed restore. Maximum 5 MiB, 10,000 records and 16 nesting levels; this version supports only zero or one preference record.</p>
+          <label for="preview-file" data-text="preview.file">Choose a JSON backup</label>
+          <input id="preview-file" type="file" accept=".json,application/json" aria-describedby="preview-help backup-warning preview-status">
+          <div class="backup-actions">
+            <button id="preview-clear" type="button" data-text="preview.clear">Clear preview</button>
+            <button id="preview-refresh" type="button" disabled data-text="preview.refresh">Refresh comparison</button>
+          </div>
+          <p id="preview-status" role="status" aria-live="polite" aria-atomic="true" data-text="preview.idle">Choose a file to validate. Nothing will be written.</p>
+          <div id="preview-details" hidden>
+            <p><span data-text="backup.generated">Generated at (UTC):</span> <span id="preview-time"></span></p>
+            <p><span data-text="backup.count">Saved preference records:</span> <span id="preview-count"></span></p>
+            <p data-text="preview.versions">Backup format 1; database schema 1; preferences schema 1. Validation does not establish authenticity.</p>
+          </div>
+          <div id="preview-comparison" hidden></div>
+          <section class="restore-panel" aria-labelledby="restore-title">
+            <h4 id="restore-title" data-text="restore.title">Restore preferences</h4>
+            <p data-text="restore.exportFirst">Before replacing settings, prepare and download a current backup above, then verify the file yourself. A requested download does not prove it was saved.</p>
+            <p data-text="restore.limits">Writes accept imported revisions up to 1,000,000,000 and reserve at least 1,000,000 safe integer increments for future saves. Valid no-ops need no write. Equal-revision conflicts cannot be replaced.</p>
+            <div id="restore-controls" hidden>
+              <div id="restore-replacement" hidden>
+                <label for="restore-choice" data-text="restore.choice">How to handle saved preferences</label>
+                <select id="restore-choice"><option value="keep" data-text="restore.keep">Keep current</option><option value="replace" data-text="restore.replaceChoice">Replace settings</option></select>
+                <label class="restore-ack"><input id="restore-ack" type="checkbox" aria-describedby="backup-warning restore-status"><span data-text="restore.ack">I understand that replacement changes my saved preferences and cannot be undone without another backup.</span></label>
+              </div>
+              <button id="restore-review" type="button" data-text="restore.reviewButton">Review proposed restore</button>
+            </div>
+            <div id="restore-final" hidden>
+              <h5 data-text="restore.finalTitle">Final confirmation — exact proposed record</h5>
+              <p id="restore-proposed"></p>
+              <p data-text="restore.timestamp">For replacement, Updated (UTC) is prepared now and retained exactly if you confirm. Creation time stays local; revision advances. Nothing has been applied yet.</p>
+              <div class="backup-actions"><button id="restore-cancel" type="button" data-text="restore.cancel">Cancel</button><button id="restore-confirm" type="button" aria-describedby="restore-proposed backup-warning" data-text="restore.confirm">Confirm restore</button></div>
+            </div>
+            <p id="restore-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1" data-text="restore.idle">A validated, current preview is required before restoration.</p>
+            <button id="restore-recover" type="button" hidden data-text="restore.recover">Retry saved-settings refresh</button>
+          </section>
+        </section>
+      </section>
+      <footer class="page-footer"><p id="settings-status" role="status" aria-live="polite" aria-atomic="true">Preferences are temporary until browser storage is checked.</p><p id="settings-storage-help" data-text="settings.storageHelp">Only language and appearance preferences are stored in this browser. Browsers can remove local data. Local backup export, validation and explicitly confirmed restoration are available.</p><p data-text="shell.scope">Application shell only. Installation and offline access depend on browser support and a complete download. Personal records and module features are not yet available.</p><p class="translation-note" hidden data-text="settings.translationReview">Malayalam wording is provisional and awaiting review.</p></footer>
+    </main>
+  </div>
+  <div class="mobile-navigation">
+    <nav class="bottom-nav" aria-label="Main navigation" data-aria="a11y.navigation">
+      <div id="primary-nav"></div>
+      <button id="more-toggle" type="button" aria-expanded="false" aria-controls="more-panel"><span id="more-icon"></span><span data-text="nav.more">More</span></button>
+    </nav>
+    <nav id="more-panel" class="more-panel" aria-label="More navigation" data-aria="a11y.moreNavigation" hidden></nav>
+  </div>
+  <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  <noscript><p class="noscript">Enable JavaScript to explore this application preview. No personal records are collected.<br><span lang="ml">ഈ പ്രിവ്യൂ കാണാൻ JavaScript പ്രവർത്തനക്ഷമമാക്കുക. വ്യക്തിഗത വിവരങ്ങൾ ശേഖരിക്കുന്നില്ല.</span></p></noscript>
+</body>
+</html>
