@@ -210,7 +210,7 @@ Future modules extend the shell, reusable patterns, design tokens, shared text k
 
 ### Stage 3: Local data storage architecture and export/import backups
 
-- Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 is ready for planning and separately approved synthetic-data development. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
+- Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Publishing isolation and separate personal-use approval remain pending.
 - Approved boundary follows the dedicated production origin and privacy gates below. Only preferences and isolated synthetic data are currently permitted.
 - Define local storage structures, safe migrations and backup export/import.
 - Progressive allocation: F03 stores only activated module schemas with stable identities/versions and record ownership; later scientific/trial records extend storage through safe migrations instead of an upfront universal data system.
@@ -221,6 +221,35 @@ Future modules extend the shell, reusable patterns, design tokens, shared text k
 
 - Implement task management ordered by priority and urgency, the Eisenhower matrix and Today top 3.
 - Completion criteria: task changes persist; matrix placement follows priority and urgency; Today shows up to 3 tasks in the agreed order; relevant mobile, console, offline and backup tests pass and are confirmed by the user.
+
+#### Approved F04 design (2026-12-30)
+
+Use Tasks with Today first, All tasks, Matrix and Completed. Keep integrated Home at Stage 11. Add, edit, complete, reopen and explicitly confirm permanent deletion. Offer backup first and selective recovery. Require a title up to 200 Unicode code points. Both independent user flags default off. An optional due date never changes either flag. Use the [storage contract](STORAGE.md) and [publication gates](RELEASE.md).
+
+1. Order by important and urgent (Do first), important only (Plan), urgent only (Consider delegating), neither (Review later). No communication or assignment. Within each group order by earliest deadline, undated last, then creation ascending and stable ID. Show every group, including empty ones.
+2. Open dates before local today are overdue. Label due today separately. Undated tasks remain eligible. Recompute at local midnight, foreground return and clock/zone change, keeping calendar dates intact. Completed items appear separately by descending completion time then ID. Reopening uses saved flags and date.
+3. Today shows up to three distinct open tasks. Explain each suggestion. Ordered daily pins come first, then eligible tasks in matrix order. A fourth pin requires explicit replacement. Allow move, unpin, hide for today, undo and reset. Unpin returns eligibility. Completion/deletion frees the place and removes choices atomically. Reopen without an old pin. Expire choices at day change. Empty days are valid.
+4. Preserve English and Malayalam, native controls, labels, visible focus, keyboard support, saved-state announcements, large touch targets, long-text wrapping, one-column phone sections and a wider two-by-two layout. Support offline cold starts, editing, backup and safe worker updates. Keep inputs local, render as text and retain drafts on failure. No titles in URLs, logs, requests, cache entries or tab messages.
+5. F04 is a transparent organisational rule. Exclude assessments, inferred delay, automatic behavioural observations, validated-score claims, timers, recurring tasks, advanced automation, collaboration and cloud sync. Keep scientific, permission and bilingual review gates intact.
+
+#### Approved sequence with individual approval before each slice
+
+Each row depends on acceptance of the previous row. Use only free tools, one coding agent and synthetic fixtures. Check status before edits and review the final diff. Record severity, impact, remedies, actual results, limitations and exact phone steps here. Review affected bilingual layouts at 320–390 CSS pixels, enlarged text, keyboard, screen reader, console, network, offline restart, shared preferences and verified release inventory for each implementation. Preserve waiting-worker behaviour, CSP and repository-relative assets.
+
+| Slice | Expected files and security boundary | Required evidence before advancing |
+| --- | --- | --- |
+| 4A | PLAN.md, RELEASE.md, STORAGE.md. Audit publishing paths and freeze proposal | Owner checks private settings. Separate authorisation for isolation and publication, then confirm an ordinary main push leaves fallback and primary intact |
+| 4B | js/data/origin.js, app, database, backup and packaging checks | Deny unknown hosts, aliases, direct calls and cached bypasses. Preserve fallback v1. Exclude synthetic harness from both artifacts |
+| 4C | js/data/schema.js, database.js, tasks.js, STORAGE.md | Synthetic v1/v2 preservation, recovery build, rollback, blocked connections, concurrent writers, quota and round-trip capacity proof |
+| 4D | js/data/backup.js, js/ui/data-panel.js, locales and CSS | Local bounded format-2 export and read-only preview. Exercise v1 compatibility, hostile text, Unicode, limits and stale downloads |
+| 4E | Backup, database, preference/task boundaries and data panel | Atomic restore before entry. Test empty target, v1 task preservation, conflicts, cancellation, stale proposal, interrupted import and repeat no-op |
+| 4F | js/views/tasks.js, app, modules, data, locales and CSS | Mobile synthetic creation, editing, completion and reopening. Test invalid titles, safe rendering, stale edits and offline persistence |
+| 4G | Task view, transaction and confirmation copy | Test Cancel, double activation, stale deletes, aborted cleanup and selective recovery |
+| 4H | js/task-order.js, Tasks view, locales and CSS | Test all four quadrants, stable ties, undated tasks, overdue dates, leap days and reflow |
+| 4I | Today view within Tasks, js/data/today.js, order and transaction wiring | Test 0–4 eligible tasks, daily overrides, replacement, rollover, time-zone changes, offline restoration and concurrency |
+| 4J | Release inventory, release and planning registers, README | Agree controlled test first, verify candidate and both hosts, waiting update and recovery. Require separate publication, functional, privacy, personal-use and final user gates |
+
+Phone script for later synthetic testing: switch English/Malayalam and all themes at 200% text, navigate by touch and assistive technology. Create A–D in quadrant order with B undated and C due yesterday. Expect A/B/C. Add a tie, edit and reopen, pin D, hide/undo A, try four pins and simulate midnight in isolation. Restart offline and edit/export. Race two tabs. Import format 1 and compare all task/Today fields. Cancel then confirm deletion and recover selectively. Restore twice in an isolated empty test profile. Reject malformed files. Verify waiting activation, offline retention, disabled recovery and fallback settings separately.
 
 ### Stage 5: Procrastination fighter and focus tools
 
@@ -277,6 +306,73 @@ Future modules extend the shell, reusable patterns, design tokens, shared text k
 - Completion criteria: agreed tracking works at phone widths, preserves privacy and data, works offline as required and participates in backups; user confirms required tests.
 
 ## Current status
+
+### Stage 4A owner migration and pre-proof baseline (2026-12-30)
+
+Supersedes the earlier main-source warnings for the current deployment. Owner manually migrated Pages. Keep routine pushes frozen until the separately authorised documentation-only proof is reviewed. No Slice 4B or personal-use authority.
+
+**Owner-confirmed dashboard settings.** Fallback branch locked, administrator bypass forbidden, force pushes and deletion disallowed. Pages serves pages-preferences-2.0.7 at /(root) with HTTPS enforced. The owner also confirmed the sole environment branch and successful run 6.
+
+**Independent read-only checks.** Local and remote main remain at 2335a845572545730f0cf2c49c88eac230e13cdd. Remote fallback and successful [run 6](https://github.com/basharkp/Kaizora/actions/runs/52626392824) match d8bf6bbab259d0aa5d3475f4ba5a31d5cad5b608. Latest [github-pages deployment 8943817662](https://api.github.com/repos/basharkp/Kaizora/deployments/8943817662/statuses) succeeded from that branch at https://basharkp.github.io/Kaizora/. Public API reports protected=true and one custom environment branch policy for the exact fallback branch. Detailed protection returned 401, Pages settings 404 and the public ruleset list was empty. Individual lock and bypass settings and root selector rely on owner evidence. Live HTTP redirected 301 to HTTPS.
+
+Strict GitHub verifier passed 31/31 including the directory URL for index.html, direct 200, TLS, MIME, SHA-256, release 2.0.7 and icons. All 18 excluded probes in RELEASE.md returned 404. Reviewed matching code registers sw.js relative to /Kaizora/ and checks scope equality. Manifest id/start/scope are ./ and no scope-broadening header appeared. Schema v1 creates meta and preferences only, format 1 validates preferences and Tasks routes to the unfinished placeholder. Network and source checks only. Installed-worker control, phone continuity, console, accessibility, cold offline and actual backup interaction remain pending.
+
+Cloudflare production matched 31/31 HTTP 200 responses and exact bytes via Windows curl. Python strict verification again reported certificate expiry. No dashboard deployment ID available. Medium risk of client trust failures remains pending clean-device verification. High risk of accidental publication remains until a real main push proves trigger isolation. High privacy gate remains for public previews and future records. No settings, deployment, application, database, backup or independent evidence changes. Initial three unstaged drafts preserved. Only planning and release notes extended.
+
+Next proposed commit: docs: record Stage 4A fallback isolation and production baseline. Include only PLAN.md, RELEASE.md and STORAGE.md after separate approval. Repeat the [proof procedure](RELEASE.md) and obtain owner confirmation before advancing.
+
+### Stage 4A fallback branch push (2026-12-30)
+
+Supersedes the local preparation entry below. Original unpublished root `71e69a4043a5ae9ef9df571ee02e5cabf244f81a` used a generic noreply identity that could attribute work to another GitHub account. With owner approval the author and committer were corrected to the repository owner's ID-based GitHub noreply identity. The reviewed replacement root is `d8bf6bbab259d0aa5d3475f4ba5a31d5cad5b608`. Both have tree `3f30143231eaa86af5b63377bb0f522ad3911a11` and the same 32-file inventory and SHA-256 recorded below.
+
+Preflight passed. Remote advertised only main, the latest github-pages deployment used main, the corrected parentless commit and both identities matched, and all pinned bytes and checksums passed. Executed once with owner approval:
+
+```powershell
+git push --no-follow-tags origin refs/heads/pages-preferences-2.0.7:refs/heads/pages-preferences-2.0.7
+```
+
+Git reported one new branch. Remote refs and GitHub API confirmed the corrected SHA, no parents, author and committer both attributed to basharkp, and an exact recursive match of all 32 paths, modes and blob IDs. Local and remote main remained at `2335a845572545730f0cf2c49c88eac230e13cdd`. Main stayed checked out. Index and three draft hashes matched before and after push, then only this PLAN.md entry was added. Documentation remains unstaged.
+
+Before and after, GitHub Pages latest deployment 8940957006 referenced main and all 31 strict live comparisons passed. Cloudflare production matched 31/31 public 2.0.7 files by Windows curl HTTP 200 and byte comparison on both checks. Cloudflare dashboard deployment ID was inaccessible. The earlier Python TLS discrepancy remains open (medium). Browser, phone, offline and actual isolation tests remain pending.
+
+High risk: GitHub Pages still publishes main. Hold main pushes pending separately approved protection, environment and source changes, live checks and isolation proof. Cloudflare previews remain public. No deployment settings changed. Slice 4B remains gated.
+
+### Stage 4A local fallback preparation (2026-12-30)
+
+Owner approved only the local branch portion of the [isolation procedure](RELEASE.md). Local branch `pages-preferences-2.0.7` is ready for review. GitHub Pages still publishes main. Hold main pushes, including documentation. Remote branch creation, protection, environment changes, source switch, publication, isolation proof and Slice 4B each remain gated.
+
+**Owner-confirmed dashboard evidence.** The owner confirmed GitHub Pages uses main at /(root), github-pages allows only main, branch protection configuration is available, and GitHub has no collaborators, webhooks or deploy keys. Both providers have two-factor authentication enabled. The owner restricted Render's former all-repository installation to the other required repositories, excluding Kaizora. Cloudflare has one account member, no user or account API tokens, no connected Git repository and manual uploads. Preview access remains public. These reports supplement the earlier public checks. Private settings were not independently inspected here.
+
+**Independent local evidence.** Source `2335a845572545730f0cf2c49c88eac230e13cdd` on main, parentless fallback commit `71e69a4043a5ae9ef9df571ee02e5cabf244f81a`, tree `3f30143231eaa86af5b63377bb0f522ad3911a11`. Used a temporary Git index and committed blobs only. All 32 regular 100644 paths and object IDs match the source subset. Total 222,933 bytes. SHA-256 of concatenated lines in ascending path order (lowercase SHA-256, two ASCII spaces, relative path, LF) is `236769be1d96993ea13c37ac48493e6ab106938e12592414c56076e0bf888f9b`. The pinned worker lists the exact 30 shell paths and hashes. Add sw.js and empty .nojekyll. All 30 hashes, pinned worker digest, empty marker, 2.0.7 HTML/app/worker markers, relative manifest paths, icon checks and v1 preference schema checked. All 17 omitted source paths are docs, Git controls, host-specific deployment files or tools. Only the existing Tasks placeholder is present. No new entry or record handling.
+
+**Preservation and review.** Initial main had only the expected unstaged PLAN.md, RELEASE.md and STORAGE.md. Their raw hashes and the real index hash matched immediately after branch creation. Only this entry was then added to the existing PLAN.md draft. No checkout, merge, staging on main, network publication, account operation, fixture, backup, database or audit evidence access. Static checks found no credential patterns, personal exports, symlinks, submodules or workflow in the selected tree. A neutral release identity avoids publishing workstation contact details. Confirm GitHub accepts the publishing identity and generated job before any source switch.
+
+| Severity | Remaining impact and next safeguard |
+| --- | --- |
+| High | Routine main pushes still publish to the shared fallback origin. Require separate approval of the single new remote branch, verify its exact tree, then review lock enforcement and both publishing settings before any switch. |
+| High | Public Cloudflare previews can expose uploaded code. Keep private files and enabled task builds out of all uploads. Agree on controlled synthetic testing before real records. Owner access review reduces publisher risk. Recheck effective permissions and bypass rules before release. |
+| Medium | The main-only environment could reject the first fallback release. Confirm exact branch eligibility and worker continuity under separate approval. The previously recorded TLS discrepancy remains open. |
+
+Pending after separately approved publication: live byte and trigger checks, console, accessibility and installed phone. On the GitHub /Kaizora/ installation at phone width, verify the site address, 2.0.7 and existing language/theme, export preferences privately, close all clients, restart offline and check saved settings. Validate the format-1 file locally without replacement. Confirm Tasks still shows its placeholder and verify Cloudflare independently. No runtime tests in this local Git-only step. Keep the existing installations and evidence. Next decision is the single fallback push only.
+
+### Stage 4A audit and documentation (2026-12-30)
+
+User approved the Stage 4 design with clarifications. The [publishing evidence and proposed procedure](RELEASE.md) and [v2 recovery and capacity requirements](STORAGE.md) govern subsequent decisions. Only read-only audit and these three documentation changes are authorised. The last Stage 3 evidence below remains historical. Hold all pushes. No hosting, branch, worker, application, storage or account changes. No collection or Slice 4B approval.
+
+| Severity | Finding, impact and disposition |
+| --- | --- |
+| High | The successful generated Pages run 52603245223 deployed documentation-only main commit 2335a84. Only main is eligible in github-pages and it is unprotected. Future routine pushes could publish task code. Freeze pushes until the pinned fallback branch, lock, environment and source switch are separately approved and verified. |
+| High | Effective publisher access, external automation, Cloudflare dashboard mode and MFA remain unknown. A trusted-origin script could read private data. Require owner inspection, controlled synthetic test agreement and a separate privacy gate. Exact-origin checks provide no authentication or encryption. |
+| High | A v1 rollback after migration could strand v2 records. Output size, escaping and revision headroom could make a saved backup unrestorable. Require tested schema-aware recovery and round-trip invariants before migration. |
+| Medium | Python rejected the Cloudflare certificate chain again. Windows curl matched 31/31 responses. Investigate on a clean device with strict verification before any sensitive release. |
+| Medium | Switching the source while the environment permits only main could block publication. Verify the exact branch rule before switching, preserve working clients and stop on drift. |
+| Low | GitHub currently serves PLAN.md. Restrict the fallback artifact to 32 reviewed files and verify excluded URLs after publication. Public Git history remains accessible. |
+
+Actual 4A results: initial Git clean, local and remote main aligned, 49 tracked files, zero tracked ignore matches or Git links/submodules. Read-only public GitHub metadata, release 2.0.7 local checks, 33-file existing package verification, GitHub 31/31 strict live checks, Cloudflare 31/31 Windows curl status/hash and sampled headers checked. Python Cloudflare TLS failed. GitHub PLAN.md 200, Cloudflare PLAN.md 404. Dashboard source and publisher permissions require owner verification. No writes to either site, browser storage, backups or independent audit artifacts. No phone, console, accessibility, offline, migration, backup restoration or actual trigger-change tests in this documentation slice. No Stage 4 completion claim.
+
+Final documentation review: all 32 proposed fallback paths match the pinned Git blobs. The existing 33-file Cloudflare folder passed verification again. Local Markdown file links, UTF-8/LF, whitespace and three-document scope checked. No staged files. No secrets, private payloads or new executable code in the reviewed additions. Proposed commit message after isolation review: `docs: record Stage 4 task safeguards and publishing isolation audit`.
+
+Next gate: review the owner checklist and approve the precise isolation operation separately. Stop before any repository publication or Slice 4B.
 
 ### Stage 3 formal closeout (2026-12-30)
 
