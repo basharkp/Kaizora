@@ -3,7 +3,19 @@
 Applies equally to Codex and Antigravity. Read AGENTS.md and PLAN.md, check Git,
 obtain the scoped implementation approval, and allow only one coding agent to
 edit. A release number is an application-file version, not a data-schema version.
-Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B is complete for the tested disabled release only. Slice 4C requires separate approval. Personal access is disabled everywhere. See [PLAN.md](PLAN.md) for the approval gates.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B is complete for the tested disabled release only. Slice 4C is complete for the independently verified non-shipping synthetic IndexedDB v2 foundation. No real installation upgrade is approved. Personal access is disabled everywhere. See [PLAN.md](PLAN.md) for the approval gates.
+
+The owner accepted the independent Slice 4C result within the tested synthetic scope, with capacity and recovery requirements carried forward. The tools remain excluded from deployable packages. This closeout authorises neither a release nor any real installation upgrade. Cloudflare remains on disabled 2.0.8 with IndexedDB v1 and GitHub Pages remains on protected 2.0.7. See the [closeout record](PLAN.md#slice-4c-closeout).
+
+## Focused 4C corrective verification
+
+For F-01a require separate-tab preparation and retention runs for notification and listener faults, plus committed snapshot failure. Inject the second resolver factory exception without quota injection. Confirm zero calendar reads, zero transactions and an identical snapshot on failed setup. After an actual locked mismatch require immediate peer refusal across repeated failed retries. Verify one durable expiry, no command replay and fresh access by both tabs. See [storage contract](STORAGE.md).
+
+Repeat the disposable driver below for F-01 through F-05. Expect 176 single-document checks, separate Chrome tab and lifecycle results, a disabled-shell result and committed expiry after a second Chrome launch. Keep both launches on the same disposable profile and loopback port. Require real Web Locks and independently loaded pages. Simulate calendar and quota only in fixture code. Confirm the freeze event, contention before observation, reference cleanup, rollback, controlled retry and the documented loss on owner termination. Check the reviewed package before and after, plus the 2.0.7 fallback and prior evidence. Preserve existing public pins. Quota and late transaction errors are controlled injections. A synthetic counter or byte estimate never authorises production recovery. [Review results and limitations](PLAN.md)
+
+## 4C non-shipping test boundary
+
+Run python -B tools/check-4c.py with existing Chrome and Node 22+ from the review checkout. Requires external writable temporary storage. The driver verifies the pinned review3 package first. It uses two random loopback ports, a fresh disposable browser profile, a synthetic module allowlist and a separate public application inventory. It never accepts a target host, profile or ordinary installation name. Generate fixtures in memory in that disposable context. Never upload or cache the runner, its source, logs or fixtures. Keep all tools outside both publishing artifacts. Keep release pins, recovery assets and historical audit packages intact. See [local results](PLAN.md).
 
 ## Accepted production release 2.0.8
 
