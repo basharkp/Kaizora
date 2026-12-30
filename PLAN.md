@@ -238,8 +238,8 @@ Each row depends on acceptance of the previous row. Use only free tools, one cod
 
 | Slice | Expected files and security boundary | Required evidence before advancing |
 | --- | --- | --- |
-| 4A | PLAN.md, RELEASE.md, STORAGE.md. Audit publishing paths and freeze proposal | Owner checks private settings. Separate authorisation for isolation and publication, then confirm an ordinary main push leaves fallback and primary intact |
-| 4B | js/data/origin.js, app, database, backup and packaging checks | Deny unknown hosts, aliases, direct calls and cached bypasses. Preserve fallback v1. Exclude synthetic harness from both artifacts |
+| 4A | PLAN.md, RELEASE.md, STORAGE.md. Publishing isolation verified | Complete for the accepted proof scope. Retain separate privacy and release gates |
+| 4B | Planning only after separate approval. Proposed scope includes js/data/origin.js, app, database, backup and packaging checks | Deny unknown hosts, aliases, direct calls and cached bypasses. Preserve fallback v1. Exclude synthetic harness from both artifacts |
 | 4C | js/data/schema.js, database.js, tasks.js, STORAGE.md | Synthetic v1/v2 preservation, recovery build, rollback, blocked connections, concurrent writers, quota and round-trip capacity proof |
 | 4D | js/data/backup.js, js/ui/data-panel.js, locales and CSS | Local bounded format-2 export and read-only preview. Exercise v1 compatibility, hostile text, Unicode, limits and stale downloads |
 | 4E | Backup, database, preference/task boundaries and data panel | Atomic restore before entry. Test empty target, v1 task preservation, conflicts, cancellation, stale proposal, interrupted import and repeat no-op |
@@ -306,6 +306,18 @@ Phone script for later synthetic testing: switch English/Malayalam and all theme
 - Completion criteria: agreed tracking works at phone widths, preserves privacy and data, works offline as required and participates in backups; user confirms required tests.
 
 ## Current status
+
+### Stage 4A closeout (2026-12-30)
+
+Slice 4A is complete for verified publishing isolation. Slice 4B is ready for separately authorised planning only. This entry supersedes the historical preparation, push freeze and pending migration entries below. The owner accepted the independent proof audit. Stage 4 remains open. Require separate approval for every commit, push, implementation and release. Keep personal records blocked pending controlled synthetic testing, security verification and explicit functional and privacy acceptance.
+
+**Accepted independent evidence.** Documentation-only main proof 1121e0b66b364840a647a6160372097ad07f394f changed PLAN.md, RELEASE.md and STORAGE.md. Pages stayed on protected pages-preferences-2.0.7 at d8bf6bbab259d0aa5d3475f4ba5a31d5cad5b608. Latest successful deployment 8943817662 and Actions run 52626392824 (#6) stayed unchanged. No new Pages job or deployment followed the main push. Public metadata confirmed protection and the sole exact fallback environment branch. GitHub Pages and Cloudflare production each matched 31/31 release 2.0.7 files. All 18 excluded GitHub site paths returned 404. See [release hashes and probes](RELEASE.md). Cloudflare byte equality establishes unchanged served application content. Inaccessible deployment history precludes ruling out a same-byte redeployment.
+
+**Owner evidence.** The owner confirmed the branch lock, administrator enforcement, force-push and deletion prohibitions, fallback root, HTTPS and environment selection. The earlier owner reports below cover MFA, GitHub access, Render exclusion, Cloudflare membership, tokens and manual uploads. Detailed private controls were outside independent API access. Owner confirmed **7/7 phone continuity checks passed** following the migration. The recorded phone procedure covers the existing fallback, release and preferences, export and preview, unfinished Tasks, offline restart and separate primary check. Preserve the aggregate confirmation without inventing individual measurements.
+
+**Remaining risks.** High: public Cloudflare previews and shared-origin fallback exposure require continued package isolation and preferences-only fallback. Recheck permissions and deployment rules after changes. Medium: Windows Python certificate expiry discrepancy remains unresolved despite successful Windows curl comparisons. Require clean-device strict TLS review and owner deployment history when available. Retain earlier accessibility, linguistic, browser, scientific and recovery gaps.
+
+Documentation closeout used the accepted audit and owner results. Local review confirmed the three-file proof diff, expected refs and clean initial main. The five existing documents agree on scope. Whitespace and tracked-ignore checks passed, index empty. Release 2.0.7 passed 30 checksums, version, manifest and icon checks. The existing Cloudflare package matched all 33 files. No new live, phone, console, offline or storage tests in this closeout. Next decision is approval to plan 4B.
 
 ### Stage 4A owner migration and pre-proof baseline (2026-12-30)
 
@@ -376,7 +388,7 @@ Next gate: review the owner checklist and approve the precise isolation operatio
 
 ### Stage 3 formal closeout (2026-12-30)
 
-The user accepts the tested 2.0.7 foundation. Stage 3 is complete within this scope. Only preferences and operational metadata have production stores. Stage 4 is ready for planning and synthetic development after scoped approval. Tasks and personal-record storage are unimplemented. This entry supersedes earlier pending statuses. Preserve earlier results as dated evidence.
+The user accepts the tested 2.0.7 foundation. Stage 3 is complete within this scope. Only preferences and operational metadata have production stores. Slice 4A is complete for verified publishing isolation. Slice 4B is ready for separately authorised planning only. Tasks and personal-record storage are unimplemented. This entry supersedes earlier pending statuses. Preserve earlier results as dated evidence.
 
 | Evidence | Outcome |
 | --- | --- |

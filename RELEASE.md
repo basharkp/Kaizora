@@ -3,7 +3,7 @@
 Applies equally to Codex and Antigravity. Read AGENTS.md and PLAN.md, check Git,
 obtain the scoped implementation approval, and allow only one coding agent to
 edit. A release number is an application-file version, not a data-schema version.
-Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is an audit and publication isolation remains pending. See [PLAN.md](PLAN.md) for the approval gates.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B is ready for separately authorised planning only. See [PLAN.md](PLAN.md) for the approval gates.
 
 ## Production policy from 2026-12-30
 
@@ -11,7 +11,11 @@ Use the verified 33-file manual Pages package for the current release. Keep the 
 
 ## Stage 4A publishing audit (2026-12-30)
 
-### Active pre-proof baseline after owner migration
+### Accepted isolation result
+
+The documentation-only main push at 1121e0b66b364840a647a6160372097ad07f394f left the fallback deployment and Actions history below unchanged. Release 2.0.7 matched on both hosts (31/31 each), with 18/18 excluded GitHub paths returning 404. Owner confirmed phone continuity 7/7. Cloudflare deployment history was inaccessible. Matching content cannot exclude a same-byte upload. Preserve the fallback lock and exact environment rule. Recheck after publishing or integration changes. Keep public previews free of private data and resolve the Windows Python TLS discrepancy before sensitive use. [Evidence and remaining gates](PLAN.md)
+
+### Historical pre-proof baseline after owner migration
 
 Steps 1?4 of the original procedure below are historical. Keep the selected source in place. [PLAN.md](PLAN.md) separates the dashboard evidence from public checks. GitHub Pages deployment 8943817662, run 52626392824 (#6), branch pages-preferences-2.0.7, commit d8bf6bbab259d0aa5d3475f4ba5a31d5cad5b608, tree 3f30143231eaa86af5b63377bb0f522ad3911a11. Main before proof is 2335a845572545730f0cf2c49c88eac230e13cdd.
 
