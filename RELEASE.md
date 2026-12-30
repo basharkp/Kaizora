@@ -3,9 +3,13 @@
 Applies equally to Codex and Antigravity. Read AGENTS.md and PLAN.md, check Git,
 obtain the scoped implementation approval, and allow only one coding agent to
 edit. A release number is an application-file version, not a data-schema version.
-Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. See [PLAN.md](PLAN.md) for the approval gates.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B is complete for the tested disabled release only. Slice 4C requires separate approval. Personal access is disabled everywhere. See [PLAN.md](PLAN.md) for the approval gates.
 
-## Sole approved publication candidate, unpublished 2.0.8 review3
+## Accepted production release 2.0.8
+
+Owner confirmed manual Cloudflare publication of the approved review3 folder, 15/15 physical-phone acceptance and independent Google Colab strict TLS and live release verification. Codex confirmed 32/32 application bytes and MIME types, 32/32 header sets, 25/25 excluded paths returning the approved 404 and 31/31 matching fallback files. Protected GitHub Pages stayed at 2.0.7 with latest deployment 8943817662 unchanged. Matching bytes cannot establish complete Cloudflare history. Retain H-01, M-03 and [all open acceptance gates](PLAN.md). Earlier preparation holds are historical. Personal access remains disabled.
+
+## Published review3 pins and historical preparation
 
 The owner accepted independent N-01 verification for **dist/cloudflare-pages-2.0.8-review3**. Commit preparation only. Freeze review2 and the original candidate as audit evidence. The review2 instructions and pins below are historical. No upload. Preserve the approved 2.0.7 packages. Only js/ui/data-panel.js and sw.js differ from review2. All other 32 files match exactly, including the disabled policy and host controls.
 

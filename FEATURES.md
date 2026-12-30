@@ -1,6 +1,6 @@
 # Kaizora Feature Requirements Register
 
-Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Slice 4A is complete for verified publishing isolation. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Slice 4A is complete for verified publishing isolation. Slice 4B is complete for the tested disabled 2.0.8 release. Slice 4C requires separate approval for planning and isolated synthetic development only. Personal access is disabled everywhere. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
 
 ## Scope and status
 

@@ -239,8 +239,8 @@ Each row depends on acceptance of the previous row. Use only free tools, one cod
 | Slice | Expected files and security boundary | Required evidence before advancing |
 | --- | --- | --- |
 | 4A | PLAN.md, RELEASE.md, STORAGE.md. Publishing isolation verified | Complete for the accepted proof scope. Retain separate privacy and release gates |
-| 4B | Disabled release candidate 2.0.8 prepared locally. Independent findings accepted for review3. Publication and owner testing remain gated | Deny unknown hosts, aliases, direct calls and cached bypasses. Preserve fallback v1. Exclude synthetic harness from both artifacts |
-| 4C | js/data/schema.js, database.js, tasks.js, STORAGE.md | Synthetic v1/v2 preservation, recovery build, rollback, blocked connections, concurrent writers, quota and round-trip capacity proof |
+| 4B | Complete for the verified disabled 2.0.8 scope. Owner accepted 15/15 phone checks | Deny unknown hosts, aliases, direct calls and cached bypasses. Preserve fallback v1. Exclude synthetic harness from both artifacts |
+| 4C | Ready only for separately authorised planning and isolated synthetic development. Proposed files include js/data/schema.js, database.js, tasks.js, STORAGE.md | Synthetic v1/v2 preservation, recovery build, rollback, blocked connections, concurrent writers, quota and round-trip capacity proof |
 | 4D | js/data/backup.js, js/ui/data-panel.js, locales and CSS | Local bounded format-2 export and read-only preview. Exercise v1 compatibility, hostile text, Unicode, limits and stale downloads |
 | 4E | Backup, database, preference/task boundaries and data panel | Atomic restore before entry. Test empty target, v1 task preservation, conflicts, cancellation, stale proposal, interrupted import and repeat no-op |
 | 4F | js/views/tasks.js, app, modules, data, locales and CSS | Mobile synthetic creation, editing, completion and reopening. Test invalid titles, safe rendering, stale edits and offline persistence |
@@ -307,6 +307,18 @@ Phone script for later synthetic testing: switch English/Malayalam and all theme
 
 ## Current status
 
+### Slice 4B closeout - accepted disabled release 2.0.8
+
+This entry supersedes earlier candidate holds for review3. The owner accepted the independent resolution of M-01, M-02, L-01, L-02, L-03 and N-01 described below. Production serves the approved review3 application. See [release evidence](RELEASE.md). Slice 4B is complete only for this tested disabled scope. Personal access remains disabled everywhere. IndexedDB v1 and backup format 1 remain preferences-only.
+
+The owner confirmed **15/15 physical-phone acceptance tests passed**, including observed waiting-worker behaviour, normal activation, preserved preferences, offline recovery and correct Malayalam rendering. This is the aggregate owner report. Individual measurements and a numbered case breakdown were not supplied. The owner also reports successful independent Google Colab strict TLS and live release verification. Codex did not rerun those checks or the phone tests during closeout.
+
+High H-01 remains open for independently observed Kaspersky-related injection. Medium M-03 remains open for the Windows Python expired-certificate discrepancy. Colab success does not establish its cause. Keep strict TLS and endpoint protections. Public preview access, incomplete Cloudflare deployment-history verification, clean-device privacy checks, actual screen-reader testing, full linguistic review, informational findings and explicit personal-data privacy acceptance all remain open.
+
+4C is ready for separately authorised planning and isolated synthetic development only. No 4C work has started. Prohibit real-installation migration until tested preservation, round-trip backup and schema-aware recovery are accepted. Prohibit personal collection until all applicable security, privacy, controlled testing and explicit owner gates pass. Stage 4 remains open.
+
+This documentation-only review checked scope, encoding, privacy patterns, whitespace and release integrity locally. No new deployment, runtime or device testing. Suggested commit: docs: close Slice 4B for disabled 2.0.8 and retain privacy gates.
+
 ### Stage 4B review3 acceptance for commit preparation
 
 The owner accepted the independent second audit and final N-01 verification. M-01 (transaction exposure), M-02 (link and package validation), L-01 (metadata and message parsing), L-02 (format-1 input limits), L-03 (argument checks) and N-01 (visible Malayalam label) are resolved for this candidate. Earlier review entries below are historical. The [review3 pins](RELEASE.md) identify the sole approved publication candidate. The older packages remain evidence. Neither a commit nor publication is authorised.
@@ -357,7 +369,7 @@ Proposed commit after independent review: fix: confine settings transactions and
 
 ### Stage 4B local review candidate (2026-12-30)
 
-The owner approved implementation with personal access disabled. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. Current public release and locked preferences fallback stay at 2.0.7. No commit, publication, account change, migration, personal data or 4C work. One agent, existing free tools, no added dependencies. See [release reproduction](RELEASE.md) and [storage limits](STORAGE.md).
+The owner approved implementation with personal access disabled. Slice 4B is complete for the tested disabled 2.0.8 release. Slice 4C requires separate approval for planning and isolated synthetic development only. Personal access is disabled everywhere. Current public release and locked preferences fallback stay at 2.0.7. No commit, publication, account change, migration, personal data or 4C work. One agent, existing free tools, no added dependencies. See [release reproduction](RELEASE.md) and [storage limits](STORAGE.md).
 
 Pre-edit review found a clean main, no unexpected refs, fixed v1 transactions, a generic local JSON picker, an exported opener and recursive asset discovery. The two public workers, history, heads, tags and release records showed 2.0.7 as highest published. The prior local 33-file package passed before editing. The fallback ref and all 32 committed paths matched the original source after preparation. Both Cloudflare host controls and all 31 old application files matched the preserved package.
 
@@ -390,7 +402,7 @@ Suggested commit after independent review: `feat: enforce disabled personal acce
 
 ### Stage 4A closeout (2026-12-30)
 
-Slice 4A is complete for verified publishing isolation. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. This entry supersedes the historical preparation, push freeze and pending migration entries below. The owner accepted the independent proof audit. Stage 4 remains open. Require separate approval for every commit, push, implementation and release. Keep personal records blocked pending controlled synthetic testing, security verification and explicit functional and privacy acceptance.
+Slice 4A is complete for verified publishing isolation. Slice 4B is complete for the tested disabled 2.0.8 release. Slice 4C requires separate approval for planning and isolated synthetic development only. Personal access is disabled everywhere. This entry supersedes the historical preparation, push freeze and pending migration entries below. The owner accepted the independent proof audit. Stage 4 remains open. Require separate approval for every commit, push, implementation and release. Keep personal records blocked pending controlled synthetic testing, security verification and explicit functional and privacy acceptance.
 
 **Accepted independent evidence.** Documentation-only main proof 1121e0b66b364840a647a6160372097ad07f394f changed PLAN.md, RELEASE.md and STORAGE.md. Pages stayed on protected pages-preferences-2.0.7 at d8bf6bbab259d0aa5d3475f4ba5a31d5cad5b608. Latest successful deployment 8943817662 and Actions run 52626392824 (#6) stayed unchanged. No new Pages job or deployment followed the main push. Public metadata confirmed protection and the sole exact fallback environment branch. GitHub Pages and Cloudflare production each matched 31/31 release 2.0.7 files. All 18 excluded GitHub site paths returned 404. See [release hashes and probes](RELEASE.md). Cloudflare byte equality establishes unchanged served application content. Inaccessible deployment history precludes ruling out a same-byte redeployment.
 
@@ -469,7 +481,7 @@ Next gate: review the owner checklist and approve the precise isolation operatio
 
 ### Stage 3 formal closeout (2026-12-30)
 
-The user accepts the tested 2.0.7 foundation. Stage 3 is complete within this scope. Only preferences and operational metadata have production stores. Slice 4A is complete for verified publishing isolation. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. Tasks and personal-record storage are unimplemented. This entry supersedes earlier pending statuses. Preserve earlier results as dated evidence.
+The user accepts the tested 2.0.7 foundation. Stage 3 is complete within this scope. Only preferences and operational metadata have production stores. Slice 4A is complete for verified publishing isolation. Slice 4B is complete for the tested disabled 2.0.8 release. Slice 4C requires separate approval for planning and isolated synthetic development only. Personal access is disabled everywhere. Tasks and personal-record storage are unimplemented. This entry supersedes earlier pending statuses. Preserve earlier results as dated evidence.
 
 | Evidence | Outcome |
 | --- | --- |
