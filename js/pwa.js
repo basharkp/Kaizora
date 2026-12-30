@@ -1,7 +1,8 @@
+import { documentRelease } from './data/origin.js';
 import { text, translateElement } from './i18n.js';
 
 // Stamped with index.html and sw.js by tools/release.py. No persistent settings.
-const APP_RELEASE = '2.0.7';
+const APP_RELEASE = '2.0.8';
 const base = new URL('../', import.meta.url);
 let registration;
 let prompt;
@@ -82,7 +83,7 @@ async function performCheck(repair, update) {
     const result = await ask(worker, repair && navigator.onLine ? 'REPAIR' : 'CHECK');
     // A damage/repair notification invalidates an earlier in-flight answer.
     if (epoch !== cacheEpoch) { checkQueued = true; return; }
-    if (result?.release !== APP_RELEASE || document.querySelector('meta[name="kaizora-release"]').content !== APP_RELEASE) {
+    if (result?.release !== APP_RELEASE || documentRelease() !== APP_RELEASE) {
       status = 'pwa.mismatch';
     } else if (!result.complete) {
       status = navigator.onLine ? 'pwa.failed' : 'pwa.missing';

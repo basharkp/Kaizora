@@ -4,36 +4,24 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import stat
 import sys
 
 import release
 
 ROOT = release.ROOT
-OUTPUT = ROOT / "dist/cloudflare-pages"
+OUTPUT = ROOT / "dist/cloudflare-pages-2.0.8-review3"
 HOST = ROOT / "deploy/cloudflare"
-# Independent pins for the reviewed 2.0.7 worker (including its entire
+# Independent pins for the reviewed 2.0.8 worker (including its entire
 # inventory) and the two host controls. Review again for each new release.
-WORKER = "cdcbc15cbd03cef60917cc650b312a9d8eee1db5364875fcd1464a3f52392bcf"
+WORKER = "bd84d7230573b6954703cefed39847bab1feaf594ec9bdd2906674ffde56163e"
 CONTROLS = {
     "_headers": "cd32fb944b77e35191af55b8072ac129dca20106bf038760d77783cebde41ebd",
     "404.html": "fb9a2311176118efb5bef8cc862b929acb54e17986d1c8cac98ee0161604ec50",
 }
 
 
-def inspect_path(path, directory=False):
-    info = path.lstat()
-    if stat.S_ISLNK(info.st_mode) or getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT:
-        raise ValueError("Link or reparse point refused")
-    if directory:
-        if not stat.S_ISDIR(info.st_mode):
-            raise ValueError("Expected a directory")
-    elif not stat.S_ISREG(info.st_mode) or info.st_nlink != 1:
-        raise ValueError("Expected a single regular file")
-
-
 def read_checked(path, digest):
-    inspect_path(path)
+    release.inspect_path(path)
     data = path.read_bytes()
     if hashlib.sha256(data).hexdigest() != digest:
         raise ValueError("Checksum mismatch for " + path.name)
@@ -41,7 +29,7 @@ def read_checked(path, digest):
 
 
 def check_tree(folder, expected):
-    inspect_path(folder, directory=True)
+    release.inspect_path(folder, directory=True)
     children = {}
     for name, digest in expected.items():
         first, _, rest = name.partition("/")
@@ -57,6 +45,8 @@ def check_tree(folder, expected):
 
 def inventory(worker):
     assets = json.loads(re.search(rb"const ASSETS = (\{.*?\});", worker, re.S)[1])
+    if assets.keys() != release.SHELL:
+        raise ValueError("Worker paths differ from the reviewed shell")
     for name in assets:
         if name in ("index.html", "manifest.webmanifest"):
             continue
@@ -68,20 +58,20 @@ def inventory(worker):
 def prepare(verify):
     assets = inventory(read_checked(ROOT / "sw.js", WORKER))
     for name in ("index.html", "manifest.webmanifest", ".nojekyll"):
-        inspect_path(ROOT / name)
+        release.inspect_path(ROOT / name)
     for folder in ("assets", "css", "js"):
         prefix = folder + "/"
         check_tree(ROOT / folder, {n[len(prefix):]: h for n, h in assets.items() if n.startswith(prefix)})
-    inspect_path(HOST.parent, directory=True)
+    release.inspect_path(HOST.parent, directory=True)
     check_tree(HOST, CONTROLS)
     if release.check() != assets:
         raise ValueError("Release inventory disagreement")
     expected = assets | {"sw.js": WORKER} | CONTROLS
     if OUTPUT.parent.exists():
-        inspect_path(OUTPUT.parent, directory=True)
+        release.inspect_path(OUTPUT.parent, directory=True)
     if not verify:
         OUTPUT.parent.mkdir(exist_ok=True)
-        inspect_path(OUTPUT.parent, directory=True)
+        release.inspect_path(OUTPUT.parent, directory=True)
         OUTPUT.mkdir()  # Never merge into, overwrite or clean an existing folder.
         for name, digest in expected.items():
             source = HOST if name in CONTROLS else ROOT
@@ -91,7 +81,7 @@ def prepare(verify):
             with target.open("xb") as stream:
                 stream.write(data)
     check_tree(OUTPUT, expected)
-    print(f"PASS dist/cloudflare-pages: {len(expected)} exact files, {len(assets)} shell + worker + 2 controls")
+    print(f"PASS dist/cloudflare-pages-2.0.8-review3: {len(expected)} exact files, {len(assets)} shell + worker + 2 controls")
 
 
 if __name__ == "__main__":

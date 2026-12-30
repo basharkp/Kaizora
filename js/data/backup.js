@@ -1,12 +1,14 @@
-import { readExistingSettings, writeExistingSettings } from './database.js';
-import { DATABASE_VERSION, StorageFailure, exactKeys, timestamp, validatePreferenceRows, validatePreference } from './schema.js';
+import { readExistingPreferences } from './database.js';
+export { applyRestoration } from './database.js';
+import { allows } from './origin.js';
+import { DATABASE_VERSION, StorageFailure, exactKeys, timestamp, validatePreference } from './schema.js';
 
 const validatedBackups = new WeakSet();
 const snapshots = new WeakSet();
 const comparisons = new WeakSet();
 const proposals = new WeakMap();
 const fields = ['id', 'schemaVersion', 'revision', 'createdAt', 'updatedAt', 'language', 'appearance'];
-const sameRecord = (a, b) => a === b || Boolean(a && b && fields.every(key => a[key] === b[key]));
+export const sameRecord = (a, b) => a === b || Boolean(a && b && fields.every(key => a[key] === b[key]));
 const copyRecord = record => record && Object.freeze(Object.fromEntries(fields.map(key => [key, record[key]])));
 export const RESTORE_REVISION_LIMIT = 1000000000;
 export const RESTORE_COUNTER_LIMIT = Number.MAX_SAFE_INTEGER - 1000000;
@@ -20,36 +22,25 @@ export function setBackupGuard(guarded) {
   backupGeneration++;
 }
 function checkBackupGuard(generation = backupGeneration) {
-  if (backupGuarded || generation !== backupGeneration) throw new StorageFailure('guarded');
+  if (!allows('preferences') || backupGuarded || generation !== backupGeneration) throw new StorageFailure('guarded');
 }
 
 export function sameSnapshot(first, second) {
   return Boolean(first && second && first.id === second.id && first.mutation === second.mutation);
 }
 
-function readSnapshot() {
-  return readExistingSettings((transaction, result, fail) => {
-    const meta = transaction.objectStore('meta').get('database');
-    // Only the current singleton is supported. Two rows detect unexpected data
-    // without loading an unbounded collection or silently omitting a record.
-    const preferences = transaction.objectStore('preferences').getAll(null, 2);
-    let remaining = 2;
-    const received = () => {
-      if (--remaining) return;
-      try {
-        validatePreferenceRows(preferences.result, meta.result);
-        const records = preferences.result;
-        const snapshot = Object.freeze({ records: Object.freeze(records.map(copyRecord)), stamp: Object.freeze({ id: meta.result.id, mutation: meta.result.mutation }) });
-        snapshots.add(snapshot);
-        result(snapshot);
-      } catch (error) { fail(error); }
-    };
-    meta.onsuccess = received;
-    preferences.onsuccess = received;
+async function readSnapshot() {
+  const { meta, record } = await readExistingPreferences();
+  const snapshot = Object.freeze({
+    records: Object.freeze(record ? [copyRecord(record)] : []),
+    stamp: Object.freeze({ id: meta.id, mutation: meta.mutation }),
   });
+  snapshots.add(snapshot);
+  return snapshot;
 }
 
 export async function prepareBackup() {
+  if (arguments.length) throw new StorageFailure('invalid');
   const generation = backupGeneration;
   checkBackupGuard(generation);
   const snapshot = await readSnapshot(); // Resolves only after transaction complete.
@@ -65,7 +56,7 @@ export async function prepareBackup() {
   };
   const blob = new Blob([`${JSON.stringify(backup, null, 2)}\n`], { type: 'application/json;charset=utf-8' });
   checkBackupGuard(generation);
-  if (blob.size > 5 * 1024 * 1024) throw new StorageFailure('export');
+  if (blob.size > BACKUP_LIMITS.bytes) throw new StorageFailure('export');
   return {
     blob, stamp: snapshot.stamp, exportedAt, count: snapshot.records.length,
     filename: `kaizora-${exportedAt.slice(0, 10)}.backup.json`,
@@ -73,14 +64,21 @@ export async function prepareBackup() {
 }
 
 export async function backupIsCurrent(stamp) {
+  if (arguments.length !== 1 || !exactKeys(stamp, ['id', 'mutation'])
+    || typeof stamp.id !== 'string' || !/^[a-f0-9]{32}$/.test(stamp.id)
+    || !Number.isSafeInteger(stamp.mutation) || stamp.mutation < 0) throw new StorageFailure('invalid');
+  const expected = { id: stamp.id, mutation: stamp.mutation };
   const generation = backupGeneration;
   checkBackupGuard(generation);
   const snapshot = await readSnapshot();
   checkBackupGuard(generation);
-  return sameSnapshot(stamp, snapshot.stamp);
+  return sameSnapshot(expected, snapshot.stamp);
 }
 
-export function readPreviewSnapshot() { return readSnapshot(); }
+export async function readPreviewSnapshot() {
+  if (arguments.length) throw new StorageFailure('invalid');
+  return readSnapshot();
+}
 
 export const BACKUP_LIMITS = Object.freeze({ bytes: 5 * 1024 * 1024, records: 10000, depth: 16 });
 
@@ -101,7 +99,8 @@ export async function scanBackupStructure(text, cancelled = () => false) {
   let sliceStarted = performance.now();
   const whitespace = char => char === ' ' || char === '\t' || char === '\r' || char === '\n';
   const reject = code => { throw new BackupValidationFailure(code); };
-  if (text.length > BACKUP_LIMITS.bytes) reject('size');
+  if (arguments.length > 2 || typeof text !== 'string' || typeof cancelled !== 'function') reject('malformed');
+  if (text.length > BACKUP_LIMITS.bytes || new Blob([text]).size > BACKUP_LIMITS.bytes) reject('size');
   if (cancelled()) reject('cancelled');
   for (let index = 0; index < text.length; index++) {
     if (index >= checkpoint) {
@@ -159,12 +158,13 @@ export async function scanBackupStructure(text, cancelled = () => false) {
 }
 
 export async function validateBackupText(text, cancelled = () => false) {
+  if (arguments.length > 2) throw new BackupValidationFailure('malformed');
   await scanBackupStructure(text, cancelled);
   if (cancelled()) throw new BackupValidationFailure('cancelled');
   let value;
   try { value = JSON.parse(text); } catch { throw new BackupValidationFailure('malformed'); }
   if (!exactKeys(value, ['format', 'formatVersion', 'exportedAt', 'schemaVersions', 'recordCounts', 'records'])) throw new BackupValidationFailure('format');
-  if (value.format !== 'kaizora-backup' || value.formatVersion !== 1) throw new BackupValidationFailure('unsupported');
+  if (!allows('preferences') || value.format !== 'kaizora-backup' || value.formatVersion !== 1) throw new BackupValidationFailure('unsupported');
   if (!timestamp(value.exportedAt)) throw new BackupValidationFailure('format');
   if (!exactKeys(value.schemaVersions, ['database', 'preferences'])
     || value.schemaVersions.database !== 1 || value.schemaVersions.preferences !== 1) throw new BackupValidationFailure('unsupported');
@@ -231,6 +231,7 @@ export function restorationDecision(comparison) {
 // The returned immutable object is a single-use capability, not DOM authority.
 // Only real validated backups + completed local snapshots can mint one.
 export function prepareRestoration(comparison, replace = false) {
+  if (arguments.length > 2 || typeof replace !== 'boolean') throw new StorageFailure('invalid');
   const kind = restorationDecision(comparison);
   if (kind !== 'add' && !(kind === 'replace' && replace === true)) throw new StorageFailure(kind);
   const { incoming, saved, stamp } = comparison;
@@ -248,31 +249,10 @@ export function prepareRestoration(comparison, replace = false) {
 
 export function discardRestoration(proposal) { if (proposal) proposals.delete(proposal); }
 
-export function applyRestoration(proposal, signal) {
+// Called synchronously by the database writer. No storage handle crosses modules.
+export function takeRestoration(proposal) {
   const comparison = proposals.get(proposal);
-  if (!comparison) return Promise.reject(Object.assign(new StorageFailure('invalid'), { outcome: 'notStarted' }));
-  proposals.delete(proposal); // Consumed even on abort/failure; never replay confirmation.
-  return writeExistingSettings((transaction, result, fail) => {
-    const meta = transaction.objectStore('meta').get('database');
-    const preferences = transaction.objectStore('preferences').getAll(null, 2);
-    let remaining = 2;
-    const received = () => {
-      if (--remaining) return;
-      try {
-        const saved = validatePreferenceRows(preferences.result, meta.result);
-        if (!sameSnapshot(proposal.stamp, meta.result) || !sameRecord(saved, proposal.previous)) throw new StorageFailure('conflict');
-        if (restorationDecision(comparison) !== proposal.kind) throw new StorageFailure('invalid');
-        validatePreference(proposal.record);
-        if (proposal.mutation > RESTORE_COUNTER_LIMIT || proposal.record.revision > RESTORE_COUNTER_LIMIT) throw new StorageFailure('headroom');
-        const store = transaction.objectStore('preferences');
-        if (proposal.kind === 'add') store.add(proposal.record);
-        else store.put(proposal.record);
-        const updated = { ...meta.result, mutation: proposal.mutation };
-        transaction.objectStore('meta').put(updated);
-        result({ meta: updated, record: proposal.record });
-      } catch (error) { fail(error); }
-    };
-    meta.onsuccess = received;
-    preferences.onsuccess = received;
-  }, signal);
+  if (!comparison) throw new StorageFailure('invalid');
+  proposals.delete(proposal);
+  if (restorationDecision(comparison) !== proposal.kind) throw new StorageFailure('invalid');
 }

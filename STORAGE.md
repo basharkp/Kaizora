@@ -1,6 +1,6 @@
 # Kaizora local storage and recovery architecture
 
-Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 design is approved. Slice 4A is complete for verified publishing isolation. Slice 4B is ready for separately authorised planning only. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 design is approved. Slice 4A is complete for verified publishing isolation. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. Personal records require privacy verification and separate user acceptance. See [PLAN.md](PLAN.md) for evidence and open checks.
 
 ## Authorised scope and gates
 
@@ -10,6 +10,18 @@ Stage 3 is complete for the tested preference, backup, PWA and hosting foundatio
 - Dedicated hosting approved. Verify the controls below before any personal-record collection.
 - No Tasks, timers, procrastination tools, questionnaires, scientific analysis, strategy collection, Firebase, TMDB or other later-stage features. Scientific evidence, content/translation rights and implementation gates remain unchanged.
 - No automatic commit, push, deployment, data clearing or provider integration. One coding agent only.
+
+## Slice 4B candidate boundary
+
+The 2.0.8 candidate keeps preferences available across supported installations. The policy in js/data/origin.js denies personal access on every origin. The shipped mode is disabled and no approved release exists. A future review would need a production source literal and an approved numeric version matching the document release, a secure context and matching global, location and module origins at https://kaizora.pages.dev. HTTPS default port 443 normalises to the same origin. All distinct ports, previews, aliases, opaque origins and fallback hosts fail the private check. Paths, fragments, local/cache values and messages supply no permission. No runtime switch, remote configuration or cached grant. The browser origin boundary supplies neither user authentication nor encryption.
+
+Only Home has a registered renderer. All other routes stay on translated placeholders. The corrected 2.0.8 candidate keeps the opener, transaction runner, store selectors, requests and all transaction callbacks inside database.js. The original preferences.js names re-export fixed operations. Only plain preference and metadata snapshots leave those operations after completion. Backup capabilities remain frozen and single-use. The backup module owns proposal validation and the writer consumes each proposal synchronously, then checks the saved record and identity/counter again inside the same transaction. Invalid or cancelled attempts cannot replay a proposal. Strict durability fallback, atomic record/meta writes, first failure retention, existing-only recovery and guarded reread remain required. No migration.
+
+A caller cannot supply a transaction callback through the supported settings operations. Arbitrary compromised same-origin JavaScript can still use native IndexedDB, alter browser prototypes or read local downloads. Keep account and device controls in force.
+
+Direct format-1 preflight and validation require primitive text and an optional cancellation function. Use the same inclusive 5 MiB UTF-8 byte limit on export, file selection, actual file bytes and direct text before scanning. The native picker strips one UTF-8 BOM after checking the original file size. Text checks bound input length before measuring encoded bytes. Preserve schema, scanner budgets, counter headroom and local-only validation. Unsupported files may be read locally before rejection. Select only preference backups.
+
+An obsolete or newer schema refuses incompatible access. Preserve the original database on failure. No v2 recovery or rescue capability ships here. Separately authorised 4C may demonstrate migrations in isolated synthetic profiles. Prove recovery before migrating any real installation. Keep full read-only rescue separate from ordinary use and restore in future reviews.
 
 ## Approved Stage 4 design, pending implementation
 

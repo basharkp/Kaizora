@@ -3,7 +3,48 @@
 Applies equally to Codex and Antigravity. Read AGENTS.md and PLAN.md, check Git,
 obtain the scoped implementation approval, and allow only one coding agent to
 edit. A release number is an application-file version, not a data-schema version.
-Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B is ready for separately authorised planning only. See [PLAN.md](PLAN.md) for the approval gates.
+Stage 3 is complete for the tested preference, backup, PWA and hosting foundation on release 2.0.7. Cloudflare Pages at https://kaizora.pages.dev/ is primary. GitHub provides version control. GitHub Pages is a preferences-only fallback. Stage 4 architecture is approved. Slice 4A is complete for verified publishing isolation. Slice 4B review3 (2.0.8) is the sole approved publication candidate and remains unpublished. Commit preparation only is authorised. Personal access is disabled everywhere. See [PLAN.md](PLAN.md) for the approval gates.
+
+## Sole approved publication candidate, unpublished 2.0.8 review3
+
+The owner accepted independent N-01 verification for **dist/cloudflare-pages-2.0.8-review3**. Commit preparation only. Freeze review2 and the original candidate as audit evidence. The review2 instructions and pins below are historical. No upload. Preserve the approved 2.0.7 packages. Only js/ui/data-panel.js and sw.js differ from review2. All other 32 files match exactly, including the disabled policy and host controls.
+
+- Package SHA-256 using the sorted method below: 6d3376e23f7151d9dce3066ade713320bf05a53be0cfa09d1818d7fad641a1c0.
+- Independently pinned worker SHA-256: bd84d7230573b6954703cefed39847bab1feaf594ec9bdd2906674ffde56163e.
+- Data panel SHA-256: 2c72104bc3a9957b8dd20e08720f2146c515d273954cd3cf6a680874bf25224c.
+
+Require python -B tools/release.py --check and **python -B tools/prepare-pages.py --verify**. The second gate checks the independent worker pin and all output bytes. Both passed locally. Hold the exact verified bytes for separate commit and publication decisions. Preserve the open security and privacy gates in [PLAN.md](PLAN.md).
+
+## Historical review2 evidence, excluded from publication
+
+The archived review folder was dist/cloudflare-pages-2.0.8-review2. The previous 2.0.8 and approved 2.0.7 folders remain separate evidence. Keep both original folders and audit reports intact. Ignore historical output names and commands below when checking the corrective patch. All builds still deny personal access. Never upload dist or the repository.
+
+| Pin | SHA-256 |
+| --- | --- |
+| Disabled policy | 21a907f602d1424f81c7afbceb61b74efe9bb08bcaab01a8f894494b3afa031c |
+| Worker pinned separately in tools/prepare-pages.py | 12494bdec3d0dcbc872ffb8e49e1cb714fd3567e6293f5875a0e2f9a2ab177ef |
+| 34 exact files, same sorted relative-path method below | 21a92cb05f7eaed3dd58b86f5fc4f9645dafe4e1b3590c8c3fb3cc0ef3afe7c9 |
+
+Reproduce with the four commands below. **python -B tools/prepare-pages.py --verify is mandatory** immediately before acceptance and before any separately approved publication. The release checker validates structure, file type, link count, ancestor directories, markers and asset integrity. A worker logic edit can leave its inventory valid. Only the separate Pages pin approves the entire reviewed worker. The negative test appends a byte to a disposable worker, observes the release check pass, then requires rejection by the package verifier. Never auto-accept a newly generated hash. A fresh preparation needs an absent review2 output path. Refuse merges or overwriting evidence.
+
+For a second local browser check, serve only the candidate shell at a fresh 127.0.0.1 origin in a disposable Chrome profile. Use synthetic preferences exclusively. With the existing isolated automation driver, read tools/check-settings.mjs locally, extract its exported function and evaluate the function in the shell document using browser automation. Wait for default settings first. Require true. Never serve the driver or add an application test route. Use the app directory as the relative module base. This probe writes only in that disposable profile and must never be run on an ordinary installation.
+
+### Archived first candidate evidence
+
+Production and the protected GitHub branch remain at 2.0.7. Keep the existing 33-file dist/cloudflare-pages evidence intact. Historical 2.0.7 paths and checks below refer to that release. The first 2.0.8 folder was **dist/cloudflare-pages-2.0.8**. No deployment approval. Never select dist itself.
+
+The disabled policy digest is 96457de1056665cf23e5e298741f3591b14c70f71832394a93acf22454f80434. Worker SHA-256 is c9f003b1226bfa5a91b5ce7936e7af1e0bacc8cdf9c5429e8e806bfcd7726dae. The 34-file package digest is 5b0f5de0bdb82619604382c5b17c1ca430921471897f75f10e2cee90fd87e24c (sorted POSIX relative paths, each line lowercase file SHA-256, two spaces, path, LF). It contains 31 shell assets, sw.js, _headers and 404.html. The reviewed path list in tools/release.py restricts worker generation before stamping. The Pages tool checks the identical list, independent worker and control pins and exact source and output trees. Review every inventory or pin change. Source checks cannot prevent a manual upload of another folder.
+
+Historical instructions for the initial review. Repeat locally using existing Node with VM modules and Python with temporary directory access on a hardlink-capable volume. The VM tests modify hypothetical approval only in memory. The package tests change temporary copies only. No test driver, fixture, profile, report or test route is included in the 34 files.
+
+```powershell
+node --experimental-vm-modules tools/check-origin.mjs
+python -B tools/check-package.py
+python -B tools/release.py --check
+python -B tools/prepare-pages.py --verify
+```
+
+For a fresh authorised local preparation with an absent versioned folder, run python -B tools/prepare-pages.py before verification. Never merge or overwrite an existing candidate. Review under [PLAN.md](PLAN.md) before any external action. The fallback branch remains frozen. No new GitHub package is generated. Repeat independent HTTPS, bytes, MIME, worker scope, waiting updates, excluded probes and device checks after any separately approved release. Keep the public disabled rehearsal and future controlled trial gates below.
 
 ## Production policy from 2026-12-30
 

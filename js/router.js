@@ -3,6 +3,10 @@ import { copy, text } from './i18n.js';
 import { renderHome } from './views/home.js';
 import { heading, renderPlaceholder } from './ui/placeholder.js';
 import { closeMore, renderNavigation } from './ui/navigation.js';
+import { allows } from './data/origin.js';
+
+// Keep the placeholder outside the registry of implemented views.
+const views = new Map([['home', renderHome]]);
 
 export function renderRoute(focusHeading = true) {
   const id = location.hash.slice(1) || 'home';
@@ -11,7 +15,9 @@ export function renderRoute(focusHeading = true) {
   closeMore();
   renderNavigation(module?.id);
   if (module) {
-    view.replaceChildren(module.id === 'home' ? renderHome() : renderPlaceholder(module));
+    const scope = module.id === 'home' ? 'preferences' : 'personal';
+    const render = allows(scope) && views.get(module.id);
+    view.replaceChildren(render ? render() : renderPlaceholder(module));
     document.title = `${text(`nav.${module.key}`)} · Kaizora`;
   } else {
     const link = copy('a', 'error.home', 'card-link'); link.href = '#home';

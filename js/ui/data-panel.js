@@ -148,7 +148,7 @@ async function compareSelected(operation) {
     const current = await readPreviewSnapshot();
     if (operation !== previewSequence) return;
     const candidate = compareBackup(validated, current);
-    const fresh = await backupIsCurrent(candidate.stamp, true);
+    const fresh = await backupIsCurrent(candidate.stamp);
     if (operation !== previewSequence) return;
     if (fresh) { comparison = candidate; previewState = 'ready'; }
     else previewState = 'stale';
@@ -323,7 +323,7 @@ async function reviewRestoration() {
   renderRestoration();
   try {
     // Readonly check before review; the write transaction repeats full checks.
-    if (!await backupIsCurrent(selected.stamp, true)) throw { code: 'conflict' };
+    if (!await backupIsCurrent(selected.stamp)) throw { code: 'conflict' };
     if (review !== reviewSequence || operation !== previewSequence || selected !== comparison || restoreBusy) return;
     proposal = prepareRestoration(selected, replace);
     acknowledgement.checked = accepted;

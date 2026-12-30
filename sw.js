@@ -2,7 +2,7 @@
 
 // Generated release inventory only; worker logic below is maintained by hand.
 // BEGIN RELEASE
-const RELEASE = '2.0.7';
+const RELEASE = '2.0.8';
 const ASSETS = {
   "assets/icons/apple-touch-icon.png": "553210691eb226aa655c6d1e07457c47f956c2171f1765b9c6b4f97ed220328f",
   "assets/icons/icon-192.png": "16f65ae027beca8af826063afe479c2c3baf1f622f109926b186fa47c5ba9b0f",
@@ -15,20 +15,21 @@ const ASSETS = {
   "css/pwa.css": "2b36d96547ad0e398ade9409aeda6dd36be5ba96018f64f480419c136d222fa0",
   "css/shell.css": "00ad7f676886d2e58fc3fa5808f6902b231a3cde759d6cf6b818d5e845452e25",
   "css/tokens.css": "8f58c1c1fc73140b05d69819adfd8d623b7e68f5d7a60ec8ffa7b678a64c8f6b",
-  "index.html": "fe689f3dd409a6d5cd187f52acd6179b8baad1af2d788dba84cd441bb77cff0e",
+  "index.html": "379e9496322f4bc758694fd993925cc1a3fca52f572c8368b0fd70e22264c82d",
   "js/app.js": "498b406201299ba00953414526ae73751a8f8b599a400727e0b95fb550347f63",
   "js/appearance.js": "317f32c6c1ca9318b75fc661728dce209e7b5ca90761f74f15bd90d250d262fb",
-  "js/data/backup.js": "adaf16ae601577591ec1ac5e65fe34a281a230f2a0e98eabdc3ebcee95dc3dea",
-  "js/data/database.js": "76ecd31efa39b096afe10495cf3e756611d71553b7af8cc4f4eab5fc30980c09",
-  "js/data/preferences.js": "f73f2dfca3c2a6ab9f3ae004ead7751a4b1c7d5cbdf359294483e51c5c9910d3",
+  "js/data/backup.js": "6de129bcf19b12a7decbd279006ba8cd7e4cb1a7b1f368d3d7ced2bf2c619618",
+  "js/data/database.js": "a89f804c7eccc4648b15d555df3160afcf3183df65d66d6c4199bc17955db06a",
+  "js/data/origin.js": "21a907f602d1424f81c7afbceb61b74efe9bb08bcaab01a8f894494b3afa031c",
+  "js/data/preferences.js": "e547ce930d6c564204977b8a612c5e4ef6c477bc58207265ad842624a817c082",
   "js/data/schema.js": "ed9077d3e87de350aa1b35816af997d759e236e4988fd2d77dc513895c8784e4",
   "js/i18n.js": "589d03d5c7dad271cf854a8b6ea199c3a361e330e470f97f6ab741a0acf618ad",
   "js/locales/en.js": "fdf215c964ce836887dda536ab6a2ac2136e4cceb638d85efc7359f36cf05d42",
   "js/locales/ml.js": "5ce1f21d2bacc66b8178c5de5ece2802b3969e877b2a8d0bbaa8dca1337a57e5",
   "js/modules.js": "56acf032b685ad51e28e2c29cfcba1538217c75806113ce0082bcda5ec621ec0",
-  "js/pwa.js": "cc6c3103c7b5ca1c2ab5340ed242364b8310c9fd3c8b4d9df7db820a85076a4b",
-  "js/router.js": "8e9510d3fd295703d6a1e47737ce18a9891932a18c951f869f054053041e45d2",
-  "js/ui/data-panel.js": "0b19a5e169c8962c920978bed76bf391457d7c660115fab0c76bf4d8b756987d",
+  "js/pwa.js": "784c14c4178f413cf49f1528dc8c2334fc3b591e9d4bb0c3b6f2f0b9b47acfdf",
+  "js/router.js": "d82a7a0400a00d55d1b5c3123048f93c977b93123a80dcec382d8b77bae70dcd",
+  "js/ui/data-panel.js": "2c72104bc3a9957b8dd20e08720f2146c515d273954cd3cf6a680874bf25224c",
   "js/ui/icons.js": "902017010f06dda13c1fbd761f45f130f7f8e971a1625838f4718f27f4097423",
   "js/ui/navigation.js": "95b6eedbc8f22e2ecad52cb92a07cafa01a442800495819652cbc8e1418bba77",
   "js/ui/placeholder.js": "4a702aa56cdfe7bd2ecb892148d21c8c72a8f460032aa85da50f15593c1b1f8c",
@@ -253,10 +254,11 @@ self.addEventListener('fetch', event => {
 });
 
 self.addEventListener('message', event => {
-  const port = event.ports[0];
-  if (!port || !event.source?.url || !['CHECK', 'REPAIR'].includes(event.data?.type)) return;
-  const source = new URL(event.source.url);
-  if (source.origin !== BASE.origin || ![BASE.pathname, `${BASE.pathname}index.html`].includes(source.pathname)) return;
+  const port = event.ports?.[0];
+  if (!port || typeof event.source?.url !== 'string' || !['CHECK', 'REPAIR'].includes(event.data?.type)) return;
+  let source;
+  try { source = new URL(event.source.url); } catch { return; }
+  if (source.href !== event.source.url || source.username || source.password || source.origin !== BASE.origin || ![BASE.pathname, `${BASE.pathname}index.html`].includes(source.pathname)) return;
   event.waitUntil((async () => {
     let ready = false;
     try { if (event.data.type === 'REPAIR') await repair(); ready = await complete(); } catch { /* Report failure through the port. */ }
