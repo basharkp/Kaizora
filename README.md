@@ -30,6 +30,12 @@ Subject to research, permissions and user approval:
 
 Validated assessments, custom self-reflection and behavioural metrics must remain clearly distinguished. Kaizora must never diagnose mental health conditions or present correlations as causes. Instrument wording, scoring, permissions and scientific claims require verification before implementation. Prefer transparent rules before considering external AI services.
 
+## Expanded research and roadmap
+
+The owner adopted ER-01–ER-07 as preliminary research. The [61-candidate register](FEATURES.md#adopted-er-07-discovery-register) captures adopted priorities and dispositions, original discovery requirements and acceptance gates. The [expanded roadmap](PLAN.md#adopted-expanded-research-roadmap) preserves the original development sequence and requires approval for each slice. Compact mobile navigation remains in place, with grouped destinations introduced progressively as approved modules become available.
+
+Slice 4C completed the isolated synthetic IndexedDB v2 foundation. Public 2.0.8 remains on IndexedDB v1 with personal-data access disabled, and GitHub Pages remains the protected preferences-only 2.0.7 fallback. Slice 4D is unstarted. The [research programme](RESEARCH.md#expanded-preliminary-research-programme) records the evidence and permissions still required.
+
 ## Technology and privacy
 
 - Plain HTML, CSS and JavaScript; one codebase and deployment for a responsive website and installable PWA in supporting browsers. Mobile-first, with appropriate tablet/desktop layouts and planned offline use. English and Malayalam support; translations require review.

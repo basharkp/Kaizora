@@ -149,3 +149,38 @@ Preliminary research is not a completed scientific review. IPS-9/PPS shortlistin
 Essential-first sequencing is approved by the user: prioritise essential instrument/translation permissions, population/language applicability and privacy. Remaining module-specific research may be deferred until its implementation stage, while evidence, permissions, privacy and implementation approval gates remain mandatory. R03 documentation review is approved with scientific verification still open; R04 documentation review is approved with scientific verification open. R05-R08 documentation review is approved with remaining verification retained. The exit review and feature-to-stage allocation are recorded; next is a concrete Stage 1 implementation plan and separate approval, not automatic development; R09/R10 remain deferred to relevant stages with gates intact.
 
 Scientific verification remains incomplete and feature-specific. The approved preliminary-planning exit permits preparation of the basic shell implementation plan; unresolved instrument permissions do not block the shell, but continue to block affected instruments. Optional original non-scored personal reflection in Version 1 requires no validated questionnaire and cannot be represented as one. Separate implementation approval remains necessary. Keep [PLAN.md](PLAN.md), RESEARCH.md and FEATURES.md aligned.
+
+## Expanded research instrument gate (ER-03)
+
+The preliminary review retains the adult, voluntary, bilingual and local requirements above. It confirms a shortlist and open verification questions. The ER-07 roadmap gives no additional permission to implement, redistribute or translate an instrument. Interface copy below is original provisional text for native review. See [expanded source record](RESEARCH.md#expanded-preliminary-research-programme).
+
+### 9. Assessment instruments and proposed terminology
+
+#### Instrument gates
+
+| Instrument | Verified scope | Outstanding decision |
+|---|---|---|
+| **IPS-9, R02/S08** | The author’s official page explicitly describes research and clinical use. S02/S03 support considering the instrument while showing limitations across contexts and languages. | Confirm permission for the exact intended public repository and PWA redistribution, exact form, scoring and Malayalam translation or adaptation. Any change in length, anchors or wording needs its own evidence. Keep IPS-9 shortlisting separate from implementation. [Official IPS resource](https://procrastinus.com/piers-steel/about-the-measure/) |
+| **PPS, R02/S02/S03** | S02 examined **2,893 students and employees across six European countries**. The proposed one-factor PPS model fitted poorly relative to a three-factor model, and strong/strict invariance was not established. S03 examined **4,169 online respondents** and distinguished delay facets. | Exact source version, rights holder, scoring, app redistribution, Malayalam adaptation and validation are unresolved. An accessible copy and an IPS permission statement supply no PPS licence. The project should not substitute a subset selected for brevity. [S02](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01307/full) · [S03](https://doi.org/10.3389/fpsyg.2017.01927) |
+| **GSE, R01/S09/S10** | The official 2014 FAQ’s indexed text confirms study use and reproduction with recognition of the source. GSE concerns general perceived self-efficacy. Task-specific confidence is a separate concept. | Exact public-app rights and Malayalam suitability remain unresolved. A validation study in **Malay** or another Indian language supplies no Malayalam evidence. GSE remains a candidate. [Official GSE FAQ](https://userpage.fu-berlin.de/health/faq_gse.pdf#page=1) · [Official GSE resource](https://userpage.fu-berlin.de/~health/selfscal.htm) |
+| **Other contemplated instruments** | The approved areas describe interests for research. This review selected no additional questionnaire, habitual automaticity scale, or workplace scale. | For any candidate, establish purpose, exact rights, authorised wording/scoring, adult population and language fit, cross-cultural equivalence where comparison is intended, reliability, measurement error, and responsiveness. F21/M11 requires those instrument-specific decisions. [Assessment gates](ASSESSMENTS.md) |
+
+The scoped search did not identify an attributable, authorised and validated Malayalam version appropriate for the intended population for these three instruments. That remains an open verification question, rather than a claim that no translation exists. **Interface translation** makes controls and explanations usable. An **official instrument translation** requires exact provenance and permission, plus suitable validation for the use. An **original non-scored prompt** is voluntary reflection. A **psychometric score** requires a cleared, appropriately validated instrument and interpretation. No thresholds or instrument items are proposed.
+
+#### Original interface copy for linguistic review
+
+The English and Malayalam wording below is provisional. A native reviewer should test distinctions, brevity, text wrapping, and spoken output, especially where two states affect a count differently.
+
+| English | Candidate Malayalam |
+|---|---|
+| What got in the way? | എന്താണ് തടസ്സമായത്? |
+| I moved this to another time | ഇത് മറ്റൊരു സമയത്തേക്ക് മാറ്റി |
+| Something outside my control got in the way | എന്റെ നിയന്ത്രണത്തിന് പുറത്തുള്ള ഒരു കാര്യം തടസ്സമായി |
+| What could make the next step easier? | അടുത്ത പടി എളുപ്പമാക്കാൻ എന്ത് ചെയ്യാം? |
+| A cue I chose | ഞാൻ തിരഞ്ഞെടുത്ത സൂചന |
+| Rest day / intentionally skipped | വിശ്രമദിനം / ഈ തവണ മനപ്പൂർവം ഒഴിവാക്കി |
+| No entry / outcome unknown | രേഖപ്പെടുത്തിയിട്ടില്ല / ഫലം അറിയില്ല |
+| Optional check-in / nothing to add today | വേണമെങ്കിൽ ഒരു ചെറിയ കുറിപ്പ് / ഇന്ന് ചേർക്കാൻ ഒന്നുമില്ല |
+| Did this help? / I stopped | ഇത് സഹായിച്ചോ? / ഞാൻ നിർത്തി |
+| Recorded focus time | ശ്രദ്ധയ്ക്കായി രേഖപ്പെടുത്തിയ സമയം |
+| Resume when useful | ഉപകാരപ്പെടുമ്പോൾ വീണ്ടും തുടങ്ങാം |

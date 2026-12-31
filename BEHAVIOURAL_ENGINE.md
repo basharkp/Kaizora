@@ -321,3 +321,57 @@ Self-selection, retrospective recall, omitted events, changing logging habits an
 Pending: bilingual linguistic/comprehension review, final trigger/category/impact dictionaries, emotion/energy response formats, retention/revision/deletion semantics, representative sampling/comparison-record design if ever requested, and review of all selected source limitations and rights. Instrument redistribution/Malayalam validation gaps from R01/R02 remain unresolved. R04 documentation review is approved with scientific verification open; R05-R08/KPAE documentation review is approved with remaining verification. Exit review/allocation is recorded; next is a concrete Stage 1 implementation plan for separate approval; no intervention or application implementation is authorised here.
 
 Exit-review documentation validation (2026-12-23): eighteen existing cases retained; factual-display/median-availability wording aligned with exit-review-1 and deferred M04. Stable IDs, scientific limitations and private-data safeguards retained; no runtime tests or scientific validity inferred.
+
+## Expanded research boundary (ER-03)
+
+The accepted preliminary research below informs later work under the adopted roadmap. B01–B16 and R03-01–R03-12 keep their documented meanings and versions. Ordinary task activity creates no KBIE observation. Any future capture requires voluntary description and user confirmation, with a choice to skip, correct or delete. Apply [ER-07 ownership and decision gates](PLAN.md#adopted-expanded-research-roadmap).
+
+### 3. Q04 — Habit and routine semantics
+
+**Proposed workflow:** choose an action, optionally describe its cue, choose a schedule only if useful, and confirm occurrences voluntarily. A user may track “after making tea,” “around 18:00,” or “two times this week.” Those choices represent different plans. Daily logging is unnecessary for a flexible weekly goal.
+
+| Concept | Proposed rule |
+|---|---|
+| **Action, cue, and automaticity** | The action describes what the owner wants to do. The cue is the chosen event, setting, or time. A cue can be absent or changed explicitly. An action can be reported without a known cue occurrence. Keep the count of reported repetitions separate from how automatic or easy the user says it felt. |
+| **Fixed opportunity vs flexible frequency** | A fixed plan can have a named occurrence and time window. Count each distinct occurrence once. A flexible target counts reported qualifying actions within the selected period and creates no missed days by implication. Multiple same-day reports count only when the planned unit permits distinct repetitions. |
+| **Reported states** | Keep reported done, explicitly missed, intentionally skipped, and outcome unknown distinct. Upcoming entries remain planned. Planned rest, pause, and inapplicable exceptions are displayed separately from eligible opportunities. A deliberate late skip should remain visible as a disposition of the original opportunity if history is approved. |
+| **Routine sequence** | A routine owns its editable sequence and optional steps. Each scheduled occurrence remains distinct from the template. The first workflow can offer either a routine-level acknowledgement or step states if needed. A routine acknowledgement cannot establish that every optional step occurred. A changed template governs future use, with prior interpretations retained only where authorised. |
+| **Interruption and return** | Allow pause, resume on a chosen date, temporarily change frequency, choose a different cue, or stop. Travel, workload, illness, or a missed opportunity are legitimate context, with disclosure optional. Offer “Resume when useful.” Keep previously recorded actions and avoid compulsory catch-up, reset, or reward loss. |
+| **Planning relationship** | Habits owns the schedule, routine, and observations. Planner may present an intended occurrence. Tasks keeps its own completion state. KPIE I01 and I16 can supply optional cue-action prompts. A plan edit, task completion, or timer expiry creates no habit observation by implication. |
+| **First summary** | Show an intelligible period and units. For example, “2 reported done, 1 missed, 1 skipped, 1 unknown. 2 rest days shown separately.” For flexible use, “2 reported this week” can be enough. A day with no entry and an explicitly observed zero remain distinguishable. |
+
+The habit tracker and routine builder are genuinely new workflows. Habit stacking **FD-046** and implementation intentions **FD-047** can share existing concepts. The owner should be able to use Habits without activating a separate intervention log or research mode.
+
+### 4. Q05 — KBIE barrier-library review
+
+Steel’s working definition emphasises voluntarily delaying an intended action despite expecting a disadvantage. A trait questionnaire describes a general tendency, and event reflection describes a particular situation. Some studies distinguish decisional delay, implemental delay, and timeliness. A task timestamp alone identifies none of those explanations. Retain KBIE’s four user-correctable classes:
+
+- **`DC_PROCRASTINATION`** when the user explicitly identifies voluntary postponement despite expected disadvantage.
+- **`DC_RESCHEDULED`** when the user describes deliberately making a different plan. Legitimate rest can be a reason for that choice.
+- **`DC_EXTERNAL`** when the user reports an external constraint that prevented action.
+- **`DC_UNCERTAIN`** for uncertainty, mixed or unclassified cases, with a distinction between no answer and an explicit uncertain answer.
+
+A late task, an unchecked habit, and a hidden page supply no basis for assigning a class. Keep antecedent or trigger, reported obstacle, action, and perceived consequence separate. For example, the user may report **TG01** notification and **B06** digital distraction, or only one of them. Preserve original intentions where existing rules call for them, and let the user correct or reject an interpretation. [KBIE library and cue definitions](BEHAVIOURAL_ENGINE.md) · [R03 rules](BEHAVIOURAL_ENGINE.md)
+
+These are **candidate interface labels** for review. They preserve the existing identifiers and intended distinctions.
+
+| ID | Proposed English / Malayalam label | Evidence, overlap, and disposition |
+|---|---|---|
+| **B01** Task aversion | The task felt unpleasant / ഈ ജോലി ചെയ്യാൻ ഇഷ്ടം തോന്നിയില്ല | S01 and S13 support relevance. Separate aversion from low value, boredom, and wanting relief from an emotion. |
+| **B02** Low perceived value | It did not feel worthwhile / ഇത് ചെയ്യുന്നത് പ്രയോജനകരമായി തോന്നിയില്ല | S13 supports studying task value. Urgent or worthwhile tasks can still feel unpleasant. Allow context without treating the user as unmotivated. |
+| **B03** Delayed rewards | The benefit felt far away / ഇതിന്റെ പ്രയോജനം കിട്ടാൻ ഏറെ സമയം എടുക്കുമെന്ന് തോന്നി | S01 provides theory-level context. Distinguish a distant benefit from an alternative that was appealing now, B16. |
+| **B04** Low self-confidence | I was unsure I could do this / ഇത് ചെയ്യാൻ കഴിയുമോ എന്ന് ഉറപ്പില്ലായിരുന്നു | S01 supports task-related self-efficacy as relevant. Separate confidence about this task from unclear instructions or missing resources. |
+| **B05** Impulsiveness | I acted on a sudden urge / പെട്ടെന്നുണ്ടായ തോന്നലനുസരിച്ച് പ്രവർത്തിച്ചു | S01 supplies association evidence. Keep as an optional episode description and avoid a personality label. B16 describes the pull of an alternative rather than how quickly it was chosen. |
+| **B06** Digital distractions | Something digital drew my attention / ഫോണിലോ കമ്പ്യൂട്ടറിലോ ഉള്ള എന്തോ ശ്രദ്ധ തിരിച്ചു | S18 and notification studies provide context. Manual report only. Keep cue, device activity, and any attributed effect distinct. |
+| **B07** Environmental distractions | Something around me drew my attention / ചുറ്റുമുള്ള എന്തോ ശ്രദ്ധ തിരിച്ചു | S15 provides contextual rationale. A setting change, noise, and an external responsibility can have different consequences. Support multiple selections only when the user reports them. |
+| **B08** Poor organisation | My plan or materials were not ready / പദ്ധതിയോ ആവശ്യമായ സാമഗ്രികളോ തയ്യാറായിരുന്നില്ല | Indirect support in S01. Separate personal preparation, B09 ambiguity, and external lack of access. Avoid deficit wording. |
+| **B09** Unclear next step | I was unsure what to do next / അടുത്തതായി എന്ത് ചെയ്യണമെന്ന് വ്യക്തമല്ലായിരുന്നു | S14 supports task ambiguity. It can concern instructions, sequence, or a standard. Ask for clarification before suggesting further effort when needed. |
+| **B10** Fear of mistakes | I was worried about making a mistake / തെറ്റ് സംഭവിക്കുമോ എന്ന് ആശങ്കയുണ്ടായിരുന്നു | S12 is indirect for this exact category. Distinguish a specific concern from high standards and real consequences. It can coexist with B11. |
+| **B11** Perfectionistic concerns | I felt it had to be perfect / ഇത് പിഴവില്ലാതെ ചെയ്യണമെന്നു തോന്നി | S12 supports distinguishing concerns from strivings. Check that the label conveys pressure and does not imply that careful work is a problem. |
+| **B12** Emotional avoidance | I wanted to put off an uncomfortable feeling / അസ്വസ്ഥത തോന്നിക്കുന്ന വികാരം ഒഴിവാക്കാൻ തോന്നി | S11/S15 and the stress review are theory and contextual leads. Relief, an unpleasant task, or a negative mood alone cannot establish avoidance. Keep advanced R03-09 interpretation deferred. |
+| **B13** Task overwhelm | The amount or effort felt too much / ജോലിയുടെ അളവോ അധ്വാനമോ കൂടുതലായി തോന്നി | S13 supports effort as relevant context. Workload and resources may be real constraints. Do not combine it with task aversion or low ability. |
+| **B14** Fatigue and low energy | I felt tired or low on energy / ക്ഷീണമോ ഊർജക്കുറവോ തോന്നി | S17 supports association only. Rest, reduced demand, or help may suit the situation. A timer or a self-report cannot identify a health cause. |
+| **B15** Boredom | I felt bored / വിരസത തോന്നി | S18 gives workplace context. Differentiate boredom, low value, and aversion where the user finds it useful. |
+| **B16** Competing immediate rewards | Something else was more appealing right then / ആ സമയത്ത് മറ്റൊന്നാണ് കൂടുതൽ ആകർഷകമായി തോന്നിയത് | S15 provides indirect support. Keep a competing reward separate from an unavoidable obligation or priority change. |
+
+**Minimum capture:** one optional prompt such as “What got in the way?” followed by optional detail. Keep **B_OTHER**, **B_NONE**, **B_UNSURE**, and **B_DECLINED** distinct. An unselected field remains unanswered. Stress, competing responsibilities, access, or interruptions can be described as context or a constraint using existing options. This review finds no basis to force a new barrier ID, merge historical IDs, or treat co-reporting as a diagnostic pattern.
