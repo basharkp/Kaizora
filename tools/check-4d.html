@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaizora synthetic backup review</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f5fa; color: #19243a; font: 1rem/1.55 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: auto; padding: 1rem; overflow-wrap: anywhere; }
+    h1 { font-size: 1.65rem; line-height: 1.2; }
+    h2 { font-size: 1.25rem; }
+    section { background: white; border: 1px solid #bbc4d5; border-radius: .75rem; padding: 1rem; margin-block: 1rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+    button { min-height: 44px; font: inherit; color: #132346; border: 1px solid #52668f; border-radius: .4rem; background: #eef3ff; padding: .45rem .7rem; text-align: start; }
+    button[aria-disabled="true"] { color: #47546b; border-color: #8a95a9; background: #eff1f5; }
+    button:focus-visible { outline: 3px solid #185bbf; outline-offset: 2px; }
+    [role="status"] { min-height: 1.55em; }
+    ul { padding-inline-start: 1.3rem; }
+  </style>
+  <script type="module" src="./check-4d.mjs"></script>
+</head>
+<body>
+  <main data-backup-fixture>
+    <h1>Kaizora synthetic backup review</h1>
+    <p>Use invented data only. This fixture uses a disposable local database.</p>
+    <section aria-labelledby="export-heading">
+      <h2 id="export-heading">Export format 2</h2>
+      <p>Backup files are unencrypted. Anyone with the file can read it. Keep it out of shared or synced folders and check the saved file before relying on it.</p>
+      <div class="actions">
+        <button id="prepare" type="button" aria-disabled="true">Prepare backup</button>
+        <button id="download" type="button" aria-disabled="true">Request download</button>
+        <button id="discard" type="button">Discard export</button>
+      </div>
+      <p id="export-status" role="status">Opening synthetic fixture.</p>
+    </section>
+    <section aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Validate and compare a file</h2>
+      <div class="actions">
+        <button id="choose" type="button" aria-disabled="true">Choose backup file</button>
+        <button id="refresh" type="button" aria-disabled="true">Refresh comparison</button>
+        <button id="clear" type="button">Clear preview</button>
+      </div>
+      <input id="file" type="file" accept=".json,application/json" aria-label="Format-2 backup file" hidden>
+      <p id="file-status" role="status">Opening file validator.</p>
+      <ul id="file-details" hidden></ul>
+      <p id="compare-status" role="status"></p>
+      <ul id="compare-details" hidden></ul>
+      <p>Restore eligibility is unverified. This fixture only validates and compares files.</p>
+    </section>
+  </main>
+</body>
+</html>

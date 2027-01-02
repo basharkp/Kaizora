@@ -10,6 +10,8 @@ Stage 3 is complete for the tested preference, backup, PWA and hosting foundatio
 - F01 shell accepted. F02 phone acceptance 9/9 and same-origin update 7/7 confirmed. F03 accepted for preferences. Functional modules await implementation. F13 accessibility review remains open.
 - Firebase remains a future roadmap item requiring separate approval, described as optional future sync in README.md. It is not required for local use. TMDB also retains its separate approval and security/free-tier gate.
 
+The owner approved [English-first interface development](PLAN.md#owner-approved-english-first-development). Historical bilingual requirements below remain recorded. For new work, use English interface copy and retain English accessibility and Unicode data tests. Malayalam interface work, translation and native linguistic/interface acceptance are deferred. Preserve the multilingual architecture, language selector, dictionaries, existing language IDs and saved selections, multilingual records and all research. A future separately reviewed release can make the Malayalam option visible but temporarily disabled. The published releases retain their accepted language behaviour. Assessment language, translation rights and validity remain separate research and permission questions.
+
 ## Approved assessment requirements (2026-12-23)
 
 - Population: adults aged 18+, initially working professionals while compatible with other adults.
@@ -66,7 +68,7 @@ Version 1 allows optional original, non-scored personal reflection, user-selecte
 
 ## Shared acceptance criteria
 
-Every unfinished module or unfinished portion must visibly state not yet implemented, in both interface languages; a shell placeholder or allocation is never a completed feature. Future modules reuse the shared shell, semantic interface patterns, design tokens and bilingual text keys, with small boundaries for rendering, record ownership and storage migrations, avoiding a framework or rebuilding the whole application. All features must preserve privacy, existing data and scope; use approved free technology; pass relevant mobile-width, console and offline checks; and receive user confirmation before stage completion. Data features require safe export/import and migration checks. Existing stage criteria in [PLAN.md](PLAN.md) also apply.
+Every unfinished module or portion must visibly state its status in the active interface language. The accepted bilingual shell remains recorded below. Future modules reuse the shared shell, semantic interface patterns, design tokens and multilingual text keys, with small boundaries for rendering, record ownership and storage migrations. All features must preserve privacy, existing data and scope, use approved free technology, pass relevant mobile-width, console and offline checks, and receive user confirmation before stage completion. Data features require safe export/import and migration checks. The [English-first policy](PLAN.md#owner-approved-english-first-development) and existing stage criteria in [PLAN.md](PLAN.md) apply.
 
 Scientific features additionally require verified evidence/limitations in [RESEARCH.md](RESEARCH.md), approved assessment purpose/population/permissions/interpretation where relevant in [ASSESSMENTS.md](ASSESSMENTS.md), and user approval. No diagnosis, unsupported causal claims, fabricated thresholds, guilt or punitive mechanics. Distinguish validated assessments, custom reflection and behavioural metrics. Use transparent local JavaScript rules; no paid services or external AI APIs; sensitive external data transmission is not approved.
 
@@ -111,7 +113,7 @@ Required data below describes the relevant activated capability, not a universal
 - Required data: Stage 3 shell language/appearance preferences and minimal schema metadata; isolated synthetic fixtures only. Future owning modules add approved schemas later; actual private backups/personal records never enter the repository.
 - Dependencies: Stage 3 approved architecture and separate coding-slice approvals. Existing GitHub Pages retained, no provider/paid-service change; dedicated hosting/privacy decision is mandatory before sensitive record collection. Backups/recovery required before important-record reliance.
 - Acceptance criteria: Reload/offline persistence; backup round-trip; invalid imports preserve data; safe migrations; destructive replacement requires confirmation. Shared criteria also apply.
-- Development status: F03 complete for preferences and atomic backup recovery. Future module schemas, migrations and personal collection require their own acceptance.
+- Development status: F03 is accepted for public preferences and atomic preference backup recovery. Slice 4D is [complete for the accepted non-shipping synthetic scope](PLAN.md#slice-4d-conditional-closeout) of format-2 export, bounded local validation and existing-only read-only preview. Malayalam preferences and multilingual task data remain portable. Format-2 restoration, migrations and personal collection require separate acceptance.
 
 ### F04: Tasks and Today top 3
 

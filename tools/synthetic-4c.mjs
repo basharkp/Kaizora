@@ -310,9 +310,11 @@ function persistExpiry(name, binding) {
 
 function operations(db, retryBinding) {
   let closed = false;
+  let versionChanged = false;
 
   let lastSeen;
   let pendingReceipt;
+  let fixtureIdentity;
   // Compare all validated scalar fields and both ordered ID arrays. Key order
   // is irrelevant. Never retain references to the caller's mutable snapshot.
   function matches(previous, current) {
@@ -328,12 +330,19 @@ function operations(db, retryBinding) {
     displayed = undefined;
   }
   const close = () => { invalidate(); closed = true; db.close(); };
-  db.onversionchange = close;
+  db.onversionchange = () => { versionChanged = true; close(); };
   db.onclose = () => { invalidate(); closed = true; };
-  function run(command, signal, guard) {
+  function backupReadable() {
+    requireState(!versionChanged && db.version === 2, 'version');
+    requireState(!closed, 'closed');
+    requireState(fixtureIdentity, 'unavailable');
+    requireState(!pendingReceipt, 'reconcile');
+  }
+  function run(command, signal, guard, passive) {
     const prior = lastSeen;
     return new Promise((resolve, reject) => {
-      requireState(!closed, 'closed');
+      if (passive) backupReadable();
+      else requireState(!closed, 'closed');
       if (command && pendingReceipt) {
         throw Object.assign(Error('reconcile'), { outcome: 'not-started', receipt: pendingReceipt });
       }
@@ -359,9 +368,20 @@ function operations(db, retryBinding) {
       tx.oncomplete = () => {
         if (guard) guard.committed = true;
         cleanup();
+        if (passive) {
+          try {
+            backupReadable();
+            requireState(!signal?.aborted, 'cancelled');
+            resolve(result);
+          } catch (error) { reject(error); }
+          return;
+        }
         try {
           if (!retryBinding) lastSeen = structuredClone(result);
-          if (!command) pendingReceipt = undefined;
+          if (!command) {
+            fixtureIdentity ??= result.meta.id;
+            pendingReceipt = undefined;
+          }
           resolve(result);
         } catch (cause) {
           if (command) {
@@ -386,10 +406,24 @@ function operations(db, retryBinding) {
       try {
         signal?.addEventListener('abort', cancel, { once: true });
         structure(db, tx, 2);
+        if (passive === 'stamp') {
+          collect([bounded(tx, 'meta', 2)], rows => {
+            requireState(rows.length === 1 && rows[0]?.schemaVersion === 2);
+            const meta = rows[0];
+            validateMeta({ ...meta, schemaVersion: 1 });
+            requireState(meta.id === fixtureIdentity && meta.mutation <= LIMIT, 'conflict');
+            result = Object.freeze({ id: meta.id, mutation: meta.mutation });
+          }, fail);
+          return;
+        }
         collect(names.map(name => bounded(tx, name, name === 'tasks' ? 9999 : 2)), (meta, prefs, tasks, today) => {
           requireState(meta.length === 1 && prefs.length <= 1 && today.length <= 1);
           result = { meta: meta[0], record: prefs[0], tasks, today: today[0] };
           validateState(result);
+          if (passive) {
+            requireState(result.meta.id === fixtureIdentity, 'conflict');
+            return;
+          }
           if (!command) {
             if (pendingReceipt) {
               requireState(result.meta.id === pendingReceipt.databaseId
@@ -434,6 +468,12 @@ function operations(db, retryBinding) {
 
   if (retryBinding) return run({ kind: 'observe' });
 
+  const lockName = 'kaizora:today:' + db.name;
+  function backupRead(kind, signal) {
+    validateSignal(signal);
+    return run(undefined, signal, undefined, kind);
+  }
+
   let retry;
   // The caller can fail before the Web Lock callback settles. Only a committed
   // expiry ends a retained callback. No signal or connection owns its lifetime.
@@ -473,7 +513,7 @@ function operations(db, retryBinding) {
       }
     }
 
-    const held = navigator.locks.request('kaizora:today:' + name,
+    const held = navigator.locks.request(lockName,
       { mode: 'exclusive', ifAvailable: true }, async lock => {
         requireState(lock, 'unavailable');
         try {
@@ -509,6 +549,24 @@ function operations(db, retryBinding) {
     get hasDisplay() { return Boolean(displayed); },
     // Raw state for preservation assertions only. Never use as daily suggestions.
     read: () => run(),
+    readForBackup: signal => backupRead('snapshot', signal),
+    readBackupStamp: signal => backupRead('stamp', signal),
+    async requestBackupDownload(stamp, dispatch, signal) {
+      validateSignal(signal);
+      requireState(exactKeys(stamp, ['id', 'mutation']) && typeof dispatch === 'function');
+      const { id, mutation } = stamp;
+      backupReadable();
+      requireState(!signal?.aborted, 'cancelled');
+      requireState(typeof navigator.locks?.request === 'function', 'unavailable');
+      return navigator.locks.request(lockName, { mode: 'exclusive', ifAvailable: true }, async lock => {
+        requireState(lock, 'busy-lock');
+        const current = await backupRead('stamp', signal);
+        backupReadable();
+        requireState(!signal?.aborted, 'cancelled');
+        requireState(current.id === id && current.mutation === mutation, 'stale');
+        dispatch();
+      });
+    },
     async active(signal) {
       invalidate();
       validateSignal(signal);

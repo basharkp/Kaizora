@@ -17,6 +17,14 @@ Repeat the disposable driver below for F-01 through F-05. Expect 176 single-docu
 
 Run python -B tools/check-4c.py with existing Chrome and Node 22+ from the review checkout. Requires external writable temporary storage. The driver verifies the pinned review3 package first. It uses two random loopback ports, a fresh disposable browser profile, a synthetic module allowlist and a separate public application inventory. It never accepts a target host, profile or ordinary installation name. Generate fixtures in memory in that disposable context. Never upload or cache the runner, its source, logs or fixtures. Keep all tools outside both publishing artifacts. Keep release pins, recovery assets and historical audit packages intact. See [local results](PLAN.md).
 
+## Slice 4D synthetic verification
+
+Slice 4D is complete for the independently verified, owner-accepted non-shipping format-2 export and existing-only read-only preview scope. The [conditional closeout](PLAN.md#slice-4d-conditional-closeout) records the Android evidence, cleanup and deferred device and release gates. Personal access remains disabled, and the candidate awaits focused independent verification and separate Git approval.
+
+Run python -B tools/check-4d.py with the existing Chrome and Node 22+ in a disposable local review environment with writable temporary storage. The driver uses two loopback ports, an exact fixture allowlist, verified public package and fallback bytes, a fresh Chrome profile and temporary synthetic downloads. Run the accepted 4C driver separately. The 4D driver serves no test files through the public allowlist. Keep fixture source, private outputs and logs outside releases, caches and publishing. Review results and pending device tests in [PLAN.md](PLAN.md#slice-4d-implementation-review).
+
+The [English-first policy](PLAN.md#owner-approved-english-first-development) applies to new work. The 4D fixture is English and retains Malayalam data tests and the existing public language regressions. Disabling Malayalam selection in an application release requires separate review. Preserve the public selector, dictionaries, backups, pins and hosting controls for the current releases.
+
 ## Accepted production release 2.0.8
 
 Owner confirmed manual Cloudflare publication of the approved review3 folder, 15/15 physical-phone acceptance and independent Google Colab strict TLS and live release verification. Codex confirmed 32/32 application bytes and MIME types, 32/32 header sets, 25/25 excluded paths returning the approved 404 and 31/31 matching fallback files. Protected GitHub Pages stayed at 2.0.7 with latest deployment 8943817662 unchanged. Matching bytes cannot establish complete Cloudflare history. Retain H-01, M-03 and [all open acceptance gates](PLAN.md). Earlier preparation holds are historical. Personal access remains disabled.
